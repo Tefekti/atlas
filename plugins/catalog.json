@@ -1,0 +1,48 @@
+{
+  "format": 1,
+  "plugins": [
+    {
+      "id": "pomodoro",
+      "name": "Pomodoro Timer",
+      "author": "Tefekti Studio",
+      "description": "A focus timer: 25 minutes of work, then a 5 minute break, with a notification at each turn.",
+      "version": "1.1.0",
+      "category": "Productivity",
+      "keywords": [
+        "focus",
+        "timer",
+        "pomodoro"
+      ],
+      "featured": true,
+      "minimumAppVersion": "0.1.0",
+      "permissions": [
+        "notifications:write"
+      ],
+      "download": "pomodoro-1.1.0.zip",
+      "sha256": "3f611138f01c0694b6440e08fdfac9e9a1d53ffafd38fd94f7bbc9856eddbd5f",
+      "size": 5176
+    },
+    {
+      "id": "word-count",
+      "name": "Word Count",
+      "author": "Tefekti Studio",
+      "description": "Counts the words, characters and reading time of the document you are editing.",
+      "version": "1.1.0",
+      "category": "Writing",
+      "keywords": [
+        "words",
+        "statistics",
+        "reading time"
+      ],
+      "featured": true,
+      "minimumAppVersion": "0.1.0",
+      "permissions": [
+        "documents:read",
+        "notifications:write"
+      ],
+      "download": "word-count-1.1.0.zip",
+      "sha256": "1e340eaa52b43fda05636db99e795772d192cd2b0d59835e1a58d7b4289110a8",
+      "size": 4008
+    }
+  ]
+}

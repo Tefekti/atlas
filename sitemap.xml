@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://atlas.tefektistudio.com/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/en/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/indir/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/indir/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/download/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/en/download/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/indir/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/download/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/surumler/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/surumler/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/releases/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/en/releases/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/surumler/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/releases/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/kilavuz/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/en/guide/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/beta/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/beta/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/beta/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/en/beta/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/beta/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/beta/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/gizlilik/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/gizlilik/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/privacy/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/en/privacy/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/gizlilik/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/privacy/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/kosullar/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kosullar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/terms/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/en/terms/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kosullar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/terms/"/>
+  </url>
+</urlset>
