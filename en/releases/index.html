@@ -55,7 +55,17 @@
         <div class="prose">
 <p>This is where we write down what changed in each version. When a new version is out, the app tells you; installing it is described on the <a href="/en/download/">download page</a>.</p>
 
-          <p><a class="feed-link" href="/en/releases/feed.xml"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5a14 14 0 0 1 14 14M5 11a8 8 0 0 1 8 8"/><circle cx="6" cy="18" r="1.2"/></svg>Follow with RSS</a></p>
+          <section class="follow" id="follow" aria-labelledby="follow-title">
+            <div class="follow-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5a14 14 0 0 1 14 14M5 11a8 8 0 0 1 8 8"/><circle cx="6" cy="18" r="1.2"/></svg></div>
+            <div class="follow-text">
+              <h2 id="follow-title">Follow new versions</h2>
+              <p>If you use an RSS reader (such as Feedly, Inoreader or Thunderbird), add this address to it; each new version then shows up in your reader. The app also announces new versions itself, at the bottom of its window.</p>
+              <div class="copy-field">
+                <input type="text" readonly value="https://atlas.tefektistudio.com/en/releases/feed.xml" aria-label="Address of the RSS feed">
+                <button type="button" class="button secondary" data-copy data-copied="Copied">Copy</button>
+              </div>
+            </div>
+          </section>
           <div class="releases">
 <article class="release" id="v0-1-0">
               <header>
@@ -108,7 +118,7 @@
           </div>
           <div>
             <h2>Support</h2>
-            <ul><li><a href="/en/contact/">Contact</a></li><li><a href="/en/beta/">Beta programme</a></li><li><a href="/en/releases/feed.xml">Release feed (RSS)</a></li></ul>
+            <ul><li><a href="/en/contact/">Contact</a></li><li><a href="/en/beta/">Beta programme</a></li><li><a href="/en/releases/#follow">Release feed (RSS)</a></li></ul>
           </div>
           <div>
             <h2>Legal</h2>

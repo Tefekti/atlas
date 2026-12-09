@@ -55,7 +55,17 @@
         <div class="prose">
 <p>Her sürümde neyin değiştiğini burada yazıyoruz. Yeni bir sürüm çıktığında uygulama size haber verir; kurulumu <a href="/indir/">indirme sayfasında</a> anlattık.</p>
 
-          <p><a class="feed-link" href="/surumler/feed.xml"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5a14 14 0 0 1 14 14M5 11a8 8 0 0 1 8 8"/><circle cx="6" cy="18" r="1.2"/></svg>RSS ile takip edin</a></p>
+          <section class="follow" id="takip-et" aria-labelledby="follow-title">
+            <div class="follow-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5a14 14 0 0 1 14 14M5 11a8 8 0 0 1 8 8"/><circle cx="6" cy="18" r="1.2"/></svg></div>
+            <div class="follow-text">
+              <h2 id="follow-title">Yeni sürümleri takip edin</h2>
+              <p>Bir RSS okuyucusu (Feedly, Inoreader ya da Thunderbird gibi) kullanıyorsanız bu adresi ona ekleyin; yeni bir sürüm çıktığında okuyucunuzda görünür. Uygulama da yeni sürümleri pencerenin altında kendisi duyurur.</p>
+              <div class="copy-field">
+                <input type="text" readonly value="https://atlas.tefektistudio.com/surumler/feed.xml" aria-label="RSS akışının adresi">
+                <button type="button" class="button secondary" data-copy data-copied="Kopyalandı">Kopyala</button>
+              </div>
+            </div>
+          </section>
           <div class="releases">
 <article class="release" id="v0-1-0">
               <header>
@@ -108,7 +118,7 @@
           </div>
           <div>
             <h2>Destek</h2>
-            <ul><li><a href="/iletisim/">İletişim</a></li><li><a href="/beta/">Beta programı</a></li><li><a href="/surumler/feed.xml">Sürüm akışı (RSS)</a></li></ul>
+            <ul><li><a href="/iletisim/">İletişim</a></li><li><a href="/beta/">Beta programı</a></li><li><a href="/surumler/#takip-et">Sürüm akışı (RSS)</a></li></ul>
           </div>
           <div>
             <h2>Yasal</h2>

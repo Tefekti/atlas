@@ -123,6 +123,23 @@
     }
   });
 
+  // "Copy" buttons next to a read-only address, such as the RSS feed's.
+  document.querySelectorAll('button[data-copy]').forEach((button) => {
+    const field = button.parentElement.querySelector('input');
+    const label = button.textContent;
+    field.addEventListener('focus', () => field.select());
+    button.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(field.value);
+      } catch {
+        field.select();
+        document.execCommand('copy');
+      }
+      button.textContent = button.dataset.copied || label;
+      setTimeout(() => (button.textContent = label), 2000);
+    });
+  });
+
   // On narrow screens the guide menu starts folded above the page.
   const side = document.querySelector('.docs-side details');
   if (side && window.matchMedia('(max-width: 960px)').matches) side.open = false;
