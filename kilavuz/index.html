@@ -3,180 +3,147 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Kullanım Kılavuzu · Tefekti Atlas</title>
-    <meta name="description" content="Tefekti Atlas&#39;ta çalışma alanı, proje, belge, görev, tuval, bilgi grafiği, yedek ve yapay zekâ kullanımı adım adım.">
+    <title>Kullanım kılavuzu · Tefekti Atlas</title>
+    <meta name="description" content="Tefekti Atlas’ın her özelliği, adım adım: çalışma alanları, belgeler, görevler, tuval, bilgi grafiği, yapay zekâ, yedekler ve daha fazlası.">
     <link rel="canonical" href="https://atlas.tefektistudio.com/kilavuz/">
     <link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/">
     <link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/">
     <link rel="alternate" hreflang="x-default" href="https://atlas.tefektistudio.com/kilavuz/">
+    
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Tefekti Atlas">
-    <meta property="og:title" content="Kullanım Kılavuzu · Tefekti Atlas">
-    <meta property="og:description" content="Tefekti Atlas&#39;ta çalışma alanı, proje, belge, görev, tuval, bilgi grafiği, yedek ve yapay zekâ kullanımı adım adım.">
+    <meta property="og:title" content="Kullanım kılavuzu · Tefekti Atlas">
+    <meta property="og:description" content="Tefekti Atlas’ın her özelliği, adım adım: çalışma alanları, belgeler, görevler, tuval, bilgi grafiği, yapay zekâ, yedekler ve daha fazlası.">
     <meta property="og:locale" content="tr_TR">
     <meta property="og:url" content="https://atlas.tefektistudio.com/kilavuz/">
     <meta property="og:image" content="https://atlas.tefektistudio.com/screenshots/tr/editor.png">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="theme-color" content="#2563eb">
+    <meta name="theme-color" content="#050c1b">
     <link rel="icon" type="image/png" href="/icon.png">
+    <link rel="preload" href="/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/style.css">
+    <link rel="alternate" type="application/rss+xml" title="Tefekti Atlas sürüm notları" href="/surumler/feed.xml">
     
+    <script src="/site.js" defer></script>
   </head>
   <body>
     <a class="skip" href="#content">İçeriğe geç</a>
     <header class="site-header">
       <div class="wrap header-row">
         <a class="brand" href="/"><img src="/icon.png" alt="" width="28" height="28">Tefekti Atlas</a>
-        <nav aria-label="Ana menü"><a href="/#features">Özellikler</a><a href="/surumler/">Sürüm notları</a><a href="/kilavuz/">Kılavuz</a><a href="/beta/">Beta</a></nav>
+        <nav class="site-nav" aria-label="Ana menü"><a href="/#ozellikler">Özellikler</a><a href="/kilavuz/" aria-current="page">Kılavuz</a><a href="/eklentiler/">Eklentiler</a><a href="/surumler/">Sürümler</a><a href="/yol-haritasi/">Yol haritası</a></nav>
         <div class="header-actions">
           <a class="lang" href="/en/guide/" hreflang="en" lang="en">English</a>
           <a class="button small" href="/indir/">İndir</a>
+          <details class="menu">
+            <summary aria-label="Menü"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+            <nav aria-label="Menü"><a href="/#ozellikler">Özellikler</a><a href="/kilavuz/" aria-current="page">Kılavuz</a><a href="/eklentiler/">Eklentiler</a><a href="/surumler/">Sürümler</a><a href="/yol-haritasi/">Yol haritası</a><a href="/indir/">İndir</a></nav>
+          </details>
         </div>
       </div>
     </header>
-    <main id="content" class="article">
-      <div class="wrap narrow">
-        <h1>Kullanım Kılavuzu</h1>
-        
-        <nav class="toc" aria-label="İçindekiler"><p>İçindekiler</p><ol><li><a href="#kurulum">Kurulum</a></li><li><a href="#calisma-alani">Çalışma alanı</a></li><li><a href="#projeler-ve-belgeler">Projeler ve belgeler</a></li><li><a href="#baglantilar-etiketler-ve-ozellikler">Bağlantılar, etiketler ve özellikler</a></li><li><a href="#gorevler">Görevler</a></li><li><a href="#gunluk-not-ve-hizli-not">Günlük not ve hızlı not</a></li><li><a href="#tuval-ve-blueprint">Tuval ve blueprint</a></li><li><a href="#bilgi-grafigi">Bilgi grafiği</a></li><li><a href="#arama-ve-komutlar">Arama ve komutlar</a></li><li><a href="#klavye-ve-ekran-okuyucular">Klavye ve ekran okuyucular</a></li><li><a href="#yapay-zeka">Yapay zekâ</a></li><li><a href="#disa-aktarma-tasima-ve-yedek">Dışa aktarma, taşıma ve yedek</a></li><li><a href="#bilgisayarlar-arasi-esitleme">Bilgisayarlar arası eşitleme</a></li><li><a href="#eklentiler">Eklentiler</a></li><li><a href="#guncellemeler">Güncellemeler</a></li><li><a href="#sorun-oldugunda">Sorun olduğunda</a></li></ol></nav>
-        <p>Bu kılavuz Tefekti Atlas 0.1.0 sürümünü anlatır. Uygulamanın kendi içinde de bir tanıtım turu var; Ayarlar &gt; Genel &gt; Tanıtım turu ile istediğiniz zaman yeniden açabilirsiniz.</p>
-<h2 id="kurulum">Kurulum</h2>
-<ol>
-<li><a href="/indir/">İndirme sayfasından</a> kurulum dosyasını alın ve çalıştırın.</li>
-<li>Kurulum, programı nereye kuracağınızı sorar; varsayılanı kabul edebilirsiniz.</li>
-<li>İlk açılışta kısa bir tanıtım turu görürsünüz. Atlamak serbest.</li>
-</ol>
-<p>Windows bir uyarı gösterirse ne yapacağınızı <a href="/indir/#windows-uyarisi">indirme sayfasında</a> anlattık.</p>
-<h2 id="calisma-alani">Çalışma alanı</h2>
-<p>Çalışma alanı, diskinizdeki bir klasördür. Belgeler, görevler, ekler ve ayarların çalışma alanına ait olanları bu klasörde durur.</p>
-<ul>
-<li><strong>Yeni Çalışma Alanı</strong> düğmesiyle bir ad verip klasörün nereye oluşturulacağını seçin.</li>
-<li>İş ve kişisel gibi birden fazla alanınız olabilir. Aralarında sağ üstteki <strong>Çalışma Alanı Değiştir</strong> ile geçersiniz.</li>
-<li>Ayarlar &gt; Çalışma Alanı bölümünden uygulama açılınca hangi alanın açılacağını seçebilirsiniz.</li>
-<li>Çalışma alanı ana sayfasıyla açılır: yaklaşan görevler, son ve favori belgeler, sabitlenen projeler ve eklentilerin eklediği kartlar. Gerekmeyen kartları <strong>Özelleştir</strong> ile gizleyebilirsiniz.</li>
-</ul>
-<p>Klasörü taşımak ya da silmek için uygulamayı kapatın; açıkken dosyaları elle değiştirmeyin.</p>
-<h2 id="projeler-ve-belgeler">Projeler ve belgeler</h2>
-<p>Proje; belgeleri, görevleri ve tuvalleri bir araya getirir. Sol kenardaki <strong>Yeni Proje</strong> ile oluşturun, sonra projeye tıklayın.</p>
-<p>Projenin <strong>Belgeler</strong> sekmesinde <strong>Yeni Belge</strong> ve <strong>Yeni Klasör</strong> düğmeleri bulunur. Belgeleri ve klasörleri sürükleyerek yeniden düzenleyebilirsiniz.</p>
-<p>Düzenleyici Markdown tabanlıdır: başlık, liste, görev listesi, alıntı, kod bloğu ve resim desteklenir. Yazdıklarınız kendiliğinden kaydedilir; ayrıca kaydetmeniz gerekmez.</p>
-<p>Belge açıkken üst çubuktaki düğmelerle:</p>
-<ul>
-<li><strong>Sürüm Geçmişi</strong>: belgenin önceki hallerini görüp geri dönebilirsiniz.</li>
-<li><strong>Geri bağlantılar</strong>: sağdaki panelde bu belgenin bağlantı verdiği ve ona bağlantı veren belgeleri listeler. Dar bir pencerede gizli başlar; düğmeyle açılır ve uygulama seçiminizi hatırlar.</li>
-<li><strong>Dışa aktar</strong>: belgeyi Markdown, HTML ya da PDF olarak kaydeder.</li>
-</ul>
-<p>Metnin üstündeki <strong>Özellikler</strong> bölümü, başlığına tıklanarak katlanabilir; böylece her belgede katlı kalır.</p>
-<h2 id="baglantilar-etiketler-ve-ozellikler">Bağlantılar, etiketler ve özellikler</h2>
-<p>Belgede <code>[[</code> yazın ve açılan listeden bir belge seçin. Bağlantılar belge adıyla eşleşir; bir belgenin adını değiştirirseniz ona verilen bağlantıları da güncelleyin. Hedefi bulunamayan bağlantılar ayrıca işaretlenir.</p>
-<p>Etiketler belgeleri konuya göre gruplar; <strong>Etiketler</strong> panelinden birleştirebilir, yeniden adlandırabilir ya da kullanılmayanları silebilirsiniz. Özellikler (durum, sahip, tarih gibi alanlar) belgeye yapılandırılmış bilgi ekler.</p>
-<p>Sık kullandığınız belge düzenleri için <strong>Şablonlar</strong>'dan şablon oluşturun; yeni belge oluştururken şablonu seçmeniz yeterli.</p>
-<h2 id="gorevler">Görevler</h2>
-<p><strong>Görevler</strong> panelinde her görevin durumu, önceliği, başlangıç ve bitiş tarihi, tahmini süresi ve alt görevleri olabilir. Bir görevi belgeye ya da projeye bağlayabilir, belirli aralıklarla tekrarlanmasını sağlayabilirsiniz.</p>
-<ul>
-<li>Hatırlatıcı eklediğiniz görev zamanı gelince Windows bildirimi olarak görünür.</li>
-<li><strong>Ajanda</strong> bugün ve yaklaşan işleri, <strong>Takvim</strong> tarihli her şeyi, <strong>Panel</strong> çalışma alanının özetini gösterir.</li>
-<li>Projenin <strong>Yol Haritası</strong> sekmesinde kilometre taşları ve görevler zaman üzerinde durur.</li>
-</ul>
-<h2 id="gunluk-not-ve-hizli-not">Günlük not ve hızlı not</h2>
-<p><strong>Günlük Notlar</strong>, bir projeye değil o güne ait her şeyi toplar.</p>
-<p>Hızlı not için hangi programda olursanız olun <strong>Ctrl+Shift+Space</strong> tuşlarına basın, yazın ve <strong>Enter</strong>'a basın; yazdığınız bugünün notuna eklenir. Kısayolu Ayarlar &gt; Genel bölümünden değiştirebilir ya da kapatabilirsiniz.</p>
-<p>Pencereyi kapattığınızda uygulama sistem tepsisinde çalışmaya devam eder; hatırlatıcılar ve zamanlanmış yedekler böylece sürer. Tamamen kapatmak için tepsideki simgeye sağ tıklayıp <strong>Çıkış</strong>'ı seçin. Bu davranışı ve bilgisayar açılınca başlamayı Ayarlar &gt; Genel'den değiştirebilirsiniz.</p>
-<h2 id="tuval-ve-blueprint">Tuval ve blueprint</h2>
-<p><strong>Tuvaller</strong>'de sistemi kutular, notlar ve oklarla çizersiniz. Projeleri, belgeleri ve görevleri tuvale sürükleyerek onlara bağlı kutular oluşturabilirsiniz. Blueprint kutuları bir sistemin bileşenlerini ve aralarındaki ilişkileri türleriyle birlikte tutar.</p>
-<p>Tuvali PNG, SVG ya da PDF olarak dışa aktarabilirsiniz.</p>
-<h2 id="bilgi-grafigi">Bilgi grafiği</h2>
-<p><strong>Bilgi Grafiği</strong> (Ctrl+Shift+G) belgeler, görevler, etiketler ve ekler arasındaki bağlantıları bir ağ olarak gösterir. Hiçbir şeye bağlanmamış notları bulmak ve iki belge arasındaki yolu görmek için de kullanılır. Çok büyük bir grafikte (2.000'den fazla bağlantı) hızlı ve okunur kalması için yalnızca seçili düğümlerin bağlantıları çizilir; <strong>Tüm bağlantıları göster</strong> hepsini çizer.</p>
-<h2 id="arama-ve-komutlar">Arama ve komutlar</h2>
-<table>
-<thead>
-<tr>
-<th>Kısayol</th>
-<th>Ne yapar</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Ctrl+Shift+P</td>
-<td>Komut paleti: her işlemi adıyla bulun</td>
-</tr>
-<tr>
-<td>Ctrl+P</td>
-<td>Belgeye hızlıca git</td>
-</tr>
-<tr>
-<td>Ctrl+Shift+F</td>
-<td>Tüm çalışma alanında ara</td>
-</tr>
-<tr>
-<td>Ctrl+K</td>
-<td>Seçili metne bağlantı ekle</td>
-</tr>
-<tr>
-<td>Ctrl+,</td>
-<td>Ayarlar</td>
-</tr>
-<tr>
-<td>Ctrl+Shift+A</td>
-<td>Yapay zekâ çalışma alanı</td>
-</tr>
-<tr>
-<td>Ctrl+Shift+G</td>
-<td>Bilgi grafiği</td>
-</tr>
-<tr>
-<td>Ctrl+Shift+Space</td>
-<td>Hızlı not (her programdan)</td>
-</tr>
-</tbody>
-</table>
-<p>Kısayolların tamamını Ayarlar &gt; Klavye Kısayolları'nda görüp değiştirebilirsiniz. Makrolar birkaç komutu sırayla çalıştırır; otomasyon kuralları bir olay olduğunda (örneğin uygulama açıldığında ya da bir hatırlatıcının zamanı geldiğinde) bir işlem yapar.</p>
-<h2 id="klavye-ve-ekran-okuyucular">Klavye ve ekran okuyucular</h2>
-<p>Ana ekranlar fare olmadan kullanılabilir. <strong>Tab</strong> düğmeler ve alanlar arasında gezinir, odaktaki öğe çerçeveyle gösterilir; <strong>Esc</strong> bir pencereyi ya da paneli kapatır; ok tuşları komut paletinde, arama sonuçlarında ve görev listesinde gezinir, <strong>Enter</strong> seçili öğeyi açar. Komut paletinde <strong>Alt+P</strong> seçili komutu en üste sabitler, <strong>Alt+S</strong> favorilere ekler.</p>
-<p>Yalnızca simge gösteren düğmelerin, Ekran Okuyucusu ya da NVDA gibi ekran okuyucuların seslendirdiği birer adı vardır; her alan etiketlidir. İki temadaki metinler de WCAG AA kontrast düzeyine göre denetlenir. Açık ve koyu tema arasında geçiş yapmak ya da Windows'u izlemek için Ayarlar &gt; Görünüm'ü kullanın.</p>
-<h2 id="yapay-zeka">Yapay zekâ</h2>
-<p>Yapay zekâ isteğe bağlıdır ve kapalı başlar. Kullanmak için Ayarlar &gt; AI ve Gizlilik bölümünden bir sağlayıcı seçin:</p>
-<ul>
-<li><strong>OpenAI, Anthropic, Gemini</strong>: kendi API anahtarınızı girersiniz. Anahtar, Windows'un şifreli deposunda saklanır. Yapay zekâya gönderdiğiniz içerik o sağlayıcıya gider ve onun koşullarına tabidir.</li>
-<li><strong>Ollama</strong>: bilgisayarınızda çalışan bir model. İçerik bilgisayarınızdan çıkmaz.</li>
-</ul>
-<p><strong>Çevrim dışı mod</strong> açıkken yalnızca yerel sağlayıcılar seçilebilir. Çalışma alanı bazında yapay zekâyı tamamen kapatmak da mümkündür.</p>
-<h2 id="disa-aktarma-tasima-ve-yedek">Dışa aktarma, taşıma ve yedek</h2>
-<ul>
-<li><strong>Dışa aktarma</strong>: belgeleri Markdown, HTML, PDF ya da gezinilebilir statik site olarak kaydedin.</li>
-<li><strong>.atlas paketi</strong>: bir çalışma alanını ya da projeyi tek dosya olarak dışa aktarın; başka bir bilgisayarda içe aktarın. İçe aktarma mevcut hiçbir şeyi silmez; aynı adlı öğeler kopya olarak eklenir. Bir .atlas dosyasına çift tıklamak da içe aktarmayı başlatır.</li>
-<li><strong>Yedekler</strong>: Ayarlar &gt; Yedeklemeler bölümünden günlük ya da haftalık otomatik yedek açın, kaç tane saklanacağını seçin. Uygulama ayrıca bir çalışma alanı yeni sürüme yükseltilmeden önce yedek alır. Bir yedeği geri yüklemek içeriğini mevcut verilerin yanına kopya olarak ekler.</li>
-</ul>
-<p>Yedekler <code>%APPDATA%\Tefekti Atlas\backups</code> altında tutulur; çalışma alanı klasörü silinse bile kalır.</p>
-<h2 id="bilgisayarlar-arasi-esitleme">Bilgisayarlar arası eşitleme</h2>
-<p>Aynı çalışma alanını birden fazla bilgisayarda kullanmak için OneDrive, Dropbox, Google Drive gibi zaten kullandığınız bir bulut klasörünü aracı yaparsınız; hesap ya da bizim bir sunucumuz gerekmez.</p>
-<ol>
-<li>İlk bilgisayarda <strong>Ayarlar &gt; Eşitleme &gt; Klasör seç ve başlat</strong> ile bulut klasörünüzün içinde bir klasör seçin. İçinde &quot;Çalışma alanı adı - Atlas&quot; adlı bir klasör oluşur.</li>
-<li>Bulut hizmeti klasörü diğer bilgisayara kopyaladıktan sonra, orada çalışma alanı ekranında <strong>Eşitlenmiş çalışma alanına katıl</strong>'ı seçip bu klasörü ve çalışma alanının duracağı yeri gösterin.</li>
-</ol>
-<p>Değişiklikler birkaç saniye içinde klasöre yazılır, diğer bilgisayarlarda en geç yarım dakikada görünür. Aynı belge iki bilgisayarda aynı anda düzenlenirse son yapılan değişiklik kalır; diğer metin kaybolmaz, belgenin sürüm geçmişine kaydedilir.</p>
-<p>Çalışma alanı klasörünün kendisini bulut klasörüne koymayın; içindeki veritabanı kullanılırken kopyalanırsa bozulabilir. Eşitleme yedeğin yerini tutmaz: bir bilgisayarda silinen bir şey diğerlerinden de silinir.</p>
-<p>Her bilgisayar kendi adıyla listelenir; bu adı Ayarlar &gt; Eşitleme'den değiştirebilirsiniz. Eski değişiklik dosyaları her bilgisayar okuduktan sonra temizlenir, böylece klasör durmadan büyümez; uzun süre kapalı kalan bir bilgisayar bir özetten kaldığı yere gelir.</p>
-<h2 id="eklentiler">Eklentiler</h2>
-<p>Eklentiler komutlar ve küçük araçlar ekler: alttaki durum çubuğunda bir öğe, başlıkta bir düğme, sağda bir panel (başlıktaki panel düğmesiyle açılır), ana sayfada bir kart ya da editörün veya tuvalin sağ tık menüsünde bir seçenek. Eklentilerinizi görmek için komut paletinden <strong>Eklenti Yöneticisini Aç</strong>'ı, bu web sitesinde yayımlananlara göz atmak için <strong>Eklenti Mağazasını Aç</strong>'ı çalıştırın. Her eklenti, yüklemeden önce neler yapabileceğini gösterir; verilerinizi değiştirebilen ya da bildirim gösteren izinler eklenti ilk başladığında bir kez daha sorulur ve hepsini Eklenti Yöneticisi'nden geri alabilirsiniz. Yeni bir sürüm çıktığında mağaza güncellemeyi de önerir.</p>
-<p>Eklentiler internetten ve dosyalarınızdan yalıtılmış çalışır: kodları ne denerse denesin yalnızca izin verdiğiniz şeylere ulaşır. Kendi yaptığınız ya da başka yerden edindiğiniz bir eklentiyi Eklenti Yöneticisi'ndeki <strong>Klasörden Yükle…</strong> ile kurabilirsiniz.</p>
-<h2 id="guncellemeler">Güncellemeler</h2>
-<p>Uygulama, bu web sitesinde yeni bir sürüm yayımlanıp yayımlanmadığını düzenli olarak denetler. Yeni sürüm varsa pencerenin altında bir bildirim görürsünüz; <strong>İndirme sayfasını aç</strong> sizi <a href="/indir/">indirme sayfasına</a> götürür. Yeni kurulum dosyasını indirip çalıştırın; verileriniz korunur. Neler değiştiğini <a href="/surumler/">sürüm notlarında</a> bulabilirsiniz.</p>
-<p>Ayarlar &gt; Hakkında bölümünden elle denetleyebilir ya da <strong>Yeni sürümleri denetle</strong>'yi kapatabilirsiniz.</p>
-<h2 id="sorun-oldugunda">Sorun olduğunda</h2>
-<ul>
-<li>Uygulama beklenmedik şekilde kapanırsa bir sonraki açılışta bunu söyler ve rapor kaydetmenizi önerir. Rapor yalnızca siz kaydettiğinizde oluşur ve kendiliğinden hiçbir yere gönderilmez.</li>
-<li>Ayarlar &gt; Gelişmiş bölümünde <strong>Tanılamayı Dışa Aktar</strong> aynı raporu, <strong>Bütünlüğü Kontrol Et</strong> veritabanı denetimini yapar, <strong>Veritabanını İyileştir</strong> dosyayı sıkıştırıp arama dizinini düzenler (çok şey sildikten sonra işe yarar); <strong>Günlük Klasörünü Aç</strong> hata kayıtlarını gösterir.</li>
-<li>Raporda belgelerinizin içeriği bulunmaz; kullanıcı ve çalışma alanı klasörlerinin adları gizlenir. Göndermeden önce açıp okuyabilirsiniz.</li>
-</ul>
-<p>Geri bildiriminizi geri bildirim adresi yakında burada olacak üzerinden iletebilirsiniz.</p>
-
-      </div>
+    <main id="content">
+      <section class="guide-hero blueprint on-dark">
+        <div class="wrap">
+          <p class="eyebrow">30 sayfa</p>
+          <h1>Kullanım kılavuzu</h1>
+          <p class="lead">Atlas’ın her bölümü, uygulamadaki adlarıyla ve adım adım. Aradığınızı bulmak için yazmaya başlayın.</p>
+          <div class="search" data-index="/kilavuz/search.json" data-empty="Sonuç yok. Farklı bir sözcük deneyin.">
+            <input type="search" placeholder="Kılavuzda ara" aria-label="Kılavuzda ara" role="combobox" aria-expanded="false" aria-controls="hero-search" aria-autocomplete="list" autocomplete="off" spellcheck="false">
+            <kbd aria-hidden="true">/</kbd>
+            <ul class="search-results" id="hero-search" role="listbox" aria-label="Kılavuzda ara" hidden></ul>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="wrap">
+          <div class="sections">
+          <article>
+            <span class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.5l5 3.5-5 3.5z"/></svg></span>
+            <h2>Başlarken</h2>
+            <p>Kurulum, temel kavramlar ve ilk çalışma alanı.</p>
+            <ul><li><a href="/kilavuz/baslarken/">Başlarken</a></li><li><a href="/kilavuz/kurulum/">Kurulum</a></li><li><a href="/kilavuz/calisma-alanlari/">Çalışma alanları</a></li></ul>
+          </article>
+          <article>
+            <span class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg></span>
+            <h2>Yazma</h2>
+            <p>Belgeler, bağlantılar, etiketler, şablonlar ve ekler.</p>
+            <ul><li><a href="/kilavuz/belgeler/">Belgeler</a></li><li><a href="/kilavuz/baglantilar/">Bağlantılar</a></li><li><a href="/kilavuz/etiketler-ve-ozellikler/">Etiketler ve özellikler</a></li><li><a href="/kilavuz/sablonlar/">Şablonlar</a></li><li><a href="/kilavuz/surum-gecmisi/">Sürüm geçmişi</a></li><li><a href="/kilavuz/ekler/">Ekler ve Medya Kitaplığı</a></li></ul>
+          </article>
+          <article>
+            <span class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4M8 14h3"/></svg></span>
+            <h2>Planlama</h2>
+            <p>Projeler, görevler, takvim ve günlük notlar.</p>
+            <ul><li><a href="/kilavuz/projeler/">Projeler</a></li><li><a href="/kilavuz/gorevler/">Görevler</a></li><li><a href="/kilavuz/takvim-ve-ajanda/">Takvim ve ajanda</a></li><li><a href="/kilavuz/gunluk-notlar/">Günlük notlar ve hızlı not</a></li></ul>
+          </article>
+          <article>
+            <span class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="7" height="6" rx="1"/><rect x="14" y="14" width="7" height="6" rx="1"/><path d="M10 7h4a3 3 0 0 1 3 3v4"/></svg></span>
+            <h2>Görselleştirme</h2>
+            <p>Tuval, blueprint ve bilgi grafiği.</p>
+            <ul><li><a href="/kilavuz/tuval/">Tuval</a></li><li><a href="/kilavuz/blueprint/">Blueprint</a></li><li><a href="/kilavuz/bilgi-grafigi/">Bilgi grafiği</a></li></ul>
+          </article>
+          <article>
+            <span class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3L5 13h6l-1 8 8-10h-6z"/></svg></span>
+            <h2>Hızlı çalışma</h2>
+            <p>Arama, komut paleti, kısayollar ve otomasyon.</p>
+            <ul><li><a href="/kilavuz/arama/">Arama ve komut paleti</a></li><li><a href="/kilavuz/kisayollar/">Klavye kısayolları</a></li><li><a href="/kilavuz/otomasyon/">Otomasyon</a></li></ul>
+          </article>
+          <article>
+            <span class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg></span>
+            <h2>Yapay zekâ</h2>
+            <p>Sağlayıcılar, gizlilik ve yapay zekâ eylemleri.</p>
+            <ul><li><a href="/kilavuz/yapay-zeka/">Yapay zekâ</a></li></ul>
+          </article>
+          <article>
+            <span class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/></svg></span>
+            <h2>Verileriniz</h2>
+            <p>Dışa aktarma, .atlas paketleri, yedek ve eşitleme.</p>
+            <ul><li><a href="/kilavuz/disa-aktarma/">Dışa aktarma</a></li><li><a href="/kilavuz/atlas-paketleri/">.atlas paketleri</a></li><li><a href="/kilavuz/yedekler/">Yedekler</a></li><li><a href="/kilavuz/esitleme/">Bilgisayarlar arası eşitleme</a></li></ul>
+          </article>
+          <article>
+            <span class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg></span>
+            <h2>Özelleştirme</h2>
+            <p>Ayarlar, eklentiler ve erişilebilirlik.</p>
+            <ul><li><a href="/kilavuz/ayarlar/">Ayarlar</a></li><li><a href="/kilavuz/eklentileri-kullanmak/">Eklentileri kullanmak</a></li><li><a href="/kilavuz/eklenti-gelistirme/">Eklenti geliştirme</a></li><li><a href="/kilavuz/erisilebilirlik/">Erişilebilirlik</a></li></ul>
+          </article>
+          <article>
+            <span class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6v.6M12 17h.01"/></svg></span>
+            <h2>Yardım</h2>
+            <p>Sorun giderme ve sık sorulan sorular.</p>
+            <ul><li><a href="/kilavuz/sorun-giderme/">Sorun giderme</a></li><li><a href="/kilavuz/sss/">Sık sorulan sorular</a></li></ul>
+          </article>
+          </div>
+        </div>
+      </section>
     </main>
     <footer class="site-footer">
-      <div class="wrap footer-row">
-        <nav aria-label="Alt menü"><a href="/gizlilik/">Gizlilik</a><a href="/kosullar/">Kullanım Koşulları</a><a href="/surumler/">Sürüm notları</a><a href="/kilavuz/">Kılavuz</a></nav>
-        <p>© 2026 Tefekti Studio</p>
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <a class="brand" href="/"><img src="/icon.png" alt="" width="24" height="24">Tefekti Atlas</a>
+            <p>Sistemleri geliştirmeden önce tasarlamak için yerel bir çalışma alanı.</p>
+          </div>
+          <div>
+            <h2>Ürün</h2>
+            <ul><li><a href="/#ozellikler">Özellikler</a></li><li><a href="/indir/">İndir</a></li><li><a href="/surumler/">Sürüm notları</a></li><li><a href="/yol-haritasi/">Yol haritası</a></li><li><a href="/eklentiler/">Eklentiler</a></li></ul>
+          </div>
+          <div>
+            <h2>Kılavuz</h2>
+            <ul><li><a href="/kilavuz/baslarken/">Başlarken</a></li><li><a href="/kilavuz/kisayollar/">Kısayollar</a></li><li><a href="/kilavuz/eklenti-gelistirme/">Eklenti geliştirme</a></li><li><a href="/kilavuz/sorun-giderme/">Sorun giderme</a></li></ul>
+          </div>
+          <div>
+            <h2>Destek</h2>
+            <ul><li><a href="/iletisim/">İletişim</a></li><li><a href="/beta/">Beta programı</a></li><li><a href="/surumler/feed.xml">Sürüm akışı (RSS)</a></li></ul>
+          </div>
+          <div>
+            <h2>Yasal</h2>
+            <ul><li><a href="/gizlilik/">Gizlilik</a></li><li><a href="/kosullar/">Kullanım koşulları</a></li></ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2026 Tefekti Studio. Tüm hakları saklıdır.</p>
+          <p><a href="mailto:contact@tefektistudio.com">contact@tefektistudio.com</a> · <a href="/en/guide/" hreflang="en" lang="en">English</a></p>
+        </div>
       </div>
     </footer>
   </body>

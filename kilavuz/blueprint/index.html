@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Blueprint · Kullanım kılavuzu · Tefekti Atlas</title>
+    <meta name="description" content="Sistem bileşenlerini yirmi türle çizmek, aralarındaki ilişkileri adlandırmak, döngüleri ve kopuk bileşenleri bulan doğrulama ve blueprint&#39;ten görev üretmek.">
+    <link rel="canonical" href="https://atlas.tefektistudio.com/kilavuz/blueprint/">
+    <link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/blueprint/">
+    <link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/blueprint/">
+    <link rel="alternate" hreflang="x-default" href="https://atlas.tefektistudio.com/kilavuz/blueprint/">
+    
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Tefekti Atlas">
+    <meta property="og:title" content="Blueprint · Kullanım kılavuzu · Tefekti Atlas">
+    <meta property="og:description" content="Sistem bileşenlerini yirmi türle çizmek, aralarındaki ilişkileri adlandırmak, döngüleri ve kopuk bileşenleri bulan doğrulama ve blueprint&#39;ten görev üretmek.">
+    <meta property="og:locale" content="tr_TR">
+    <meta property="og:url" content="https://atlas.tefektistudio.com/kilavuz/blueprint/">
+    <meta property="og:image" content="https://atlas.tefektistudio.com/screenshots/tr/editor.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#050c1b">
+    <link rel="icon" type="image/png" href="/icon.png">
+    <link rel="preload" href="/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="alternate" type="application/rss+xml" title="Tefekti Atlas sürüm notları" href="/surumler/feed.xml">
+    
+    <script src="/site.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#content">İçeriğe geç</a>
+    <header class="site-header">
+      <div class="wrap header-row">
+        <a class="brand" href="/"><img src="/icon.png" alt="" width="28" height="28">Tefekti Atlas</a>
+        <nav class="site-nav" aria-label="Ana menü"><a href="/#ozellikler">Özellikler</a><a href="/kilavuz/" aria-current="page">Kılavuz</a><a href="/eklentiler/">Eklentiler</a><a href="/surumler/">Sürümler</a><a href="/yol-haritasi/">Yol haritası</a></nav>
+        <div class="header-actions">
+          <a class="lang" href="/en/guide/blueprint/" hreflang="en" lang="en">English</a>
+          <a class="button small" href="/indir/">İndir</a>
+          <details class="menu">
+            <summary aria-label="Menü"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+            <nav aria-label="Menü"><a href="/#ozellikler">Özellikler</a><a href="/kilavuz/" aria-current="page">Kılavuz</a><a href="/eklentiler/">Eklentiler</a><a href="/surumler/">Sürümler</a><a href="/yol-haritasi/">Yol haritası</a><a href="/indir/">İndir</a></nav>
+          </details>
+        </div>
+      </div>
+    </header>
+    <main id="content">
+      <div class="wrap docs">
+        <aside class="docs-side">
+          <details open>
+            <summary>Kılavuz menüsü</summary>
+            <div class="search" data-index="/kilavuz/search.json" data-empty="Sonuç yok. Farklı bir sözcük deneyin.">
+            <input type="search" placeholder="Kılavuzda ara" aria-label="Kılavuzda ara" role="combobox" aria-expanded="false" aria-controls="side-search" aria-autocomplete="list" autocomplete="off" spellcheck="false">
+            <kbd aria-hidden="true">/</kbd>
+            <ul class="search-results" id="side-search" role="listbox" aria-label="Kılavuzda ara" hidden></ul>
+          </div>
+            <h2>Başlarken</h2>
+            <ul><li><a href="/kilavuz/baslarken/">Başlarken</a></li><li><a href="/kilavuz/kurulum/">Kurulum</a></li><li><a href="/kilavuz/calisma-alanlari/">Çalışma alanları</a></li></ul>
+            <h2>Yazma</h2>
+            <ul><li><a href="/kilavuz/belgeler/">Belgeler</a></li><li><a href="/kilavuz/baglantilar/">Bağlantılar</a></li><li><a href="/kilavuz/etiketler-ve-ozellikler/">Etiketler ve özellikler</a></li><li><a href="/kilavuz/sablonlar/">Şablonlar</a></li><li><a href="/kilavuz/surum-gecmisi/">Sürüm geçmişi</a></li><li><a href="/kilavuz/ekler/">Ekler ve Medya Kitaplığı</a></li></ul>
+            <h2>Planlama</h2>
+            <ul><li><a href="/kilavuz/projeler/">Projeler</a></li><li><a href="/kilavuz/gorevler/">Görevler</a></li><li><a href="/kilavuz/takvim-ve-ajanda/">Takvim ve ajanda</a></li><li><a href="/kilavuz/gunluk-notlar/">Günlük notlar ve hızlı not</a></li></ul>
+            <h2>Görselleştirme</h2>
+            <ul><li><a href="/kilavuz/tuval/">Tuval</a></li><li><a href="/kilavuz/blueprint/" aria-current="page">Blueprint</a></li><li><a href="/kilavuz/bilgi-grafigi/">Bilgi grafiği</a></li></ul>
+            <h2>Hızlı çalışma</h2>
+            <ul><li><a href="/kilavuz/arama/">Arama ve komut paleti</a></li><li><a href="/kilavuz/kisayollar/">Klavye kısayolları</a></li><li><a href="/kilavuz/otomasyon/">Otomasyon</a></li></ul>
+            <h2>Yapay zekâ</h2>
+            <ul><li><a href="/kilavuz/yapay-zeka/">Yapay zekâ</a></li></ul>
+            <h2>Verileriniz</h2>
+            <ul><li><a href="/kilavuz/disa-aktarma/">Dışa aktarma</a></li><li><a href="/kilavuz/atlas-paketleri/">.atlas paketleri</a></li><li><a href="/kilavuz/yedekler/">Yedekler</a></li><li><a href="/kilavuz/esitleme/">Bilgisayarlar arası eşitleme</a></li></ul>
+            <h2>Özelleştirme</h2>
+            <ul><li><a href="/kilavuz/ayarlar/">Ayarlar</a></li><li><a href="/kilavuz/eklentileri-kullanmak/">Eklentileri kullanmak</a></li><li><a href="/kilavuz/eklenti-gelistirme/">Eklenti geliştirme</a></li><li><a href="/kilavuz/erisilebilirlik/">Erişilebilirlik</a></li></ul>
+            <h2>Yardım</h2>
+            <ul><li><a href="/kilavuz/sorun-giderme/">Sorun giderme</a></li><li><a href="/kilavuz/sss/">Sık sorulan sorular</a></li></ul>
+          </details>
+        </aside>
+        <article class="docs-main">
+          <p class="crumbs"><a href="/kilavuz/">Kullanım kılavuzu</a> / Görselleştirme</p>
+          <h1>Blueprint</h1>
+          <p class="lead">Sistem bileşenlerini yirmi türle çizmek, aralarındaki ilişkileri adlandırmak, döngüleri ve kopuk bileşenleri bulan doğrulama ve blueprint&#39;ten görev üretmek.</p>
+          <div class="prose">
+<p>Blueprint, bir sistemi geliştirmeden önce bileşenleriyle ve aralarındaki ilişkilerle çizmenin yoludur. Sıradan bir kutudan farkı, her bileşenin bir türü ve her çizginin bir anlamı olmasıdır. Atlas bu bilgiyle tasarımınızı denetleyebilir ve ondan görev üretebilir.</p>
+<h2 id="blueprint-kutusu-ekleme">Blueprint kutusu ekleme</h2>
+<ul>
+<li>Tuval araç çubuğundaki <strong>Blueprint</strong> aracını seçip tuvale tıklayın.</li>
+<li>Ya da komut paletinden <strong>Blueprint Düğümü Oluştur</strong>'u çalıştırın.</li>
+<li>Projenin <strong>Şema</strong> sekmesindeki <strong>Yeni Şema</strong>, blueprint modunda yeni bir tuval açar.</li>
+</ul>
+<p>Kutunun <strong>Başlık</strong> ve <strong>Açıklama</strong> alanlarını doldurun, <strong>Blueprint alt türü</strong> listesinden türünü seçin.</p>
+<h2 id="bilesen-turleri">Bileşen türleri</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Tür</th>
+<th>Örnek</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Sistem</strong></td>
+<td>Bütün bir ürün ya da alt sistem</td>
+</tr>
+<tr>
+<td><strong>Servis</strong></td>
+<td>Kendi başına çalışan bir arka uç servisi</td>
+</tr>
+<tr>
+<td><strong>Bileşen</strong></td>
+<td>Bir servisin ya da cihazın parçası</td>
+</tr>
+<tr>
+<td><strong>API</strong></td>
+<td>Dışarıya açılan bir arayüz</td>
+</tr>
+<tr>
+<td><strong>Veritabanı</strong></td>
+<td>Kalıcı veri</td>
+</tr>
+<tr>
+<td><strong>Kuyruk</strong></td>
+<td>Mesaj kuyruğu</td>
+</tr>
+<tr>
+<td><strong>Harici Sistem</strong></td>
+<td>Sizin denetiminizde olmayan bir sistem</td>
+</tr>
+<tr>
+<td><strong>Kullanıcı</strong></td>
+<td>Sistemi kullanan kişi ya da rol</td>
+</tr>
+<tr>
+<td><strong>Girdi</strong> / <strong>Çıktı</strong></td>
+<td>Sisteme giren ve çıkan veri</td>
+</tr>
+<tr>
+<td><strong>Süreç</strong></td>
+<td>Bir işleme adımı</td>
+</tr>
+<tr>
+<td><strong>Karar</strong></td>
+<td>Koşula göre dallanma</td>
+</tr>
+<tr>
+<td><strong>Önbellek</strong></td>
+<td>Geçici veri deposu</td>
+</tr>
+<tr>
+<td><strong>Olay</strong></td>
+<td>Sistemde olan bir şey</td>
+</tr>
+<tr>
+<td><strong>Depolama</strong></td>
+<td>Dosya ya da nesne deposu</td>
+</tr>
+<tr>
+<td><strong>Kimlik Doğrulama</strong></td>
+<td>Giriş ve yetki</td>
+</tr>
+<tr>
+<td><strong>Çalışan Süreç</strong></td>
+<td>Arka planda iş yapan süreç</td>
+</tr>
+<tr>
+<td><strong>Ağ Geçidi</strong></td>
+<td>Trafiği yönlendiren giriş noktası</td>
+</tr>
+<tr>
+<td><strong>Fonksiyon</strong></td>
+<td>Tek bir işlev</td>
+</tr>
+<tr>
+<td><strong>Modül</strong></td>
+<td>Kodun bir parçası</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="iliskiler">İlişkiler</h2>
+<p>Bir çizgiye anlam vermek için çizgiye sağ tıklayıp <strong>İlişkiyi Düzenle</strong>'yi seçin (iki kutu seçiliyken komut paletindeki <strong>İlişkiyi Düzenle</strong> de olur). <strong>İlişki belirle</strong> penceresinde sık kullanılanlar önde, <strong>Daha fazla…</strong> ile tamamı görünür:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>İlişki</th>
+<th>Anlamı</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Referans Verir</strong></td>
+<td>A, B'den söz eder</td>
+</tr>
+<tr>
+<td><strong>İlgili</strong></td>
+<td>Aralarında genel bir ilişki var</td>
+</tr>
+<tr>
+<td><strong>Bağımlı</strong></td>
+<td>A çalışmak için B'ye ihtiyaç duyar</td>
+</tr>
+<tr>
+<td><strong>İçerir</strong></td>
+<td>A, B'yi kapsar</td>
+</tr>
+<tr>
+<td><strong>Engeller</strong></td>
+<td>A bitmeden B ilerleyemez</td>
+</tr>
+<tr>
+<td><strong>Türetilmiş</strong></td>
+<td>A, B'den türetildi</td>
+</tr>
+<tr>
+<td><strong>Tetikler</strong></td>
+<td>A olunca B başlar</td>
+</tr>
+<tr>
+<td><strong>Uygular</strong></td>
+<td>A, B'deki tanımı gerçekleştirir</td>
+</tr>
+<tr>
+<td><strong>Bağlanır</strong></td>
+<td>A, B'ye bağlantı kurar</td>
+</tr>
+<tr>
+<td><strong>Kopyasıdır</strong></td>
+<td>A, B'nin kopyasıdır</td>
+</tr>
+<tr>
+<td><strong>Gerektirir</strong></td>
+<td>A, B olmadan olmaz</td>
+</tr>
+<tr>
+<td><strong>Üretir</strong></td>
+<td>A, B'yi üretir</td>
+</tr>
+<tr>
+<td><strong>Tüketir</strong></td>
+<td>A, B'yi kullanır</td>
+</tr>
+<tr>
+<td><strong>Aittir</strong></td>
+<td>A, B'nin parçasıdır</td>
+</tr>
+</tbody>
+</table></div>
+<p>İlişkiye bir <strong>Etiket</strong> de ekleyebilirsiniz, örneğin &quot;HTTPS&quot; ya da &quot;saniyede 100 istek&quot;. <strong>İlişkiyi Kaldır</strong> ilişkiyi siler, çizgi kalır.</p>
+<h2 id="dogrulama">Doğrulama</h2>
+<p>Komut paletinden <strong>Blueprint'i Doğrula</strong>'yı çalıştırın. Atlas tasarımı şu sorunlar için denetler:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Sorun</th>
+<th>Ne demek</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Hiçbir şeye bağlı değil</strong></td>
+<td>Tek başına kalmış bileşen; unutulmuş bir parça olabilir</td>
+</tr>
+<tr>
+<td><strong>Yinelenen ilişki</strong></td>
+<td>Aynı iki bileşen arasında aynı ilişki iki kez çizilmiş</td>
+</tr>
+<tr>
+<td><strong>Döngüsel bağımlılık</strong></td>
+<td>A, B'ye; B de A'ya bağımlı; başlatma sırası belirsiz</td>
+</tr>
+<tr>
+<td><strong>Eksik varlık referansı</strong></td>
+<td>Kutu, artık olmayan bir kayda bağlı</td>
+</tr>
+<tr>
+<td><strong>Çelişkili ilişki yönü</strong></td>
+<td>Aynı ilişki iki yöne çizilmiş</td>
+</tr>
+<tr>
+<td><strong>Erişilemeyen referans</strong></td>
+<td>Kutu, silinmiş ya da erişilemeyen bir kayda işaret ediyor</td>
+</tr>
+</tbody>
+</table></div>
+<p>Sorun yoksa &quot;Sorun bulunamadı.&quot; yazar.</p>
+<h2 id="bagimliliklar-paneli">Bağımlılıklar paneli</h2>
+<p>Tek bir bileşen seçip <strong>Bağımlılıkları Göster</strong>'e tıklayın. Panel <strong>Gelen</strong> ve <strong>Giden</strong> ilişkileri listeler. &quot;Bu servisi değiştirirsem neler etkilenir?&quot; sorusunu yanıtlamanın en hızlı yolu budur. <strong>Bağlantıları Vurgula</strong> da tuvalde yalnızca bu bileşeni ve komşularını bırakır.</p>
+<h2 id="tasarimdan-ise-gecmek">Tasarımdan işe geçmek</h2>
+<p>Tasarım hazır olduğunda bileşenleri gerçek kayıtlara dönüştürebilirsiniz:</p>
+<ol>
+<li>Dönüştürmek istediğiniz blueprint kutularını seçin.</li>
+<li>Komut paletinden <strong>Blueprint'ten Görev Oluştur</strong>, <strong>Blueprint'ten Belge Oluştur</strong> ya da <strong>Blueprint'ten Proje Oluştur</strong>'u çalıştırın.</li>
+<li>Önizlemede oluşturulacakları görün ve onaylayın.</li>
+</ol>
+<p>Her kutunun başlığıyla bir görev, belge ya da proje oluşur. Bu işlem tuvalden geri alınamaz.</p>
+<blockquote class="callout callout-tip" data-label="İpucu">
+<p>Bir servis için önce blueprint kutusunu çizin, sonra <strong>Blueprint'ten Belge Oluştur</strong> ile o servisin tasarım belgesini açın. Belgeyi yazdıkça bilgi grafiğinde servis ile belgesi bir arada görünür.</p>
+</blockquote>
+<h2 id="hazir-blueprint-ler">Hazır blueprint'ler</h2>
+<p>Komut paletinde birkaç blueprint tek adımda oluşturulur: <strong>Yazılım Mimarisi Oluştur</strong>, <strong>İş Akışı Blueprint'i Oluştur</strong>, <strong>Bilgi Haritası Oluştur</strong>, <strong>Proje Mimarisi Oluştur</strong> ve <strong>Sistem Mimarisi Oluştur</strong>. Daha fazlası <a href="/kilavuz/tuval/">Tuval</a> sayfasındaki şablonlarda.</p>
+<h2 id="bilgi-grafiginden-blueprint">Bilgi grafiğinden blueprint</h2>
+<p>Bilgi grafiğinde düğümleri seçip <strong>Seçimden Blueprint Oluştur</strong> ile, kayıtları ve aralarındaki ilişkileri koruyarak yeni bir blueprint tuvali açabilirsiniz. Ayrıntılar: <a href="/kilavuz/bilgi-grafigi/">Bilgi grafiği</a>.</p>
+
+          </div>
+          <nav class="pager" aria-label="Önceki / Sonraki">
+            <a class="previous" href="/kilavuz/tuval/" rel="prev"><span>← Önceki</span>Tuval</a>
+            <a class="next" href="/kilavuz/bilgi-grafigi/" rel="next"><span>Sonraki →</span>Bilgi grafiği</a>
+          </nav>
+          <p class="helpful">Bu sayfada eksik ya da yanlış bir şey mi var? <a href="mailto:contact@tefektistudio.com">contact@tefektistudio.com</a> adresine yazın.</p>
+        </article>
+        <nav class="toc" aria-label="Bu sayfada">
+          <p>Bu sayfada</p>
+          <ol><li><a href="#blueprint-kutusu-ekleme">Blueprint kutusu ekleme</a></li><li><a href="#bilesen-turleri">Bileşen türleri</a></li><li><a href="#iliskiler">İlişkiler</a></li><li><a href="#dogrulama">Doğrulama</a></li><li><a href="#bagimliliklar-paneli">Bağımlılıklar paneli</a></li><li><a href="#tasarimdan-ise-gecmek">Tasarımdan işe geçmek</a></li><li><a href="#hazir-blueprint-ler">Hazır blueprint&#39;ler</a></li><li><a href="#bilgi-grafiginden-blueprint">Bilgi grafiğinden blueprint</a></li></ol>
+        </nav>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <a class="brand" href="/"><img src="/icon.png" alt="" width="24" height="24">Tefekti Atlas</a>
+            <p>Sistemleri geliştirmeden önce tasarlamak için yerel bir çalışma alanı.</p>
+          </div>
+          <div>
+            <h2>Ürün</h2>
+            <ul><li><a href="/#ozellikler">Özellikler</a></li><li><a href="/indir/">İndir</a></li><li><a href="/surumler/">Sürüm notları</a></li><li><a href="/yol-haritasi/">Yol haritası</a></li><li><a href="/eklentiler/">Eklentiler</a></li></ul>
+          </div>
+          <div>
+            <h2>Kılavuz</h2>
+            <ul><li><a href="/kilavuz/baslarken/">Başlarken</a></li><li><a href="/kilavuz/kisayollar/">Kısayollar</a></li><li><a href="/kilavuz/eklenti-gelistirme/">Eklenti geliştirme</a></li><li><a href="/kilavuz/sorun-giderme/">Sorun giderme</a></li></ul>
+          </div>
+          <div>
+            <h2>Destek</h2>
+            <ul><li><a href="/iletisim/">İletişim</a></li><li><a href="/beta/">Beta programı</a></li><li><a href="/surumler/feed.xml">Sürüm akışı (RSS)</a></li></ul>
+          </div>
+          <div>
+            <h2>Yasal</h2>
+            <ul><li><a href="/gizlilik/">Gizlilik</a></li><li><a href="/kosullar/">Kullanım koşulları</a></li></ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2026 Tefekti Studio. Tüm hakları saklıdır.</p>
+          <p><a href="mailto:contact@tefektistudio.com">contact@tefektistudio.com</a> · <a href="/en/guide/blueprint/" hreflang="en" lang="en">English</a></p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

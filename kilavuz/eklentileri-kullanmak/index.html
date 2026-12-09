@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Eklentileri kullanmak · Kullanım kılavuzu · Tefekti Atlas</title>
+    <meta name="description" content="Eklenti mağazasından eklenti kurmak, izinleri incelemek ve geri almak, eklenti yöneticisi, eklentilerin göründüğü yerler, güncelleme ve klasörden kurulum.">
+    <link rel="canonical" href="https://atlas.tefektistudio.com/kilavuz/eklentileri-kullanmak/">
+    <link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/eklentileri-kullanmak/">
+    <link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/using-plugins/">
+    <link rel="alternate" hreflang="x-default" href="https://atlas.tefektistudio.com/kilavuz/eklentileri-kullanmak/">
+    
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Tefekti Atlas">
+    <meta property="og:title" content="Eklentileri kullanmak · Kullanım kılavuzu · Tefekti Atlas">
+    <meta property="og:description" content="Eklenti mağazasından eklenti kurmak, izinleri incelemek ve geri almak, eklenti yöneticisi, eklentilerin göründüğü yerler, güncelleme ve klasörden kurulum.">
+    <meta property="og:locale" content="tr_TR">
+    <meta property="og:url" content="https://atlas.tefektistudio.com/kilavuz/eklentileri-kullanmak/">
+    <meta property="og:image" content="https://atlas.tefektistudio.com/screenshots/tr/editor.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#050c1b">
+    <link rel="icon" type="image/png" href="/icon.png">
+    <link rel="preload" href="/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="alternate" type="application/rss+xml" title="Tefekti Atlas sürüm notları" href="/surumler/feed.xml">
+    
+    <script src="/site.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#content">İçeriğe geç</a>
+    <header class="site-header">
+      <div class="wrap header-row">
+        <a class="brand" href="/"><img src="/icon.png" alt="" width="28" height="28">Tefekti Atlas</a>
+        <nav class="site-nav" aria-label="Ana menü"><a href="/#ozellikler">Özellikler</a><a href="/kilavuz/" aria-current="page">Kılavuz</a><a href="/eklentiler/">Eklentiler</a><a href="/surumler/">Sürümler</a><a href="/yol-haritasi/">Yol haritası</a></nav>
+        <div class="header-actions">
+          <a class="lang" href="/en/guide/using-plugins/" hreflang="en" lang="en">English</a>
+          <a class="button small" href="/indir/">İndir</a>
+          <details class="menu">
+            <summary aria-label="Menü"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+            <nav aria-label="Menü"><a href="/#ozellikler">Özellikler</a><a href="/kilavuz/" aria-current="page">Kılavuz</a><a href="/eklentiler/">Eklentiler</a><a href="/surumler/">Sürümler</a><a href="/yol-haritasi/">Yol haritası</a><a href="/indir/">İndir</a></nav>
+          </details>
+        </div>
+      </div>
+    </header>
+    <main id="content">
+      <div class="wrap docs">
+        <aside class="docs-side">
+          <details open>
+            <summary>Kılavuz menüsü</summary>
+            <div class="search" data-index="/kilavuz/search.json" data-empty="Sonuç yok. Farklı bir sözcük deneyin.">
+            <input type="search" placeholder="Kılavuzda ara" aria-label="Kılavuzda ara" role="combobox" aria-expanded="false" aria-controls="side-search" aria-autocomplete="list" autocomplete="off" spellcheck="false">
+            <kbd aria-hidden="true">/</kbd>
+            <ul class="search-results" id="side-search" role="listbox" aria-label="Kılavuzda ara" hidden></ul>
+          </div>
+            <h2>Başlarken</h2>
+            <ul><li><a href="/kilavuz/baslarken/">Başlarken</a></li><li><a href="/kilavuz/kurulum/">Kurulum</a></li><li><a href="/kilavuz/calisma-alanlari/">Çalışma alanları</a></li></ul>
+            <h2>Yazma</h2>
+            <ul><li><a href="/kilavuz/belgeler/">Belgeler</a></li><li><a href="/kilavuz/baglantilar/">Bağlantılar</a></li><li><a href="/kilavuz/etiketler-ve-ozellikler/">Etiketler ve özellikler</a></li><li><a href="/kilavuz/sablonlar/">Şablonlar</a></li><li><a href="/kilavuz/surum-gecmisi/">Sürüm geçmişi</a></li><li><a href="/kilavuz/ekler/">Ekler ve Medya Kitaplığı</a></li></ul>
+            <h2>Planlama</h2>
+            <ul><li><a href="/kilavuz/projeler/">Projeler</a></li><li><a href="/kilavuz/gorevler/">Görevler</a></li><li><a href="/kilavuz/takvim-ve-ajanda/">Takvim ve ajanda</a></li><li><a href="/kilavuz/gunluk-notlar/">Günlük notlar ve hızlı not</a></li></ul>
+            <h2>Görselleştirme</h2>
+            <ul><li><a href="/kilavuz/tuval/">Tuval</a></li><li><a href="/kilavuz/blueprint/">Blueprint</a></li><li><a href="/kilavuz/bilgi-grafigi/">Bilgi grafiği</a></li></ul>
+            <h2>Hızlı çalışma</h2>
+            <ul><li><a href="/kilavuz/arama/">Arama ve komut paleti</a></li><li><a href="/kilavuz/kisayollar/">Klavye kısayolları</a></li><li><a href="/kilavuz/otomasyon/">Otomasyon</a></li></ul>
+            <h2>Yapay zekâ</h2>
+            <ul><li><a href="/kilavuz/yapay-zeka/">Yapay zekâ</a></li></ul>
+            <h2>Verileriniz</h2>
+            <ul><li><a href="/kilavuz/disa-aktarma/">Dışa aktarma</a></li><li><a href="/kilavuz/atlas-paketleri/">.atlas paketleri</a></li><li><a href="/kilavuz/yedekler/">Yedekler</a></li><li><a href="/kilavuz/esitleme/">Bilgisayarlar arası eşitleme</a></li></ul>
+            <h2>Özelleştirme</h2>
+            <ul><li><a href="/kilavuz/ayarlar/">Ayarlar</a></li><li><a href="/kilavuz/eklentileri-kullanmak/" aria-current="page">Eklentileri kullanmak</a></li><li><a href="/kilavuz/eklenti-gelistirme/">Eklenti geliştirme</a></li><li><a href="/kilavuz/erisilebilirlik/">Erişilebilirlik</a></li></ul>
+            <h2>Yardım</h2>
+            <ul><li><a href="/kilavuz/sorun-giderme/">Sorun giderme</a></li><li><a href="/kilavuz/sss/">Sık sorulan sorular</a></li></ul>
+          </details>
+        </aside>
+        <article class="docs-main">
+          <p class="crumbs"><a href="/kilavuz/">Kullanım kılavuzu</a> / Özelleştirme</p>
+          <h1>Eklentileri kullanmak</h1>
+          <p class="lead">Eklenti mağazasından eklenti kurmak, izinleri incelemek ve geri almak, eklenti yöneticisi, eklentilerin göründüğü yerler, güncelleme ve klasörden kurulum.</p>
+          <div class="prose">
+<p>Eklentiler Atlas'a komutlar ve küçük araçlar ekler. Her eklenti yalıtılmış çalışır ve yalnızca sizin izin verdiğiniz şeylere ulaşır. Yayımlanan eklentilerin listesi <a href="/eklentiler/">Eklentiler</a> sayfasında.</p>
+<h2 id="magazadan-kurma">Mağazadan kurma</h2>
+<ol>
+<li>Komut paletinden <strong>Eklenti Mağazasını Aç</strong>'ı çalıştırın. Katalog bu web sitesinden indirilir.</li>
+<li>Eklentileri arayın ya da kategoriye göre süzün. Önerdiğimiz eklentiler <strong>Öne Çıkan</strong> olarak işaretlidir.</li>
+<li>Bir eklentiye tıklayınca <strong>Yapabilecekleri</strong> listesi görünür: hangi izinleri istediği.</li>
+<li><strong>Yükle</strong>'ye tıklayın.</li>
+</ol>
+<p>Mağaza her paketi indirdikten sonra katalogda yazan SHA-256 karmasıyla karşılaştırır; uyuşmayan paket kurulmaz.</p>
+<h2 id="izinler">İzinler</h2>
+<p>Her eklenti neye ulaşmak istediğini önceden söyler. İki tür izin vardır:</p>
+<ul>
+<li><strong>Okuma izinleri</strong> (örneğin &quot;Belgeleri oku&quot;) eklenti başlarken verilir.</li>
+<li><strong>Değiştiren ya da dışarıya dokunan izinler</strong> (belge düzenlemek, bildirim göstermek, panoyu kullanmak, tarayıcıda adres açmak) eklenti ilk kez başladığında ayrıca sorulur. Her birini tek tek inceleyip <strong>Devam Et</strong> ya da <strong>Tümünü Reddet</strong> dersiniz.</li>
+</ul>
+<p>Verdiğiniz bir izni istediğiniz zaman Eklenti Yöneticisi'nin <strong>İzinler</strong> bölümünden geri alabilirsiniz.</p>
+<blockquote class="callout callout-note" data-label="Not">
+<p>Eklentiler internete ve dosyalarınıza erişemez. &quot;Ağa eriş&quot; ve &quot;Dosya sistemine eriş&quot; izinleri listede görünse de eklentiler için henüz kullanılamaz.</p>
+</blockquote>
+<h2 id="eklenti-yoneticisi">Eklenti Yöneticisi</h2>
+<p>Komut paletinden <strong>Eklenti Yöneticisini Aç</strong> yüklü eklentileri gösterir. Bir eklenti seçince:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Bölüm</th>
+<th>İçerik</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Komutlar</strong></td>
+<td>Eklentinin komut paletine eklediği komutlar</td>
+</tr>
+<tr>
+<td><strong>İzinler</strong></td>
+<td>Verdiğiniz izinler; buradan geri alınır</td>
+</tr>
+<tr>
+<td><strong>Ayarlar</strong></td>
+<td>Eklentinin ayarları, örneğin odak süresi</td>
+</tr>
+<tr>
+<td><strong>Görünümler</strong></td>
+<td>Eklentinin uygulamada nerelerde göründüğü</td>
+</tr>
+<tr>
+<td><strong>Günlükler</strong></td>
+<td>Eklentinin yazdığı kayıtlar; bir sorun olduğunda buraya bakın</td>
+</tr>
+</tbody>
+</table></div>
+<p>Durum <strong>Çalışıyor</strong>, <strong>Durduruldu</strong>, <strong>Başlatılıyor…</strong> ya da <strong>Çöktü</strong> olarak görünür. Bir eklentiyi devre dışı bırakabilir, <strong>Yeniden Yükle</strong> ile yeniden başlatabilir ya da <strong>Kaldır</strong> ile silebilirsiniz.</p>
+<h2 id="eklentiler-nerede-gorunur">Eklentiler nerede görünür</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Yer</th>
+<th>Örnek</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Durum çubuğu</strong></td>
+<td>Pencerenin altında sözcük sayısı ya da kalan odak süresi; tıklayınca bir komut çalışır</td>
+</tr>
+<tr>
+<td><strong>Başlıkta düğme</strong></td>
+<td>Çalışma alanı başlığında bir metin düğmesi</td>
+</tr>
+<tr>
+<td><strong>Yan panel</strong></td>
+<td>Sağdaki eklenti paneli; başlıktaki <strong>Eklenti panelini göster</strong> düğmesiyle açılır</td>
+</tr>
+<tr>
+<td><strong>Ana sayfa kartı</strong></td>
+<td>Çalışma alanının ana sayfasında bir kart; <strong>Özelleştir</strong> ile gizlenebilir</td>
+</tr>
+<tr>
+<td><strong>Sağ tık menüsü</strong></td>
+<td>Editörde ya da tuvalde sağ tık menüsünde bir seçenek</td>
+</tr>
+<tr>
+<td><strong>Ayarlar sayfası</strong></td>
+<td>Eklenti Yöneticisi'nde eklentinin kendi sayfası</td>
+</tr>
+</tbody>
+</table></div>
+<p>Eklentilerin komutları komut paletinde de görünür.</p>
+<h2 id="guncelleme">Güncelleme</h2>
+<p>Mağaza, yüklü eklentilerin yeni sürümlerini fark eder ve <strong>v1.2.0 sürümüne güncelle</strong> gibi bir düğme gösterir. Yeni sürüm yeni bir izin istiyorsa o izin <strong>yeni</strong> etiketiyle işaretlenir.</p>
+<p>Bir eklentinin uygulamanın daha yeni bir sürümüne ihtiyacı varsa mağaza bunu söyler (&quot;Uygulamanın v… veya sonraki sürümü gerekli&quot;).</p>
+<h2 id="klasorden-kurma">Klasörden kurma</h2>
+<p>Kendi yazdığınız ya da güvendiğiniz birinden aldığınız bir eklentiyi Eklenti Yöneticisi'nde <strong>Klasörden Yükle…</strong> ile kurarsınız. Klasörde <code>manifest.json</code> ve eklentinin kodu bulunmalı. Değişiklikten sonra <strong>Klasörden Güncelle…</strong> ve <strong>Yeniden Yükle</strong> kullanın.</p>
+<blockquote class="callout callout-warning" data-label="Dikkat">
+<p>Mağaza dışından kurduğunuz eklentiler bizim tarafımızdan incelenmemiştir. Yalıtım sayesinde izin vermediğiniz şeylere ulaşamazlar, ama verdiğiniz izinlerle neler yapabileceklerini okuyarak karar verin.</p>
+</blockquote>
+<p>Kendi eklentinizi yazmak için: <a href="/kilavuz/eklenti-gelistirme/">Eklenti geliştirme</a>.</p>
+
+          </div>
+          <nav class="pager" aria-label="Önceki / Sonraki">
+            <a class="previous" href="/kilavuz/ayarlar/" rel="prev"><span>← Önceki</span>Ayarlar</a>
+            <a class="next" href="/kilavuz/eklenti-gelistirme/" rel="next"><span>Sonraki →</span>Eklenti geliştirme</a>
+          </nav>
+          <p class="helpful">Bu sayfada eksik ya da yanlış bir şey mi var? <a href="mailto:contact@tefektistudio.com">contact@tefektistudio.com</a> adresine yazın.</p>
+        </article>
+        <nav class="toc" aria-label="Bu sayfada">
+          <p>Bu sayfada</p>
+          <ol><li><a href="#magazadan-kurma">Mağazadan kurma</a></li><li><a href="#izinler">İzinler</a></li><li><a href="#eklenti-yoneticisi">Eklenti Yöneticisi</a></li><li><a href="#eklentiler-nerede-gorunur">Eklentiler nerede görünür</a></li><li><a href="#guncelleme">Güncelleme</a></li><li><a href="#klasorden-kurma">Klasörden kurma</a></li></ol>
+        </nav>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <a class="brand" href="/"><img src="/icon.png" alt="" width="24" height="24">Tefekti Atlas</a>
+            <p>Sistemleri geliştirmeden önce tasarlamak için yerel bir çalışma alanı.</p>
+          </div>
+          <div>
+            <h2>Ürün</h2>
+            <ul><li><a href="/#ozellikler">Özellikler</a></li><li><a href="/indir/">İndir</a></li><li><a href="/surumler/">Sürüm notları</a></li><li><a href="/yol-haritasi/">Yol haritası</a></li><li><a href="/eklentiler/">Eklentiler</a></li></ul>
+          </div>
+          <div>
+            <h2>Kılavuz</h2>
+            <ul><li><a href="/kilavuz/baslarken/">Başlarken</a></li><li><a href="/kilavuz/kisayollar/">Kısayollar</a></li><li><a href="/kilavuz/eklenti-gelistirme/">Eklenti geliştirme</a></li><li><a href="/kilavuz/sorun-giderme/">Sorun giderme</a></li></ul>
+          </div>
+          <div>
+            <h2>Destek</h2>
+            <ul><li><a href="/iletisim/">İletişim</a></li><li><a href="/beta/">Beta programı</a></li><li><a href="/surumler/feed.xml">Sürüm akışı (RSS)</a></li></ul>
+          </div>
+          <div>
+            <h2>Yasal</h2>
+            <ul><li><a href="/gizlilik/">Gizlilik</a></li><li><a href="/kosullar/">Kullanım koşulları</a></li></ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2026 Tefekti Studio. Tüm hakları saklıdır.</p>
+          <p><a href="mailto:contact@tefektistudio.com">contact@tefektistudio.com</a> · <a href="/en/guide/using-plugins/" hreflang="en" lang="en">English</a></p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

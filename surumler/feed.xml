@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Tefekti Atlas sürüm notları</title>
+    <link>https://atlas.tefektistudio.com/surumler/</link>
+    <description>Tefekti Atlas'ın her sürümünde neyin değiştiği; yeni özellikler, düzeltmeler ve bilinen kısıtlar. RSS ile takip edilebilir.</description>
+    <language>tr-TR</language>
+    <atom:link href="https://atlas.tefektistudio.com/surumler/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Tefekti Atlas 0.1.0</title>
+      <link>https://atlas.tefektistudio.com/surumler/#v0-1-0</link>
+      <guid isPermaLink="false">Tefekti Atlas-0.1.0</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <description><![CDATA[<p>İlk sürüm.</p>
+<h3 id="neler-var">Neler var</h3>
+<ul>
+<li><strong>Belgeler:</strong> Markdown tabanlı düzenleyici, <code>[[</code> ile belgeler arası bağlantı ve geri bağlantılar, etiketler ve on iki türde özellik, sürüm geçmişi ve anlık görüntüler, şablonlar.</li>
+<li><strong>Planlama:</strong> projeler ve kilometre taşları, görevler (öncelik, tarih, alt görev, tekrar), hatırlatıcılar, takvim, ajanda, günlük notlar ve her programdan hızlı not.</li>
+<li><strong>Görselleştirme:</strong> yedi modlu tuval, yirmi bileşen türüyle blueprint ve tasarım doğrulaması, bilgi grafiği, yol bulma ve tanılama.</li>
+<li><strong>Hız:</strong> arama, Hızlı Aç (&#8288;<span class="keys"><kbd>Ctrl</kbd>&#8288;+&#8288;<kbd>P</kbd></span>&#8288;), komut paleti (&#8288;<span class="keys"><kbd>Ctrl</kbd>&#8288;+&#8288;<kbd>Shift</kbd>&#8288;+&#8288;<kbd>P</kbd></span>&#8288;), değiştirilebilir kısayollar, otomasyon kuralları, makrolar ve iş akışları.</li>
+<li><strong>İsteğe bağlı yapay zekâ:</strong> OpenAI, Anthropic, Gemini ya da bilgisayarınızda çalışan Ollama; düzenleyici, görev, tuval ve çalışma alanı eylemleri.</li>
+<li><strong>Verileriniz:</strong> Markdown, HTML, PDF ve statik site olarak dışa aktarma; .atlas paketleri; otomatik yedekler; bir bulut klasörü üzerinden bilgisayarlar arası eşitleme.</li>
+<li><strong>Eklentiler:</strong> yalıtılmış çalışan eklentiler ve bu siteden kurulan eklenti mağazası.</li>
+<li><strong>Erişilebilirlik:</strong> klavyeyle tam kullanım, ekran okuyucu desteği, açık ve koyu tema.</li>
+</ul>
+<h3 id="bilinen-kisitlar">Bilinen kısıtlar</h3>
+<ul>
+<li>Yalnızca Windows 10 ve 11 (64 bit).</li>
+<li>Kurulum dosyası henüz kod imzası taşımıyor; Windows kurulumda uyarı gösterebilir (<a href="https://atlas.tefektistudio.com/indir/#windows-uyarisi">ne yapmalı</a>).</li>
+<li>Yeni sürümler kendiliğinden kurulmaz; uygulama haber verir, yeni kurulum dosyasını siz çalıştırırsınız.</li>
+<li>Düzenleyici tabloları desteklemiyor.</li>
+<li>Belgeleri favorilere ekleme ve projeleri sabitleme düğmeleri henüz yok.</li>
+</ul>
+]]></description>
+    </item>
+  </channel>
+</rss>

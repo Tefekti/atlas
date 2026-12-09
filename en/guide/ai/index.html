@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AI · User guide · Tefekti Atlas</title>
+    <meta name="description" content="Turning AI on, connecting OpenAI, Anthropic, Gemini or a local Ollama, offline mode, privacy, and the editor, task, canvas and workspace actions.">
+    <link rel="canonical" href="https://atlas.tefektistudio.com/en/guide/ai/">
+    <link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/yapay-zeka/">
+    <link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/ai/">
+    <link rel="alternate" hreflang="x-default" href="https://atlas.tefektistudio.com/kilavuz/yapay-zeka/">
+    
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Tefekti Atlas">
+    <meta property="og:title" content="AI · User guide · Tefekti Atlas">
+    <meta property="og:description" content="Turning AI on, connecting OpenAI, Anthropic, Gemini or a local Ollama, offline mode, privacy, and the editor, task, canvas and workspace actions.">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:url" content="https://atlas.tefektistudio.com/en/guide/ai/">
+    <meta property="og:image" content="https://atlas.tefektistudio.com/screenshots/en/editor.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#050c1b">
+    <link rel="icon" type="image/png" href="/icon.png">
+    <link rel="preload" href="/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="alternate" type="application/rss+xml" title="Tefekti Atlas release notes" href="/en/releases/feed.xml">
+    
+    <script src="/site.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-row">
+        <a class="brand" href="/en/"><img src="/icon.png" alt="" width="28" height="28">Tefekti Atlas</a>
+        <nav class="site-nav" aria-label="Main menu"><a href="/en/#features">Features</a><a href="/en/guide/" aria-current="page">Guide</a><a href="/en/plugins/">Plugins</a><a href="/en/releases/">Releases</a><a href="/en/roadmap/">Roadmap</a></nav>
+        <div class="header-actions">
+          <a class="lang" href="/kilavuz/yapay-zeka/" hreflang="tr" lang="tr">Türkçe</a>
+          <a class="button small" href="/en/download/">Download</a>
+          <details class="menu">
+            <summary aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+            <nav aria-label="Menu"><a href="/en/#features">Features</a><a href="/en/guide/" aria-current="page">Guide</a><a href="/en/plugins/">Plugins</a><a href="/en/releases/">Releases</a><a href="/en/roadmap/">Roadmap</a><a href="/en/download/">Download</a></nav>
+          </details>
+        </div>
+      </div>
+    </header>
+    <main id="content">
+      <div class="wrap docs">
+        <aside class="docs-side">
+          <details open>
+            <summary>Guide menu</summary>
+            <div class="search" data-index="/en/guide/search.json" data-empty="No results. Try a different word.">
+            <input type="search" placeholder="Search the guide" aria-label="Search the guide" role="combobox" aria-expanded="false" aria-controls="side-search" aria-autocomplete="list" autocomplete="off" spellcheck="false">
+            <kbd aria-hidden="true">/</kbd>
+            <ul class="search-results" id="side-search" role="listbox" aria-label="Search the guide" hidden></ul>
+          </div>
+            <h2>Getting started</h2>
+            <ul><li><a href="/en/guide/getting-started/">Getting started</a></li><li><a href="/en/guide/installation/">Installation</a></li><li><a href="/en/guide/workspaces/">Workspaces</a></li></ul>
+            <h2>Writing</h2>
+            <ul><li><a href="/en/guide/documents/">Documents</a></li><li><a href="/en/guide/links/">Links</a></li><li><a href="/en/guide/tags-and-properties/">Tags and properties</a></li><li><a href="/en/guide/templates/">Templates</a></li><li><a href="/en/guide/version-history/">Version history</a></li><li><a href="/en/guide/attachments/">Attachments and the Media Library</a></li></ul>
+            <h2>Planning</h2>
+            <ul><li><a href="/en/guide/projects/">Projects</a></li><li><a href="/en/guide/tasks/">Tasks</a></li><li><a href="/en/guide/calendar-and-agenda/">Calendar and agenda</a></li><li><a href="/en/guide/daily-notes/">Daily notes and quick note</a></li></ul>
+            <h2>Visualizing</h2>
+            <ul><li><a href="/en/guide/canvas/">Canvas</a></li><li><a href="/en/guide/blueprint/">Blueprint</a></li><li><a href="/en/guide/knowledge-graph/">Knowledge graph</a></li></ul>
+            <h2>Working faster</h2>
+            <ul><li><a href="/en/guide/search/">Search and the command palette</a></li><li><a href="/en/guide/shortcuts/">Keyboard shortcuts</a></li><li><a href="/en/guide/automation/">Automation</a></li></ul>
+            <h2>AI</h2>
+            <ul><li><a href="/en/guide/ai/" aria-current="page">AI</a></li></ul>
+            <h2>Your data</h2>
+            <ul><li><a href="/en/guide/export/">Export</a></li><li><a href="/en/guide/atlas-packages/">.atlas packages</a></li><li><a href="/en/guide/backups/">Backups</a></li><li><a href="/en/guide/sync/">Sync between computers</a></li></ul>
+            <h2>Customizing</h2>
+            <ul><li><a href="/en/guide/settings/">Settings</a></li><li><a href="/en/guide/using-plugins/">Using plugins</a></li><li><a href="/en/guide/plugin-development/">Plugin development</a></li><li><a href="/en/guide/accessibility/">Accessibility</a></li></ul>
+            <h2>Help</h2>
+            <ul><li><a href="/en/guide/troubleshooting/">Troubleshooting</a></li><li><a href="/en/guide/faq/">Frequently asked questions</a></li></ul>
+          </details>
+        </aside>
+        <article class="docs-main">
+          <p class="crumbs"><a href="/en/guide/">User guide</a> / AI</p>
+          <h1>AI</h1>
+          <p class="lead">Turning AI on, connecting OpenAI, Anthropic, Gemini or a local Ollama, offline mode, privacy, and the editor, task, canvas and workspace actions.</p>
+          <div class="prose">
+<p>AI is optional in Atlas and starts switched off. No content leaves your computer unless you connect a provider.</p>
+<h2 id="providers">Providers</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Provider</th>
+<th>Where it runs</th>
+<th>What you need</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>OpenAI</strong></td>
+<td>On OpenAI's servers</td>
+<td>Your own API key</td>
+</tr>
+<tr>
+<td><strong>Anthropic</strong></td>
+<td>On Anthropic's servers</td>
+<td>Your own API key</td>
+</tr>
+<tr>
+<td><strong>Google Gemini</strong></td>
+<td>On Google's servers</td>
+<td>Your own API key</td>
+</tr>
+<tr>
+<td><strong>Ollama (local)</strong></td>
+<td>On your own computer</td>
+<td>Ollama installed and running</td>
+</tr>
+<tr>
+<td><strong>Mock</strong></td>
+<td>Nowhere</td>
+<td>Nothing; it isn't a real model and is only for trying things out</td>
+</tr>
+</tbody>
+</table></div>
+<p>If no default provider is chosen, Mock is used. Mock's answers aren't meaningful; it exists so you can try the features.</p>
+<blockquote class="callout callout-warning" data-label="Warning">
+<p>Content you send to a cloud provider goes to that company and is subject to its terms. For workspaces with confidential information, use Ollama or turn AI off in that workspace.</p>
+</blockquote>
+<h2 id="setting-it-up">Setting it up</h2>
+<ol>
+<li>Open Settings &gt; <strong>AI &amp; Privacy</strong>.</li>
+<li>Find the provider you want under <strong>Providers</strong>.</li>
+<li>For cloud providers, click <strong>Set</strong> on the <strong>API key</strong> row and paste your key. For Ollama, check the <strong>Server URL</strong> (by default, Ollama on your computer).</li>
+<li>Type the name of the model you want to use in <strong>Model</strong>. For semantic search you can also choose an <strong>Embedding model</strong>.</li>
+<li>Try the connection with <strong>Test</strong>.</li>
+<li>Choose this provider in the <strong>Default Provider</strong> list.</li>
+</ol>
+<p>API keys are stored using Windows' encrypted storage, which only your user account can decrypt, and they are never sent to the app's interface. <strong>Clear</strong> deletes a key.</p>
+<h2 id="offline-mode">Offline mode</h2>
+<p>With <strong>Offline Mode</strong> on, only local providers (Ollama and Mock) can be chosen. No AI request goes to the internet.</p>
+<h2 id="workspace-settings">Workspace settings</h2>
+<p>The settings in the <strong>This Workspace</strong> section apply only to the open workspace:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>AI Enabled</strong></td>
+<td>When off, every AI feature is turned off in this workspace</td>
+</tr>
+<tr>
+<td><strong>Provider Override</strong></td>
+<td>A different provider for this workspace</td>
+</tr>
+<tr>
+<td><strong>Offline Only</strong></td>
+<td>Restricts this workspace to local providers, even if global offline mode is off</td>
+</tr>
+</tbody>
+</table></div>
+<p>For example, you can use only Ollama in your work workspace and a cloud provider in your personal one.</p>
+<h2 id="the-ai-workspace">The AI Workspace</h2>
+<p>Open it with &#8288;<span class="keys"><kbd>Ctrl</kbd>&#8288;+&#8288;<kbd>Shift</kbd>&#8288;+&#8288;<kbd>A</kbd></span>&#8288;. It's a chat screen where you ask questions about your workspace.</p>
+<ul>
+<li>Start with <strong>New Conversation</strong>. You can pin, favorite, export and delete conversations.</li>
+<li>While an answer is coming in, use <strong>Stop</strong>; afterwards, <strong>Regenerate</strong> or <strong>Continue</strong>.</li>
+<li>The <strong>Workspace actions…</strong> menu has ready-made jobs:</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Action</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Summarize Project</strong></td>
+<td>Summarizes the selected project</td>
+</tr>
+<tr>
+<td><strong>Find Related Notes</strong></td>
+<td>Finds documents with a similar meaning</td>
+</tr>
+<tr>
+<td><strong>Explain Connections</strong></td>
+<td>Explains the relationships between records</td>
+</tr>
+<tr>
+<td><strong>Generate Daily Summary</strong></td>
+<td>Summarizes the day's work</td>
+</tr>
+<tr>
+<td><strong>Find Duplicates</strong></td>
+<td>Finds documents that are very similar to each other</td>
+</tr>
+<tr>
+<td><strong>Suggest Links</strong></td>
+<td>Suggests <code>[[links]]</code> you could add</td>
+</tr>
+<tr>
+<td><strong>Suggest Tags</strong></td>
+<td>Suggests tags</td>
+</tr>
+<tr>
+<td><strong>Suggest Templates</strong></td>
+<td>Suggests a suitable template</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="in-the-editor">In the editor</h2>
+<p>The <strong>AI actions</strong> menu in the document's top bar works on the selected text (or the whole document if nothing is selected):</p>
+<p>Rewrite, Summarize, Translate, Fix Grammar, Change Tone, Expand, Shorten, Continue Writing, Generate Outline, Generate Title, Generate Tags and Generate Properties.</p>
+<h2 id="on-tasks">On tasks</h2>
+<p><strong>AI task actions:</strong> Break Task Into Steps, Estimate Duration, Suggest Priority, Suggest Deadlines and Generate Checklist.</p>
+<h2 id="on-canvases">On canvases</h2>
+<p><strong>AI canvas actions:</strong> give a topic and use <strong>Generate Canvas</strong>, <strong>Organize Nodes</strong>, <strong>Suggest Connections</strong>, <strong>Auto Layout</strong> and <strong>Explain Graph</strong>.</p>
+<h2 id="the-semantic-search-index">The semantic search index</h2>
+<p>For semantic search, Atlas splits your documents into chunks and builds an index with the provider's embedding model. The index is kept on your computer, inside the workspace. <strong>Reindex Workspace</strong> builds it again from scratch. If you use a cloud provider, document chunks are sent to that provider while indexing.</p>
+<h2 id="privacy-in-short">Privacy in short</h2>
+<ul>
+<li>AI starts switched off.</li>
+<li>Content only goes to the provider you chose, and only when you run an action.</li>
+<li>API keys are stored encrypted.</li>
+<li>With Ollama, nothing leaves your computer.</li>
+</ul>
+<p>More detail is in the <a href="/en/privacy/">privacy policy</a>.</p>
+
+          </div>
+          <nav class="pager" aria-label="Previous / Next">
+            <a class="previous" href="/en/guide/automation/" rel="prev"><span>← Previous</span>Automation</a>
+            <a class="next" href="/en/guide/export/" rel="next"><span>Next →</span>Export</a>
+          </nav>
+          <p class="helpful">Something missing or wrong on this page? Write to <a href="mailto:contact@tefektistudio.com">contact@tefektistudio.com</a>.</p>
+        </article>
+        <nav class="toc" aria-label="On this page">
+          <p>On this page</p>
+          <ol><li><a href="#providers">Providers</a></li><li><a href="#setting-it-up">Setting it up</a></li><li><a href="#offline-mode">Offline mode</a></li><li><a href="#workspace-settings">Workspace settings</a></li><li><a href="#the-ai-workspace">The AI Workspace</a></li><li><a href="#in-the-editor">In the editor</a></li><li><a href="#on-tasks">On tasks</a></li><li><a href="#on-canvases">On canvases</a></li><li><a href="#the-semantic-search-index">The semantic search index</a></li><li><a href="#privacy-in-short">Privacy in short</a></li></ol>
+        </nav>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <a class="brand" href="/en/"><img src="/icon.png" alt="" width="24" height="24">Tefekti Atlas</a>
+            <p>A local workspace for designing systems before you build them.</p>
+          </div>
+          <div>
+            <h2>Product</h2>
+            <ul><li><a href="/en/#features">Features</a></li><li><a href="/en/download/">Download</a></li><li><a href="/en/releases/">Release notes</a></li><li><a href="/en/roadmap/">Roadmap</a></li><li><a href="/en/plugins/">Plugins</a></li></ul>
+          </div>
+          <div>
+            <h2>Guide</h2>
+            <ul><li><a href="/en/guide/getting-started/">Getting started</a></li><li><a href="/en/guide/shortcuts/">Shortcuts</a></li><li><a href="/en/guide/plugin-development/">Plugin development</a></li><li><a href="/en/guide/troubleshooting/">Troubleshooting</a></li></ul>
+          </div>
+          <div>
+            <h2>Support</h2>
+            <ul><li><a href="/en/contact/">Contact</a></li><li><a href="/en/beta/">Beta programme</a></li><li><a href="/en/releases/feed.xml">Release feed (RSS)</a></li></ul>
+          </div>
+          <div>
+            <h2>Legal</h2>
+            <ul><li><a href="/en/privacy/">Privacy</a></li><li><a href="/en/terms/">Terms of use</a></li></ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2026 Tefekti Studio. All rights reserved.</p>
+          <p><a href="mailto:contact@tefektistudio.com">contact@tefektistudio.com</a> · <a href="/kilavuz/yapay-zeka/" hreflang="tr" lang="tr">Türkçe</a></p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Tefekti Atlas release notes</title>
+    <link>https://atlas.tefektistudio.com/en/releases/</link>
+    <description>What changed in each version of Tefekti Atlas; new features, fixes and known limitations. You can follow new versions by RSS.</description>
+    <language>en</language>
+    <atom:link href="https://atlas.tefektistudio.com/en/releases/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Tefekti Atlas 0.1.0</title>
+      <link>https://atlas.tefektistudio.com/en/releases/#v0-1-0</link>
+      <guid isPermaLink="false">Tefekti Atlas-0.1.0</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <description><![CDATA[<p>The first release.</p>
+<h3 id="what-s-in-it">What's in it</h3>
+<ul>
+<li><strong>Documents:</strong> a Markdown-based editor, links between documents with <code>[[</code> and backlinks, tags and properties of twelve types, version history and snapshots, templates.</li>
+<li><strong>Planning:</strong> projects and milestones, tasks (priority, dates, subtasks, repeats), reminders, a calendar, an agenda, daily notes and a quick note from any program.</li>
+<li><strong>Visual:</strong> a canvas with seven modes, Blueprint with twenty component types and design validation, a knowledge graph with path finding and diagnostics.</li>
+<li><strong>Speed:</strong> search, Quick Open (&#8288;<span class="keys"><kbd>Ctrl</kbd>&#8288;+&#8288;<kbd>P</kbd></span>&#8288;), the command palette (&#8288;<span class="keys"><kbd>Ctrl</kbd>&#8288;+&#8288;<kbd>Shift</kbd>&#8288;+&#8288;<kbd>P</kbd></span>&#8288;), customizable shortcuts, automation rules, macros and workflows.</li>
+<li><strong>Optional AI:</strong> OpenAI, Anthropic, Gemini or Ollama running on your own computer; editor, task, canvas and workspace actions.</li>
+<li><strong>Your data:</strong> export as Markdown, HTML, PDF and a static site; .atlas packages; automatic backups; sync between computers through a cloud folder.</li>
+<li><strong>Plugins:</strong> isolated plugins and a plugin store installed from this site.</li>
+<li><strong>Accessibility:</strong> full keyboard use, screen reader support, light and dark themes.</li>
+</ul>
+<h3 id="known-limitations">Known limitations</h3>
+<ul>
+<li>Windows 10 and 11 (64-bit) only.</li>
+<li>The installer isn't code-signed yet; Windows may show a warning while installing (<a href="https://atlas.tefektistudio.com/en/download/#windows-warning">what to do</a>).</li>
+<li>New versions aren't installed automatically; the app tells you, and you run the new installer.</li>
+<li>The editor doesn't support tables.</li>
+<li>There are no buttons yet for marking documents as favorites or pinning projects.</li>
+</ul>
+]]></description>
+    </item>
+  </channel>
+</rss>

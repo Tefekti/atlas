@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Templates · User guide · Tefekti Atlas</title>
+    <meta name="description" content="Creating document templates, using the date and time in title patterns, giving default tags and properties, and saving a project as a template.">
+    <link rel="canonical" href="https://atlas.tefektistudio.com/en/guide/templates/">
+    <link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/sablonlar/">
+    <link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/templates/">
+    <link rel="alternate" hreflang="x-default" href="https://atlas.tefektistudio.com/kilavuz/sablonlar/">
+    
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Tefekti Atlas">
+    <meta property="og:title" content="Templates · User guide · Tefekti Atlas">
+    <meta property="og:description" content="Creating document templates, using the date and time in title patterns, giving default tags and properties, and saving a project as a template.">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:url" content="https://atlas.tefektistudio.com/en/guide/templates/">
+    <meta property="og:image" content="https://atlas.tefektistudio.com/screenshots/en/editor.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#050c1b">
+    <link rel="icon" type="image/png" href="/icon.png">
+    <link rel="preload" href="/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="alternate" type="application/rss+xml" title="Tefekti Atlas release notes" href="/en/releases/feed.xml">
+    
+    <script src="/site.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-row">
+        <a class="brand" href="/en/"><img src="/icon.png" alt="" width="28" height="28">Tefekti Atlas</a>
+        <nav class="site-nav" aria-label="Main menu"><a href="/en/#features">Features</a><a href="/en/guide/" aria-current="page">Guide</a><a href="/en/plugins/">Plugins</a><a href="/en/releases/">Releases</a><a href="/en/roadmap/">Roadmap</a></nav>
+        <div class="header-actions">
+          <a class="lang" href="/kilavuz/sablonlar/" hreflang="tr" lang="tr">Türkçe</a>
+          <a class="button small" href="/en/download/">Download</a>
+          <details class="menu">
+            <summary aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+            <nav aria-label="Menu"><a href="/en/#features">Features</a><a href="/en/guide/" aria-current="page">Guide</a><a href="/en/plugins/">Plugins</a><a href="/en/releases/">Releases</a><a href="/en/roadmap/">Roadmap</a><a href="/en/download/">Download</a></nav>
+          </details>
+        </div>
+      </div>
+    </header>
+    <main id="content">
+      <div class="wrap docs">
+        <aside class="docs-side">
+          <details open>
+            <summary>Guide menu</summary>
+            <div class="search" data-index="/en/guide/search.json" data-empty="No results. Try a different word.">
+            <input type="search" placeholder="Search the guide" aria-label="Search the guide" role="combobox" aria-expanded="false" aria-controls="side-search" aria-autocomplete="list" autocomplete="off" spellcheck="false">
+            <kbd aria-hidden="true">/</kbd>
+            <ul class="search-results" id="side-search" role="listbox" aria-label="Search the guide" hidden></ul>
+          </div>
+            <h2>Getting started</h2>
+            <ul><li><a href="/en/guide/getting-started/">Getting started</a></li><li><a href="/en/guide/installation/">Installation</a></li><li><a href="/en/guide/workspaces/">Workspaces</a></li></ul>
+            <h2>Writing</h2>
+            <ul><li><a href="/en/guide/documents/">Documents</a></li><li><a href="/en/guide/links/">Links</a></li><li><a href="/en/guide/tags-and-properties/">Tags and properties</a></li><li><a href="/en/guide/templates/" aria-current="page">Templates</a></li><li><a href="/en/guide/version-history/">Version history</a></li><li><a href="/en/guide/attachments/">Attachments and the Media Library</a></li></ul>
+            <h2>Planning</h2>
+            <ul><li><a href="/en/guide/projects/">Projects</a></li><li><a href="/en/guide/tasks/">Tasks</a></li><li><a href="/en/guide/calendar-and-agenda/">Calendar and agenda</a></li><li><a href="/en/guide/daily-notes/">Daily notes and quick note</a></li></ul>
+            <h2>Visualizing</h2>
+            <ul><li><a href="/en/guide/canvas/">Canvas</a></li><li><a href="/en/guide/blueprint/">Blueprint</a></li><li><a href="/en/guide/knowledge-graph/">Knowledge graph</a></li></ul>
+            <h2>Working faster</h2>
+            <ul><li><a href="/en/guide/search/">Search and the command palette</a></li><li><a href="/en/guide/shortcuts/">Keyboard shortcuts</a></li><li><a href="/en/guide/automation/">Automation</a></li></ul>
+            <h2>AI</h2>
+            <ul><li><a href="/en/guide/ai/">AI</a></li></ul>
+            <h2>Your data</h2>
+            <ul><li><a href="/en/guide/export/">Export</a></li><li><a href="/en/guide/atlas-packages/">.atlas packages</a></li><li><a href="/en/guide/backups/">Backups</a></li><li><a href="/en/guide/sync/">Sync between computers</a></li></ul>
+            <h2>Customizing</h2>
+            <ul><li><a href="/en/guide/settings/">Settings</a></li><li><a href="/en/guide/using-plugins/">Using plugins</a></li><li><a href="/en/guide/plugin-development/">Plugin development</a></li><li><a href="/en/guide/accessibility/">Accessibility</a></li></ul>
+            <h2>Help</h2>
+            <ul><li><a href="/en/guide/troubleshooting/">Troubleshooting</a></li><li><a href="/en/guide/faq/">Frequently asked questions</a></li></ul>
+          </details>
+        </aside>
+        <article class="docs-main">
+          <p class="crumbs"><a href="/en/guide/">User guide</a> / Writing</p>
+          <h1>Templates</h1>
+          <p class="lead">Creating document templates, using the date and time in title patterns, giving default tags and properties, and saving a project as a template.</p>
+          <div class="prose">
+<p>A template is a ready-made layout for a document you write often: meeting notes, a decision record, a service description. You can save templates for projects too.</p>
+<h2 id="document-templates">Document templates</h2>
+<p>Manage templates on the <strong>Templates</strong> screen in the sidebar (or <strong>Open Template Library</strong> in the command palette). Templates are listed on the left and a preview of the selected one is on the right.</p>
+<ul>
+<li>Filter templates with the search box and category list at the top.</li>
+<li>Change the order to <strong>Name</strong>, <strong>Recently Used</strong> or <strong>Favorites First</strong>.</li>
+</ul>
+<h3 id="creating-a-template">Creating a template</h3>
+<ol>
+<li>Click <strong>New Template</strong>.</li>
+<li>Fill in these fields:</li>
+</ol>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>What it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Name</strong></td>
+<td>The template's name in the list</td>
+</tr>
+<tr>
+<td><strong>Category</strong></td>
+<td>For grouping templates, for example &quot;Meetings&quot;</td>
+</tr>
+<tr>
+<td><strong>Description</strong></td>
+<td>When to use it</td>
+</tr>
+<tr>
+<td><strong>Default Title Pattern</strong></td>
+<td>Used when the title is left empty while creating a document</td>
+</tr>
+<tr>
+<td><strong>Markdown</strong></td>
+<td>The starting content of the document</td>
+</tr>
+<tr>
+<td><strong>Default Tags</strong></td>
+<td>Tags added to the new document</td>
+</tr>
+<tr>
+<td><strong>Default Properties</strong></td>
+<td>Properties added to the new document</td>
+</tr>
+</tbody>
+</table></div>
+<ol start="3">
+<li>Click <strong>Create Template</strong>.</li>
+</ol>
+<h3 id="title-patterns">Title patterns</h3>
+<p>A title pattern can use two placeholders:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Placeholder</th>
+<th>Replaced with</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>{date}</code></td>
+<td>Today's date, for example 2026-12-09</td>
+</tr>
+<tr>
+<td><code>{time}</code></td>
+<td>The current time, for example 14:32</td>
+</tr>
+</tbody>
+</table></div>
+<p>For example, a document created from the pattern &quot;Meeting Notes {date}&quot; is named something like &quot;Meeting Notes 2026-12-09&quot;.</p>
+<h3 id="using-a-template">Using a template</h3>
+<p>When creating a document, choose the template from the <strong>Template</strong> list. If you leave the title empty, the template's title pattern is used. The document is created with the template's Markdown content, tags and properties.</p>
+<p>The <strong>Template</strong> row in the document's <strong>Properties</strong> section shows which template it was created from.</p>
+<h2 id="project-templates">Project templates</h2>
+<p>To reuse a project's structure in other projects:</p>
+<ol>
+<li>On the project's <strong>Settings</strong> tab, click <strong>Save as Template</strong>.</li>
+<li>Give the template a name. Tick <strong>Include tasks</strong> if the tasks should go into the template too.</li>
+<li>Click <strong>Save Template</strong>.</li>
+</ol>
+<p>To create a project from a template, type a name in the <strong>New Project from Template</strong> window and choose the template.</p>
+<blockquote class="callout callout-note" data-label="Note">
+<p>If you just want a copy of a project rather than a template, <strong>Duplicate Project</strong> may suit you better. Details: <a href="/en/guide/projects/">Projects</a>.</p>
+</blockquote>
+<h2 id="example-a-decision-record-template">Example: a decision record template</h2>
+<pre><code class="language-markdown"># {Decision title}
+
+## Context
+What is the problem, and why do we need to decide now?
+
+## Options
+1.
+2.
+
+## Decision
+What did we choose, and why?
+
+## Consequences
+What are we accepting with this decision?
+</code></pre>
+<p>You could give it the title pattern &quot;Decision {date}&quot;, the default tag &quot;decision&quot; and a <strong>Status</strong> property of &quot;Proposed&quot;.</p>
+
+          </div>
+          <nav class="pager" aria-label="Previous / Next">
+            <a class="previous" href="/en/guide/tags-and-properties/" rel="prev"><span>← Previous</span>Tags and properties</a>
+            <a class="next" href="/en/guide/version-history/" rel="next"><span>Next →</span>Version history</a>
+          </nav>
+          <p class="helpful">Something missing or wrong on this page? Write to <a href="mailto:contact@tefektistudio.com">contact@tefektistudio.com</a>.</p>
+        </article>
+        <nav class="toc" aria-label="On this page">
+          <p>On this page</p>
+          <ol><li><a href="#document-templates">Document templates</a></li><li><a href="#project-templates">Project templates</a></li><li><a href="#example-a-decision-record-template">Example: a decision record template</a></li></ol>
+        </nav>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <a class="brand" href="/en/"><img src="/icon.png" alt="" width="24" height="24">Tefekti Atlas</a>
+            <p>A local workspace for designing systems before you build them.</p>
+          </div>
+          <div>
+            <h2>Product</h2>
+            <ul><li><a href="/en/#features">Features</a></li><li><a href="/en/download/">Download</a></li><li><a href="/en/releases/">Release notes</a></li><li><a href="/en/roadmap/">Roadmap</a></li><li><a href="/en/plugins/">Plugins</a></li></ul>
+          </div>
+          <div>
+            <h2>Guide</h2>
+            <ul><li><a href="/en/guide/getting-started/">Getting started</a></li><li><a href="/en/guide/shortcuts/">Shortcuts</a></li><li><a href="/en/guide/plugin-development/">Plugin development</a></li><li><a href="/en/guide/troubleshooting/">Troubleshooting</a></li></ul>
+          </div>
+          <div>
+            <h2>Support</h2>
+            <ul><li><a href="/en/contact/">Contact</a></li><li><a href="/en/beta/">Beta programme</a></li><li><a href="/en/releases/feed.xml">Release feed (RSS)</a></li></ul>
+          </div>
+          <div>
+            <h2>Legal</h2>
+            <ul><li><a href="/en/privacy/">Privacy</a></li><li><a href="/en/terms/">Terms of use</a></li></ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2026 Tefekti Studio. All rights reserved.</p>
+          <p><a href="mailto:contact@tefektistudio.com">contact@tefektistudio.com</a> · <a href="/kilavuz/sablonlar/" hreflang="tr" lang="tr">Türkçe</a></p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

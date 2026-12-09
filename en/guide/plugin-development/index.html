@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Plugin development · User guide · Tefekti Atlas</title>
+    <meta name="description" content="Writing plugins for Tefekti Atlas; the manifest, view types, content nodes, the atlas API, events, permissions, isolation rules, testing and publishing.">
+    <link rel="canonical" href="https://atlas.tefektistudio.com/en/guide/plugin-development/">
+    <link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/eklenti-gelistirme/">
+    <link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/plugin-development/">
+    <link rel="alternate" hreflang="x-default" href="https://atlas.tefektistudio.com/kilavuz/eklenti-gelistirme/">
+    
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Tefekti Atlas">
+    <meta property="og:title" content="Plugin development · User guide · Tefekti Atlas">
+    <meta property="og:description" content="Writing plugins for Tefekti Atlas; the manifest, view types, content nodes, the atlas API, events, permissions, isolation rules, testing and publishing.">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:url" content="https://atlas.tefektistudio.com/en/guide/plugin-development/">
+    <meta property="og:image" content="https://atlas.tefektistudio.com/screenshots/en/editor.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#050c1b">
+    <link rel="icon" type="image/png" href="/icon.png">
+    <link rel="preload" href="/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="alternate" type="application/rss+xml" title="Tefekti Atlas release notes" href="/en/releases/feed.xml">
+    
+    <script src="/site.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-row">
+        <a class="brand" href="/en/"><img src="/icon.png" alt="" width="28" height="28">Tefekti Atlas</a>
+        <nav class="site-nav" aria-label="Main menu"><a href="/en/#features">Features</a><a href="/en/guide/" aria-current="page">Guide</a><a href="/en/plugins/">Plugins</a><a href="/en/releases/">Releases</a><a href="/en/roadmap/">Roadmap</a></nav>
+        <div class="header-actions">
+          <a class="lang" href="/kilavuz/eklenti-gelistirme/" hreflang="tr" lang="tr">Türkçe</a>
+          <a class="button small" href="/en/download/">Download</a>
+          <details class="menu">
+            <summary aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+            <nav aria-label="Menu"><a href="/en/#features">Features</a><a href="/en/guide/" aria-current="page">Guide</a><a href="/en/plugins/">Plugins</a><a href="/en/releases/">Releases</a><a href="/en/roadmap/">Roadmap</a><a href="/en/download/">Download</a></nav>
+          </details>
+        </div>
+      </div>
+    </header>
+    <main id="content">
+      <div class="wrap docs">
+        <aside class="docs-side">
+          <details open>
+            <summary>Guide menu</summary>
+            <div class="search" data-index="/en/guide/search.json" data-empty="No results. Try a different word.">
+            <input type="search" placeholder="Search the guide" aria-label="Search the guide" role="combobox" aria-expanded="false" aria-controls="side-search" aria-autocomplete="list" autocomplete="off" spellcheck="false">
+            <kbd aria-hidden="true">/</kbd>
+            <ul class="search-results" id="side-search" role="listbox" aria-label="Search the guide" hidden></ul>
+          </div>
+            <h2>Getting started</h2>
+            <ul><li><a href="/en/guide/getting-started/">Getting started</a></li><li><a href="/en/guide/installation/">Installation</a></li><li><a href="/en/guide/workspaces/">Workspaces</a></li></ul>
+            <h2>Writing</h2>
+            <ul><li><a href="/en/guide/documents/">Documents</a></li><li><a href="/en/guide/links/">Links</a></li><li><a href="/en/guide/tags-and-properties/">Tags and properties</a></li><li><a href="/en/guide/templates/">Templates</a></li><li><a href="/en/guide/version-history/">Version history</a></li><li><a href="/en/guide/attachments/">Attachments and the Media Library</a></li></ul>
+            <h2>Planning</h2>
+            <ul><li><a href="/en/guide/projects/">Projects</a></li><li><a href="/en/guide/tasks/">Tasks</a></li><li><a href="/en/guide/calendar-and-agenda/">Calendar and agenda</a></li><li><a href="/en/guide/daily-notes/">Daily notes and quick note</a></li></ul>
+            <h2>Visualizing</h2>
+            <ul><li><a href="/en/guide/canvas/">Canvas</a></li><li><a href="/en/guide/blueprint/">Blueprint</a></li><li><a href="/en/guide/knowledge-graph/">Knowledge graph</a></li></ul>
+            <h2>Working faster</h2>
+            <ul><li><a href="/en/guide/search/">Search and the command palette</a></li><li><a href="/en/guide/shortcuts/">Keyboard shortcuts</a></li><li><a href="/en/guide/automation/">Automation</a></li></ul>
+            <h2>AI</h2>
+            <ul><li><a href="/en/guide/ai/">AI</a></li></ul>
+            <h2>Your data</h2>
+            <ul><li><a href="/en/guide/export/">Export</a></li><li><a href="/en/guide/atlas-packages/">.atlas packages</a></li><li><a href="/en/guide/backups/">Backups</a></li><li><a href="/en/guide/sync/">Sync between computers</a></li></ul>
+            <h2>Customizing</h2>
+            <ul><li><a href="/en/guide/settings/">Settings</a></li><li><a href="/en/guide/using-plugins/">Using plugins</a></li><li><a href="/en/guide/plugin-development/" aria-current="page">Plugin development</a></li><li><a href="/en/guide/accessibility/">Accessibility</a></li></ul>
+            <h2>Help</h2>
+            <ul><li><a href="/en/guide/troubleshooting/">Troubleshooting</a></li><li><a href="/en/guide/faq/">Frequently asked questions</a></li></ul>
+          </details>
+        </aside>
+        <article class="docs-main">
+          <p class="crumbs"><a href="/en/guide/">User guide</a> / Customizing</p>
+          <h1>Plugin development</h1>
+          <p class="lead">Writing plugins for Tefekti Atlas; the manifest, view types, content nodes, the atlas API, events, permissions, isolation rules, testing and publishing.</p>
+          <div class="prose">
+<p>A plugin is a folder containing a <code>manifest.json</code> and a single JavaScript file. Plugins run isolated from the network and from files: everything they do goes through the <code>atlas</code> object, and every call is checked against the permissions the user granted.</p>
+<p>The two plugins that ship with the app, <strong>Word Count</strong> and <strong>Pomodoro Timer</strong>, can be read as complete examples.</p>
+<h2 id="the-manifest">The manifest</h2>
+<pre><code class="language-json">{
+  &quot;id&quot;: &quot;word-count&quot;,
+  &quot;name&quot;: &quot;Word Count&quot;,
+  &quot;version&quot;: &quot;1.1.0&quot;,
+  &quot;author&quot;: &quot;Tefekti Studio&quot;,
+  &quot;description&quot;: &quot;Counts the words of the document you are editing.&quot;,
+  &quot;entry&quot;: &quot;main.js&quot;,
+  &quot;minimumAppVersion&quot;: &quot;0.1.0&quot;,
+  &quot;permissions&quot;: [&quot;documents:read&quot;, &quot;notifications:write&quot;],
+  &quot;commands&quot;: [{ &quot;id&quot;: &quot;count&quot;, &quot;displayName&quot;: &quot;Count words&quot;, &quot;description&quot;: &quot;Shows the word count.&quot; }],
+  &quot;views&quot;: [{ &quot;id&quot;: &quot;status&quot;, &quot;type&quot;: &quot;statusBarItem&quot;, &quot;title&quot;: &quot;Word count&quot;, &quot;commandId&quot;: &quot;count&quot; }],
+  &quot;settings&quot;: [{ &quot;key&quot;: &quot;goal&quot;, &quot;label&quot;: &quot;Daily goal&quot;, &quot;type&quot;: &quot;number&quot;, &quot;default&quot;: 500 }]
+}
+</code></pre>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Rule</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>id</code></td>
+<td>Lowercase letters, digits and hyphens; 2–64 characters. In the store it must match the folder name</td>
+</tr>
+<tr>
+<td><code>version</code>, <code>minimumAppVersion</code></td>
+<td>In <code>major.minor.patch</code> form</td>
+</tr>
+<tr>
+<td><code>entry</code></td>
+<td>The plugin's JavaScript file</td>
+</tr>
+<tr>
+<td><code>permissions</code></td>
+<td>The permissions requested; see the table below</td>
+</tr>
+<tr>
+<td><code>commands</code></td>
+<td>Appear in the command palette. A view's <code>commandId</code> must be one of these</td>
+</tr>
+<tr>
+<td><code>settings</code></td>
+<td>Edited in the plugin manager; the types are <code>string</code>, <code>boolean</code> and <code>number</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>Settings are stored in the plugin's own storage under their <code>key</code>. Read them with <code>atlas.storage.get(key)</code>; if the user hasn't set a value it returns <code>null</code> and you use your own default.</p>
+<h2 id="view-types">View types</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th><code>type</code></th>
+<th>Where</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>statusBarItem</code></td>
+<td>The strip at the bottom of the window. Clicking runs <code>commandId</code></td>
+<td><code>title</code>, or <code>atlas.ui.setStatusText(viewId, text)</code>; <code>null</code> goes back to the title</td>
+</tr>
+<tr>
+<td><code>toolbarButton</code></td>
+<td>A text button in the workspace header. Runs <code>commandId</code></td>
+<td><code>title</code></td>
+</tr>
+<tr>
+<td><code>sidebarPanel</code></td>
+<td>The plugin panel on the right</td>
+<td><code>atlas.ui.setPanelContent(viewId, node)</code></td>
+</tr>
+<tr>
+<td><code>homeWidget</code></td>
+<td>A card on the home page; the user can hide it</td>
+<td><code>atlas.ui.setPanelContent(viewId, node)</code></td>
+</tr>
+<tr>
+<td><code>editorContextMenuItem</code></td>
+<td>The editor's right-click menu</td>
+<td><code>commandId</code> runs with <code>{ documentId, selectionText }</code></td>
+</tr>
+<tr>
+<td><code>canvasContextMenuItem</code></td>
+<td>The canvas right-click menu</td>
+<td><code>commandId</code> runs with <code>{ canvasId, nodeIds }</code></td>
+</tr>
+<tr>
+<td><code>settingsPage</code></td>
+<td>The plugin's page in the plugin manager</td>
+<td><code>atlas.ui.setPanelContent(viewId, node)</code></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="content-nodes">Content nodes</h2>
+<p>Panels and cards are built from these nodes. The app draws them; a plugin never supplies HTML.</p>
+<pre><code class="language-js">{ type: 'heading', text: 'Today', level: 2 }
+{ type: 'text', text: 'Three sessions so far.' }
+{ type: 'list', items: ['One', 'Two'] }
+{ type: 'keyValue', pairs: [{ key: 'Words', value: '1200' }] }
+{ type: 'progress', value: 3, max: 4, label: 'Three of four' }
+{ type: 'button', label: 'Start', commandId: 'toggle' } // one of the plugin's own commands
+{ type: 'container', children: [/* nodes */] }
+</code></pre>
+<p>At most 300 nodes, nested at most 6 levels deep.</p>
+<h2 id="the-atlas-object">The atlas object</h2>
+<pre><code class="language-js">atlas.registerCommand('count', function (args) { /* return a value or a promise */ });
+atlas.on('DocumentOpened', function (payload) { /* payload.id */ });
+atlas.onEnable(function () {});
+atlas.onDisable(function () {});
+atlas.onMigrate(function (oldVersion, newVersion) {}); // when storageVersion in the manifest goes up
+
+atlas.storage.get(key); atlas.storage.set(key, value); atlas.storage.remove(key); // no permission needed
+atlas.ui.setPanelContent(viewId, node);
+atlas.ui.setStatusText(viewId, text);
+atlas.log('info' | 'warn' | 'error', message); // shows in Plugin Manager &gt; Logs
+
+atlas.notifications.notify(message, 'info' | 'warn' | 'error'); // notifications:write
+atlas.documents.getContent(id);                                   // documents:read
+atlas.tasks.list({});                                             // tasks:read
+</code></pre>
+<p>Every call returns a promise.</p>
+<h3 id="events">Events</h3>
+<p><code>WorkspaceOpened</code>, <code>WorkspaceClosed</code>, <code>DocumentOpened</code>, <code>DocumentSaved</code>, <code>DocumentRenamed</code>, <code>TaskCompleted</code>, <code>AttachmentImported</code>, <code>CanvasOpened</code>, <code>VersionRestored</code>, <code>AutomationExecuted</code>, <code>CommandExecuted</code>.</p>
+<h2 id="permissions">Permissions</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Permission</th>
+<th>What it allows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>workspace:read</code></td>
+<td>Reading the workspace list</td>
+</tr>
+<tr>
+<td><code>projects:read</code>, <code>projects:write</code></td>
+<td>Reading projects; creating, renaming and deleting them</td>
+</tr>
+<tr>
+<td><code>folders:read</code>, <code>folders:write</code></td>
+<td>Reading folders; creating, moving and deleting them</td>
+</tr>
+<tr>
+<td><code>documents:read</code>, <code>documents:write</code></td>
+<td>Reading documents; creating, editing, moving and deleting them</td>
+</tr>
+<tr>
+<td><code>editor:read</code>, <code>editor:write</code></td>
+<td>Reading and editing the open document's content</td>
+</tr>
+<tr>
+<td><code>canvas:read</code>, <code>canvas:write</code></td>
+<td>Reading canvases; creating and editing nodes and edges</td>
+</tr>
+<tr>
+<td><code>tasks:read</code>, <code>tasks:write</code></td>
+<td>Reading tasks; creating, editing and deleting them</td>
+</tr>
+<tr>
+<td><code>calendar:read</code></td>
+<td>Reading the agenda and daily notes</td>
+</tr>
+<tr>
+<td><code>attachments:read</code>, <code>attachments:write</code></td>
+<td>Reading attachments; importing and deleting them</td>
+</tr>
+<tr>
+<td><code>automation:read</code></td>
+<td>Reading automation rules</td>
+</tr>
+<tr>
+<td><code>notifications:write</code></td>
+<td>Showing notifications</td>
+</tr>
+<tr>
+<td><code>settings:read</code></td>
+<td>Reading app settings</td>
+</tr>
+<tr>
+<td><code>clipboard:read</code>, <code>clipboard:write</code></td>
+<td>Reading from and writing to the clipboard</td>
+</tr>
+<tr>
+<td><code>externalUrls:open</code></td>
+<td>Opening addresses in the user's browser</td>
+</tr>
+</tbody>
+</table></div>
+<p>Read permissions are granted when the plugin starts. Permissions that change data, run commands, show notifications or use the clipboard are asked for once. The user can revoke any permission in the plugin manager. Keep the permissions you ask for to a minimum; users don't trust plugins that ask for more than they need.</p>
+<h2 id="what-a-plugin-can-t-do">What a plugin can't do</h2>
+<p>The plugin's code runs in a Worker on its own <code>atlas-plugin://&lt;id&gt;</code> origin, under <code>Content-Security-Policy: default-src &#39;none&#39;</code>:</p>
+<ul>
+<li>no <code>fetch</code>, XMLHttpRequest or WebSocket;</li>
+<li>no <code>importScripts</code> or <code>eval</code>;</li>
+<li>no access to the app's window, the workspace files or any other plugin.</li>
+</ul>
+<p>Timers (<code>setTimeout</code>, <code>setInterval</code>) work.</p>
+<h2 id="a-small-example">A small example</h2>
+<p>A command that shows the selected text in capitals:</p>
+<pre><code class="language-json">{
+  &quot;id&quot;: &quot;upper-case&quot;,
+  &quot;name&quot;: &quot;Upper Case&quot;,
+  &quot;version&quot;: &quot;1.0.0&quot;,
+  &quot;author&quot;: &quot;You&quot;,
+  &quot;description&quot;: &quot;Shows the selected text in capitals.&quot;,
+  &quot;entry&quot;: &quot;main.js&quot;,
+  &quot;minimumAppVersion&quot;: &quot;0.1.0&quot;,
+  &quot;permissions&quot;: [&quot;notifications:write&quot;],
+  &quot;commands&quot;: [{ &quot;id&quot;: &quot;shout&quot;, &quot;displayName&quot;: &quot;Show in capitals&quot;, &quot;description&quot;: &quot;Shows the selected text in capitals as a notification.&quot; }],
+  &quot;views&quot;: [{ &quot;id&quot;: &quot;menu&quot;, &quot;type&quot;: &quot;editorContextMenuItem&quot;, &quot;title&quot;: &quot;Show in capitals&quot;, &quot;commandId&quot;: &quot;shout&quot; }],
+  &quot;settings&quot;: []
+}
+</code></pre>
+<pre><code class="language-js">atlas.registerCommand('shout', function (args) {
+  var text = (args &amp;&amp; args.selectionText) || '';
+  return atlas.notifications.notify(text.toUpperCase(), 'info');
+});
+</code></pre>
+<h2 id="testing">Testing</h2>
+<ol>
+<li>In the plugin manager, choose your plugin's folder with <strong>Install from Folder…</strong>.</li>
+<li>After changing the code, use <strong>Update from Folder…</strong>, then <strong>Reload</strong>.</li>
+<li>See errors and <code>atlas.log</code> entries in the <strong>Logs</strong> section.</li>
+</ol>
+<h2 id="publishing">Publishing</h2>
+<p>Plugins in the store are reviewed by us and added to this site's catalogue. If you'd like your plugin in the store, send its folder (or a link to it) to <a href="mailto:contact@tefektistudio.com">contact@tefektistudio.com</a>. The catalogue holds the SHA-256 hash of every package; for a new version, increase the <code>version</code> value.</p>
+
+          </div>
+          <nav class="pager" aria-label="Previous / Next">
+            <a class="previous" href="/en/guide/using-plugins/" rel="prev"><span>← Previous</span>Using plugins</a>
+            <a class="next" href="/en/guide/accessibility/" rel="next"><span>Next →</span>Accessibility</a>
+          </nav>
+          <p class="helpful">Something missing or wrong on this page? Write to <a href="mailto:contact@tefektistudio.com">contact@tefektistudio.com</a>.</p>
+        </article>
+        <nav class="toc" aria-label="On this page">
+          <p>On this page</p>
+          <ol><li><a href="#the-manifest">The manifest</a></li><li><a href="#view-types">View types</a></li><li><a href="#content-nodes">Content nodes</a></li><li><a href="#the-atlas-object">The atlas object</a></li><li><a href="#permissions">Permissions</a></li><li><a href="#what-a-plugin-can-t-do">What a plugin can&#39;t do</a></li><li><a href="#a-small-example">A small example</a></li><li><a href="#testing">Testing</a></li><li><a href="#publishing">Publishing</a></li></ol>
+        </nav>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <a class="brand" href="/en/"><img src="/icon.png" alt="" width="24" height="24">Tefekti Atlas</a>
+            <p>A local workspace for designing systems before you build them.</p>
+          </div>
+          <div>
+            <h2>Product</h2>
+            <ul><li><a href="/en/#features">Features</a></li><li><a href="/en/download/">Download</a></li><li><a href="/en/releases/">Release notes</a></li><li><a href="/en/roadmap/">Roadmap</a></li><li><a href="/en/plugins/">Plugins</a></li></ul>
+          </div>
+          <div>
+            <h2>Guide</h2>
+            <ul><li><a href="/en/guide/getting-started/">Getting started</a></li><li><a href="/en/guide/shortcuts/">Shortcuts</a></li><li><a href="/en/guide/plugin-development/">Plugin development</a></li><li><a href="/en/guide/troubleshooting/">Troubleshooting</a></li></ul>
+          </div>
+          <div>
+            <h2>Support</h2>
+            <ul><li><a href="/en/contact/">Contact</a></li><li><a href="/en/beta/">Beta programme</a></li><li><a href="/en/releases/feed.xml">Release feed (RSS)</a></li></ul>
+          </div>
+          <div>
+            <h2>Legal</h2>
+            <ul><li><a href="/en/privacy/">Privacy</a></li><li><a href="/en/terms/">Terms of use</a></li></ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2026 Tefekti Studio. All rights reserved.</p>
+          <p><a href="mailto:contact@tefektistudio.com">contact@tefektistudio.com</a> · <a href="/kilavuz/eklenti-gelistirme/" hreflang="tr" lang="tr">Türkçe</a></p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

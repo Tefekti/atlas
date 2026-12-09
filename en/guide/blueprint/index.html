@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Blueprint · User guide · Tefekti Atlas</title>
+    <meta name="description" content="Drawing system components with twenty types, naming the relationships between them, validation that finds cycles and loose parts, and turning a blueprint into tasks.">
+    <link rel="canonical" href="https://atlas.tefektistudio.com/en/guide/blueprint/">
+    <link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/blueprint/">
+    <link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/blueprint/">
+    <link rel="alternate" hreflang="x-default" href="https://atlas.tefektistudio.com/kilavuz/blueprint/">
+    
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Tefekti Atlas">
+    <meta property="og:title" content="Blueprint · User guide · Tefekti Atlas">
+    <meta property="og:description" content="Drawing system components with twenty types, naming the relationships between them, validation that finds cycles and loose parts, and turning a blueprint into tasks.">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:url" content="https://atlas.tefektistudio.com/en/guide/blueprint/">
+    <meta property="og:image" content="https://atlas.tefektistudio.com/screenshots/en/editor.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#050c1b">
+    <link rel="icon" type="image/png" href="/icon.png">
+    <link rel="preload" href="/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="alternate" type="application/rss+xml" title="Tefekti Atlas release notes" href="/en/releases/feed.xml">
+    
+    <script src="/site.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-row">
+        <a class="brand" href="/en/"><img src="/icon.png" alt="" width="28" height="28">Tefekti Atlas</a>
+        <nav class="site-nav" aria-label="Main menu"><a href="/en/#features">Features</a><a href="/en/guide/" aria-current="page">Guide</a><a href="/en/plugins/">Plugins</a><a href="/en/releases/">Releases</a><a href="/en/roadmap/">Roadmap</a></nav>
+        <div class="header-actions">
+          <a class="lang" href="/kilavuz/blueprint/" hreflang="tr" lang="tr">Türkçe</a>
+          <a class="button small" href="/en/download/">Download</a>
+          <details class="menu">
+            <summary aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+            <nav aria-label="Menu"><a href="/en/#features">Features</a><a href="/en/guide/" aria-current="page">Guide</a><a href="/en/plugins/">Plugins</a><a href="/en/releases/">Releases</a><a href="/en/roadmap/">Roadmap</a><a href="/en/download/">Download</a></nav>
+          </details>
+        </div>
+      </div>
+    </header>
+    <main id="content">
+      <div class="wrap docs">
+        <aside class="docs-side">
+          <details open>
+            <summary>Guide menu</summary>
+            <div class="search" data-index="/en/guide/search.json" data-empty="No results. Try a different word.">
+            <input type="search" placeholder="Search the guide" aria-label="Search the guide" role="combobox" aria-expanded="false" aria-controls="side-search" aria-autocomplete="list" autocomplete="off" spellcheck="false">
+            <kbd aria-hidden="true">/</kbd>
+            <ul class="search-results" id="side-search" role="listbox" aria-label="Search the guide" hidden></ul>
+          </div>
+            <h2>Getting started</h2>
+            <ul><li><a href="/en/guide/getting-started/">Getting started</a></li><li><a href="/en/guide/installation/">Installation</a></li><li><a href="/en/guide/workspaces/">Workspaces</a></li></ul>
+            <h2>Writing</h2>
+            <ul><li><a href="/en/guide/documents/">Documents</a></li><li><a href="/en/guide/links/">Links</a></li><li><a href="/en/guide/tags-and-properties/">Tags and properties</a></li><li><a href="/en/guide/templates/">Templates</a></li><li><a href="/en/guide/version-history/">Version history</a></li><li><a href="/en/guide/attachments/">Attachments and the Media Library</a></li></ul>
+            <h2>Planning</h2>
+            <ul><li><a href="/en/guide/projects/">Projects</a></li><li><a href="/en/guide/tasks/">Tasks</a></li><li><a href="/en/guide/calendar-and-agenda/">Calendar and agenda</a></li><li><a href="/en/guide/daily-notes/">Daily notes and quick note</a></li></ul>
+            <h2>Visualizing</h2>
+            <ul><li><a href="/en/guide/canvas/">Canvas</a></li><li><a href="/en/guide/blueprint/" aria-current="page">Blueprint</a></li><li><a href="/en/guide/knowledge-graph/">Knowledge graph</a></li></ul>
+            <h2>Working faster</h2>
+            <ul><li><a href="/en/guide/search/">Search and the command palette</a></li><li><a href="/en/guide/shortcuts/">Keyboard shortcuts</a></li><li><a href="/en/guide/automation/">Automation</a></li></ul>
+            <h2>AI</h2>
+            <ul><li><a href="/en/guide/ai/">AI</a></li></ul>
+            <h2>Your data</h2>
+            <ul><li><a href="/en/guide/export/">Export</a></li><li><a href="/en/guide/atlas-packages/">.atlas packages</a></li><li><a href="/en/guide/backups/">Backups</a></li><li><a href="/en/guide/sync/">Sync between computers</a></li></ul>
+            <h2>Customizing</h2>
+            <ul><li><a href="/en/guide/settings/">Settings</a></li><li><a href="/en/guide/using-plugins/">Using plugins</a></li><li><a href="/en/guide/plugin-development/">Plugin development</a></li><li><a href="/en/guide/accessibility/">Accessibility</a></li></ul>
+            <h2>Help</h2>
+            <ul><li><a href="/en/guide/troubleshooting/">Troubleshooting</a></li><li><a href="/en/guide/faq/">Frequently asked questions</a></li></ul>
+          </details>
+        </aside>
+        <article class="docs-main">
+          <p class="crumbs"><a href="/en/guide/">User guide</a> / Visualizing</p>
+          <h1>Blueprint</h1>
+          <p class="lead">Drawing system components with twenty types, naming the relationships between them, validation that finds cycles and loose parts, and turning a blueprint into tasks.</p>
+          <div class="prose">
+<p>Blueprint is a way to draw a system, with its components and the relationships between them, before you build it. What sets it apart from an ordinary box is that every component has a type and every line has a meaning. With that information Atlas can check your design and create tasks from it.</p>
+<h2 id="adding-a-blueprint-box">Adding a Blueprint box</h2>
+<ul>
+<li>Pick the <strong>Blueprint</strong> tool in the canvas toolbar and click the canvas.</li>
+<li>Or run <strong>Create Blueprint Node</strong> from the command palette.</li>
+<li><strong>New Blueprint</strong> on a project's <strong>Blueprint</strong> tab opens a new canvas in Blueprint mode.</li>
+</ul>
+<p>Fill in the box's <strong>Title</strong> and <strong>Description</strong>, and choose its type from the <strong>Blueprint subtype</strong> list.</p>
+<h2 id="component-types">Component types</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>System</strong></td>
+<td>A whole product or subsystem</td>
+</tr>
+<tr>
+<td><strong>Service</strong></td>
+<td>A backend service that runs on its own</td>
+</tr>
+<tr>
+<td><strong>Component</strong></td>
+<td>Part of a service or a device</td>
+</tr>
+<tr>
+<td><strong>API</strong></td>
+<td>An interface exposed to the outside</td>
+</tr>
+<tr>
+<td><strong>Database</strong></td>
+<td>Persistent data</td>
+</tr>
+<tr>
+<td><strong>Queue</strong></td>
+<td>A message queue</td>
+</tr>
+<tr>
+<td><strong>External System</strong></td>
+<td>A system outside your control</td>
+</tr>
+<tr>
+<td><strong>User</strong></td>
+<td>A person or role using the system</td>
+</tr>
+<tr>
+<td><strong>Input</strong> / <strong>Output</strong></td>
+<td>Data going into and out of the system</td>
+</tr>
+<tr>
+<td><strong>Process</strong></td>
+<td>A processing step</td>
+</tr>
+<tr>
+<td><strong>Decision</strong></td>
+<td>A branch based on a condition</td>
+</tr>
+<tr>
+<td><strong>Cache</strong></td>
+<td>A temporary data store</td>
+</tr>
+<tr>
+<td><strong>Event</strong></td>
+<td>Something that happens in the system</td>
+</tr>
+<tr>
+<td><strong>Storage</strong></td>
+<td>A file or object store</td>
+</tr>
+<tr>
+<td><strong>Authentication</strong></td>
+<td>Sign-in and permissions</td>
+</tr>
+<tr>
+<td><strong>Worker</strong></td>
+<td>A process doing work in the background</td>
+</tr>
+<tr>
+<td><strong>Gateway</strong></td>
+<td>An entry point that routes traffic</td>
+</tr>
+<tr>
+<td><strong>Function</strong></td>
+<td>A single function</td>
+</tr>
+<tr>
+<td><strong>Module</strong></td>
+<td>A part of the code</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="relationships">Relationships</h2>
+<p>To give a line a meaning, right-click it and choose <strong>Edit Relationship</strong> (with two boxes selected, <strong>Edit Relationship</strong> in the command palette works too). The <strong>Set relationship</strong> window shows the common ones first, and the rest under <strong>More…</strong>:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Relationship</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>References</strong></td>
+<td>A mentions B</td>
+</tr>
+<tr>
+<td><strong>Related To</strong></td>
+<td>There is a general relationship between them</td>
+</tr>
+<tr>
+<td><strong>Depends On</strong></td>
+<td>A needs B to work</td>
+</tr>
+<tr>
+<td><strong>Contains</strong></td>
+<td>A includes B</td>
+</tr>
+<tr>
+<td><strong>Blocks</strong></td>
+<td>B can't move forward until A is done</td>
+</tr>
+<tr>
+<td><strong>Derived From</strong></td>
+<td>A was derived from B</td>
+</tr>
+<tr>
+<td><strong>Triggers</strong></td>
+<td>When A happens, B starts</td>
+</tr>
+<tr>
+<td><strong>Implements</strong></td>
+<td>A carries out what B defines</td>
+</tr>
+<tr>
+<td><strong>Connects To</strong></td>
+<td>A opens a connection to B</td>
+</tr>
+<tr>
+<td><strong>Duplicates</strong></td>
+<td>A is a copy of B</td>
+</tr>
+<tr>
+<td><strong>Requires</strong></td>
+<td>A can't exist without B</td>
+</tr>
+<tr>
+<td><strong>Produces</strong></td>
+<td>A produces B</td>
+</tr>
+<tr>
+<td><strong>Consumes</strong></td>
+<td>A uses B</td>
+</tr>
+<tr>
+<td><strong>Belongs To</strong></td>
+<td>A is part of B</td>
+</tr>
+</tbody>
+</table></div>
+<p>You can also add a <strong>Label</strong> to a relationship, for example &quot;HTTPS&quot; or &quot;100 requests per second&quot;. <strong>Remove Relationship</strong> deletes the relationship but keeps the line.</p>
+<h2 id="validation">Validation</h2>
+<p>Run <strong>Validate Blueprint</strong> from the command palette. Atlas checks the design for these problems:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Problem</th>
+<th>What it means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Not connected to anything</strong></td>
+<td>A component standing alone; it may be a forgotten part</td>
+</tr>
+<tr>
+<td><strong>Duplicate relationship</strong></td>
+<td>The same relationship is drawn twice between the same two components</td>
+</tr>
+<tr>
+<td><strong>Circular dependency</strong></td>
+<td>A depends on B and B depends on A; the start-up order is unclear</td>
+</tr>
+<tr>
+<td><strong>Missing entity reference</strong></td>
+<td>The box is tied to a record that no longer exists</td>
+</tr>
+<tr>
+<td><strong>Conflicting relationship direction</strong></td>
+<td>The same relationship is drawn in both directions</td>
+</tr>
+<tr>
+<td><strong>Unreachable reference</strong></td>
+<td>The box points to a record that was deleted or can't be reached</td>
+</tr>
+</tbody>
+</table></div>
+<p>If there are no problems, it says &quot;No issues found.&quot;</p>
+<h2 id="the-dependencies-panel">The dependencies panel</h2>
+<p>Select a single component and click <strong>Show Dependencies</strong>. The panel lists its <strong>Incoming</strong> and <strong>Outgoing</strong> relationships. It's the quickest way to answer &quot;what is affected if I change this service?&quot;. <strong>Highlight Connections</strong> also leaves only this component and its neighbours visible on the canvas.</p>
+<h2 id="from-design-to-work">From design to work</h2>
+<p>When the design is ready, you can turn components into real records:</p>
+<ol>
+<li>Select the Blueprint boxes you want to convert.</li>
+<li>Run <strong>Create Task From Blueprint</strong>, <strong>Create Document From Blueprint</strong> or <strong>Create Project From Blueprint</strong> from the command palette.</li>
+<li>Check what will be created in the preview and confirm.</li>
+</ol>
+<p>A task, document or project is created with each box's title. This can't be undone from the canvas.</p>
+<blockquote class="callout callout-tip" data-label="Tip">
+<p>Draw the Blueprint box for a service first, then open that service's design document with <strong>Create Document From Blueprint</strong>. As you write the document, the service and its document appear together in the knowledge graph.</p>
+</blockquote>
+<h2 id="ready-made-blueprints">Ready-made blueprints</h2>
+<p>The command palette creates a few blueprints in one step: <strong>Create Software Architecture</strong>, <strong>Create Workflow Blueprint</strong>, <strong>Create Knowledge Map</strong>, <strong>Create Project Architecture</strong> and <strong>Create System Architecture</strong>. More are among the templates on the <a href="/en/guide/canvas/">Canvas</a> page.</p>
+<h2 id="a-blueprint-from-the-knowledge-graph">A blueprint from the knowledge graph</h2>
+<p>In the knowledge graph, select nodes and use <strong>Create Blueprint from Selection</strong> to open a new Blueprint canvas that keeps the records and the relationships between them. Details: <a href="/en/guide/knowledge-graph/">Knowledge graph</a>.</p>
+
+          </div>
+          <nav class="pager" aria-label="Previous / Next">
+            <a class="previous" href="/en/guide/canvas/" rel="prev"><span>← Previous</span>Canvas</a>
+            <a class="next" href="/en/guide/knowledge-graph/" rel="next"><span>Next →</span>Knowledge graph</a>
+          </nav>
+          <p class="helpful">Something missing or wrong on this page? Write to <a href="mailto:contact@tefektistudio.com">contact@tefektistudio.com</a>.</p>
+        </article>
+        <nav class="toc" aria-label="On this page">
+          <p>On this page</p>
+          <ol><li><a href="#adding-a-blueprint-box">Adding a Blueprint box</a></li><li><a href="#component-types">Component types</a></li><li><a href="#relationships">Relationships</a></li><li><a href="#validation">Validation</a></li><li><a href="#the-dependencies-panel">The dependencies panel</a></li><li><a href="#from-design-to-work">From design to work</a></li><li><a href="#ready-made-blueprints">Ready-made blueprints</a></li><li><a href="#a-blueprint-from-the-knowledge-graph">A blueprint from the knowledge graph</a></li></ol>
+        </nav>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <a class="brand" href="/en/"><img src="/icon.png" alt="" width="24" height="24">Tefekti Atlas</a>
+            <p>A local workspace for designing systems before you build them.</p>
+          </div>
+          <div>
+            <h2>Product</h2>
+            <ul><li><a href="/en/#features">Features</a></li><li><a href="/en/download/">Download</a></li><li><a href="/en/releases/">Release notes</a></li><li><a href="/en/roadmap/">Roadmap</a></li><li><a href="/en/plugins/">Plugins</a></li></ul>
+          </div>
+          <div>
+            <h2>Guide</h2>
+            <ul><li><a href="/en/guide/getting-started/">Getting started</a></li><li><a href="/en/guide/shortcuts/">Shortcuts</a></li><li><a href="/en/guide/plugin-development/">Plugin development</a></li><li><a href="/en/guide/troubleshooting/">Troubleshooting</a></li></ul>
+          </div>
+          <div>
+            <h2>Support</h2>
+            <ul><li><a href="/en/contact/">Contact</a></li><li><a href="/en/beta/">Beta programme</a></li><li><a href="/en/releases/feed.xml">Release feed (RSS)</a></li></ul>
+          </div>
+          <div>
+            <h2>Legal</h2>
+            <ul><li><a href="/en/privacy/">Privacy</a></li><li><a href="/en/terms/">Terms of use</a></li></ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2026 Tefekti Studio. All rights reserved.</p>
+          <p><a href="mailto:contact@tefektistudio.com">contact@tefektistudio.com</a> · <a href="/kilavuz/blueprint/" hreflang="tr" lang="tr">Türkçe</a></p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

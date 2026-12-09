@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Canvas · User guide · Tefekti Atlas</title>
+    <meta name="description" content="Creating canvases, the seven canvas modes, the toolbar, notes and boxes, connectors and line styles, aligning, auto layout, templates, presenting and exporting.">
+    <link rel="canonical" href="https://atlas.tefektistudio.com/en/guide/canvas/">
+    <link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/tuval/">
+    <link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/canvas/">
+    <link rel="alternate" hreflang="x-default" href="https://atlas.tefektistudio.com/kilavuz/tuval/">
+    
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Tefekti Atlas">
+    <meta property="og:title" content="Canvas · User guide · Tefekti Atlas">
+    <meta property="og:description" content="Creating canvases, the seven canvas modes, the toolbar, notes and boxes, connectors and line styles, aligning, auto layout, templates, presenting and exporting.">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:url" content="https://atlas.tefektistudio.com/en/guide/canvas/">
+    <meta property="og:image" content="https://atlas.tefektistudio.com/screenshots/en/editor.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#050c1b">
+    <link rel="icon" type="image/png" href="/icon.png">
+    <link rel="preload" href="/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="alternate" type="application/rss+xml" title="Tefekti Atlas release notes" href="/en/releases/feed.xml">
+    
+    <script src="/site.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-row">
+        <a class="brand" href="/en/"><img src="/icon.png" alt="" width="28" height="28">Tefekti Atlas</a>
+        <nav class="site-nav" aria-label="Main menu"><a href="/en/#features">Features</a><a href="/en/guide/" aria-current="page">Guide</a><a href="/en/plugins/">Plugins</a><a href="/en/releases/">Releases</a><a href="/en/roadmap/">Roadmap</a></nav>
+        <div class="header-actions">
+          <a class="lang" href="/kilavuz/tuval/" hreflang="tr" lang="tr">Türkçe</a>
+          <a class="button small" href="/en/download/">Download</a>
+          <details class="menu">
+            <summary aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+            <nav aria-label="Menu"><a href="/en/#features">Features</a><a href="/en/guide/" aria-current="page">Guide</a><a href="/en/plugins/">Plugins</a><a href="/en/releases/">Releases</a><a href="/en/roadmap/">Roadmap</a><a href="/en/download/">Download</a></nav>
+          </details>
+        </div>
+      </div>
+    </header>
+    <main id="content">
+      <div class="wrap docs">
+        <aside class="docs-side">
+          <details open>
+            <summary>Guide menu</summary>
+            <div class="search" data-index="/en/guide/search.json" data-empty="No results. Try a different word.">
+            <input type="search" placeholder="Search the guide" aria-label="Search the guide" role="combobox" aria-expanded="false" aria-controls="side-search" aria-autocomplete="list" autocomplete="off" spellcheck="false">
+            <kbd aria-hidden="true">/</kbd>
+            <ul class="search-results" id="side-search" role="listbox" aria-label="Search the guide" hidden></ul>
+          </div>
+            <h2>Getting started</h2>
+            <ul><li><a href="/en/guide/getting-started/">Getting started</a></li><li><a href="/en/guide/installation/">Installation</a></li><li><a href="/en/guide/workspaces/">Workspaces</a></li></ul>
+            <h2>Writing</h2>
+            <ul><li><a href="/en/guide/documents/">Documents</a></li><li><a href="/en/guide/links/">Links</a></li><li><a href="/en/guide/tags-and-properties/">Tags and properties</a></li><li><a href="/en/guide/templates/">Templates</a></li><li><a href="/en/guide/version-history/">Version history</a></li><li><a href="/en/guide/attachments/">Attachments and the Media Library</a></li></ul>
+            <h2>Planning</h2>
+            <ul><li><a href="/en/guide/projects/">Projects</a></li><li><a href="/en/guide/tasks/">Tasks</a></li><li><a href="/en/guide/calendar-and-agenda/">Calendar and agenda</a></li><li><a href="/en/guide/daily-notes/">Daily notes and quick note</a></li></ul>
+            <h2>Visualizing</h2>
+            <ul><li><a href="/en/guide/canvas/" aria-current="page">Canvas</a></li><li><a href="/en/guide/blueprint/">Blueprint</a></li><li><a href="/en/guide/knowledge-graph/">Knowledge graph</a></li></ul>
+            <h2>Working faster</h2>
+            <ul><li><a href="/en/guide/search/">Search and the command palette</a></li><li><a href="/en/guide/shortcuts/">Keyboard shortcuts</a></li><li><a href="/en/guide/automation/">Automation</a></li></ul>
+            <h2>AI</h2>
+            <ul><li><a href="/en/guide/ai/">AI</a></li></ul>
+            <h2>Your data</h2>
+            <ul><li><a href="/en/guide/export/">Export</a></li><li><a href="/en/guide/atlas-packages/">.atlas packages</a></li><li><a href="/en/guide/backups/">Backups</a></li><li><a href="/en/guide/sync/">Sync between computers</a></li></ul>
+            <h2>Customizing</h2>
+            <ul><li><a href="/en/guide/settings/">Settings</a></li><li><a href="/en/guide/using-plugins/">Using plugins</a></li><li><a href="/en/guide/plugin-development/">Plugin development</a></li><li><a href="/en/guide/accessibility/">Accessibility</a></li></ul>
+            <h2>Help</h2>
+            <ul><li><a href="/en/guide/troubleshooting/">Troubleshooting</a></li><li><a href="/en/guide/faq/">Frequently asked questions</a></li></ul>
+          </details>
+        </aside>
+        <article class="docs-main">
+          <p class="crumbs"><a href="/en/guide/">User guide</a> / Visualizing</p>
+          <h1>Canvas</h1>
+          <p class="lead">Creating canvases, the seven canvas modes, the toolbar, notes and boxes, connectors and line styles, aligning, auto layout, templates, presenting and exporting.</p>
+          <div class="prose">
+<p>A canvas is an endless surface where you draw ideas and systems with boxes, notes and arrows. You can put documents, tasks and attachments on a canvas and draw the relationships between them. To draw system components with types, use <a href="/en/guide/blueprint/">Blueprint</a> boxes.</p>
+<p><img src="/screenshots/en/canvas.png" alt="A Blueprint canvas with an operator panel, a motion planner and a motor driver" width="1280" height="800" loading="lazy"></p>
+<h2 id="creating-a-canvas">Creating a canvas</h2>
+<ul>
+<li><strong>Canvases</strong> in the sidebar shows every canvas in the workspace. Type a name for the new canvas and click <strong>New Canvas</strong>.</li>
+<li>A canvas you open from a project's <strong>Canvas</strong> tab belongs to that project.</li>
+<li>The command palette has <strong>New Canvas</strong> and <strong>Open Canvas Library</strong>.</li>
+</ul>
+<h2 id="canvas-modes">Canvas modes</h2>
+<p>Every canvas has a mode. The mode says what the canvas is for and sets its defaults accordingly:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Mode</th>
+<th>For</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Freeform</strong></td>
+<td>Brainstorming and free drawing</td>
+</tr>
+<tr>
+<td><strong>Blueprint</strong></td>
+<td>The components of a system and how they relate</td>
+</tr>
+<tr>
+<td><strong>Architecture</strong></td>
+<td>Software or hardware architecture</td>
+</tr>
+<tr>
+<td><strong>Workflow</strong></td>
+<td>Step-by-step processes</td>
+</tr>
+<tr>
+<td><strong>Knowledge Map</strong></td>
+<td>Relationships between documents and ideas</td>
+</tr>
+<tr>
+<td><strong>Project Map</strong></td>
+<td>Projects, folders, documents and tasks</td>
+</tr>
+<tr>
+<td><strong>System Diagram</strong></td>
+<td>General system diagrams</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-toolbar">The toolbar</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Pointer</strong></td>
+<td>Select and move</td>
+</tr>
+<tr>
+<td><strong>Pan</strong></td>
+<td>Move around by dragging the canvas</td>
+</tr>
+<tr>
+<td><strong>Sticky Note</strong></td>
+<td>A short coloured note; you can change its colour</td>
+</tr>
+<tr>
+<td><strong>Text</strong></td>
+<td>Text without a frame</td>
+</tr>
+<tr>
+<td><strong>Shape</strong></td>
+<td>Shapes such as rectangles and circles</td>
+</tr>
+<tr>
+<td><strong>Frame</strong></td>
+<td>A titled area that keeps boxes together</td>
+</tr>
+<tr>
+<td><strong>Code Block</strong></td>
+<td>A piece of code</td>
+</tr>
+<tr>
+<td><strong>Link</strong></td>
+<td>A web link with a title and address</td>
+</tr>
+<tr>
+<td><strong>Blueprint</strong></td>
+<td>A system component with a type; see <a href="/en/guide/blueprint/">Blueprint</a></td>
+</tr>
+<tr>
+<td><strong>Connector</strong></td>
+<td>Draws an arrow between two boxes</td>
+</tr>
+<tr>
+<td><strong>Add Document</strong></td>
+<td>Opens Quick Open; drag a document onto the canvas</td>
+</tr>
+<tr>
+<td><strong>Add Task</strong></td>
+<td>Opens the task panel; drag a task onto the canvas</td>
+</tr>
+<tr>
+<td><strong>Add Image or PDF</strong></td>
+<td>Opens the Media Library; drag an attachment onto the canvas</td>
+</tr>
+</tbody>
+</table></div>
+<p>With the placing tools, pick the tool and click somewhere on the canvas.</p>
+<p>Documents, tasks and attachments you put on a canvas are tied to the real records: when their titles change, the canvas follows, and double-clicking opens them. If the record is deleted, the box is marked &quot;not found&quot;.</p>
+<h2 id="connectors-and-lines">Connectors and lines</h2>
+<p>Draw a connector by dragging from the handle on a box's edge to another box. With two boxes selected, you can also right-click and choose <strong>Create Link Between Selected</strong>.</p>
+<p>Right-click a line for:</p>
+<ul>
+<li><strong>Line style:</strong> Straight, Curved, Orthogonal or Step.</li>
+<li><strong>Line color</strong>.</li>
+<li><strong>Reverse Direction</strong>.</li>
+<li><strong>Edit Relationship</strong> and <strong>Remove Relationship</strong>: give the line a meaning, such as &quot;Depends On&quot; or &quot;Triggers&quot;. Details: <a href="/en/guide/blueprint/">Blueprint</a>.</li>
+<li><strong>Delete Edge</strong>.</li>
+</ul>
+<h2 id="selecting-and-arranging">Selecting and arranging</h2>
+<p>To select several boxes, drag across an empty area with the <strong>Pointer</strong> tool, or hold <code>Ctrl</code> and click the boxes. Right-click the selection for:</p>
+<ul>
+<li><strong>Aligning:</strong> Align Left, Align Center, Align Right, Align Top, Align Middle, Align Bottom.</li>
+<li><strong>Distributing:</strong> Distribute Horizontally, Distribute Vertically (equal spacing).</li>
+<li><strong>Group</strong> / <strong>Ungroup</strong>.</li>
+<li><strong>Lock</strong> / <strong>Unlock</strong>: locked boxes can't be moved by accident.</li>
+<li><strong>Hide</strong> / <strong>Reveal</strong>.</li>
+<li><strong>Bring to Front</strong> / <strong>Send to Back</strong>.</li>
+<li><strong>Highlight Connections</strong>: fades everything except the selection and the boxes connected to it.</li>
+<li><strong>Cut</strong>, <strong>Delete</strong>.</li>
+</ul>
+<p>Right-clicking an empty spot gives <strong>Paste</strong>, <strong>Add Sticky Note Here</strong>, <strong>Zoom to Fit</strong> and <strong>Center View</strong>.</p>
+<h2 id="auto-layout">Auto layout</h2>
+<p>To tidy up a messy canvas, use the <strong>Auto Layout</strong> menu:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Layout</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Auto Layout</strong></td>
+<td>Arranges the selected boxes (or the frame, or the whole canvas) in a grid</td>
+</tr>
+<tr>
+<td><strong>Hierarchical Layout</strong></td>
+<td>Puts boxes in layers by their distance from the roots</td>
+</tr>
+<tr>
+<td><strong>Tree Layout</strong></td>
+<td>A top-down tree following parent–child relationships</td>
+</tr>
+<tr>
+<td><strong>Radial Layout</strong></td>
+<td>Rings around the box in the centre</td>
+</tr>
+</tbody>
+</table></div>
+<p>The <strong>Presets</strong> section has ready-made layouts for Architecture, Service Map, Database Architecture, Workflow, Dependency Map and Knowledge Map.</p>
+<h2 id="templates">Templates</h2>
+<p>You don't have to start from an empty canvas. <strong>Browse Templates…</strong> (<strong>Create Blueprint Template</strong> in the command palette) shows ready-made starting points:</p>
+<p>Software Architecture, System Architecture, Project Architecture, Workflow, Knowledge Map, Web Application, Backend Architecture, Microservices, Database Architecture, Authentication Flow, API Flow, CI/CD Pipeline, Approval Workflow, User Journey and Decision Tree.</p>
+<p>Templates create ordinary boxes and lines; change them however you like once they are on the canvas.</p>
+<h2 id="turning-a-box-into-a-real-record">Turning a box into a real record</h2>
+<p>A box that started as an idea can become a real Atlas record: right-click it and choose <strong>Convert to Document</strong>, <strong>Convert to Task</strong> or <strong>Convert to Project</strong>. This creates a new record and can't be undone from the canvas.</p>
+<h2 id="presentation-mode">Presentation mode</h2>
+<p>Turn on <strong>Presentation Mode</strong> from the command palette. The canvas becomes read-only; you can only pan and zoom. It stops boxes from slipping while you walk people through a design in a meeting. Leave with <strong>Exit Presentation</strong>.</p>
+<h2 id="moving-around">Moving around</h2>
+<ul>
+<li>Zoom with the mouse wheel. To pan, drag with the middle mouse button, or pick the <strong>Pan</strong> tool and drag with the left button.</li>
+<li><strong>Zoom to Fit</strong> fits every box on screen; <strong>Focus Node</strong> zooms to the selected boxes; <strong>Reset View</strong> returns to the default view.</li>
+</ul>
+<h2 id="exporting">Exporting</h2>
+<p>Save the canvas as <strong>PNG</strong>, <strong>SVG</strong> or <strong>PDF</strong> with the <strong>Export canvas</strong> button in the canvas header. Choose <strong>Entire Canvas</strong>, <strong>Selected Nodes</strong> or <strong>Current Viewport</strong> as the scope.</p>
+<h2 id="canvas-and-the-knowledge-graph">Canvas and the knowledge graph</h2>
+<p>Right-click boxes and choose <strong>Show in Knowledge Graph</strong> to see the related record in the graph. Details: <a href="/en/guide/knowledge-graph/">Knowledge graph</a>.</p>
+
+          </div>
+          <nav class="pager" aria-label="Previous / Next">
+            <a class="previous" href="/en/guide/daily-notes/" rel="prev"><span>← Previous</span>Daily notes and quick note</a>
+            <a class="next" href="/en/guide/blueprint/" rel="next"><span>Next →</span>Blueprint</a>
+          </nav>
+          <p class="helpful">Something missing or wrong on this page? Write to <a href="mailto:contact@tefektistudio.com">contact@tefektistudio.com</a>.</p>
+        </article>
+        <nav class="toc" aria-label="On this page">
+          <p>On this page</p>
+          <ol><li><a href="#creating-a-canvas">Creating a canvas</a></li><li><a href="#canvas-modes">Canvas modes</a></li><li><a href="#the-toolbar">The toolbar</a></li><li><a href="#connectors-and-lines">Connectors and lines</a></li><li><a href="#selecting-and-arranging">Selecting and arranging</a></li><li><a href="#auto-layout">Auto layout</a></li><li><a href="#templates">Templates</a></li><li><a href="#turning-a-box-into-a-real-record">Turning a box into a real record</a></li><li><a href="#presentation-mode">Presentation mode</a></li><li><a href="#moving-around">Moving around</a></li><li><a href="#exporting">Exporting</a></li><li><a href="#canvas-and-the-knowledge-graph">Canvas and the knowledge graph</a></li></ol>
+        </nav>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <a class="brand" href="/en/"><img src="/icon.png" alt="" width="24" height="24">Tefekti Atlas</a>
+            <p>A local workspace for designing systems before you build them.</p>
+          </div>
+          <div>
+            <h2>Product</h2>
+            <ul><li><a href="/en/#features">Features</a></li><li><a href="/en/download/">Download</a></li><li><a href="/en/releases/">Release notes</a></li><li><a href="/en/roadmap/">Roadmap</a></li><li><a href="/en/plugins/">Plugins</a></li></ul>
+          </div>
+          <div>
+            <h2>Guide</h2>
+            <ul><li><a href="/en/guide/getting-started/">Getting started</a></li><li><a href="/en/guide/shortcuts/">Shortcuts</a></li><li><a href="/en/guide/plugin-development/">Plugin development</a></li><li><a href="/en/guide/troubleshooting/">Troubleshooting</a></li></ul>
+          </div>
+          <div>
+            <h2>Support</h2>
+            <ul><li><a href="/en/contact/">Contact</a></li><li><a href="/en/beta/">Beta programme</a></li><li><a href="/en/releases/feed.xml">Release feed (RSS)</a></li></ul>
+          </div>
+          <div>
+            <h2>Legal</h2>
+            <ul><li><a href="/en/privacy/">Privacy</a></li><li><a href="/en/terms/">Terms of use</a></li></ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2026 Tefekti Studio. All rights reserved.</p>
+          <p><a href="mailto:contact@tefektistudio.com">contact@tefektistudio.com</a> · <a href="/kilavuz/tuval/" hreflang="tr" lang="tr">Türkçe</a></p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

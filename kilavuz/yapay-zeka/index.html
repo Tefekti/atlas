@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Yapay zekâ · Kullanım kılavuzu · Tefekti Atlas</title>
+    <meta name="description" content="Yapay zekâyı açmak, OpenAI, Anthropic, Gemini ya da yerel Ollama bağlamak, çevrim dışı mod, gizlilik ve düzenleyici, görev, tuval ve çalışma alanı eylemleri.">
+    <link rel="canonical" href="https://atlas.tefektistudio.com/kilavuz/yapay-zeka/">
+    <link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/yapay-zeka/">
+    <link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/ai/">
+    <link rel="alternate" hreflang="x-default" href="https://atlas.tefektistudio.com/kilavuz/yapay-zeka/">
+    
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Tefekti Atlas">
+    <meta property="og:title" content="Yapay zekâ · Kullanım kılavuzu · Tefekti Atlas">
+    <meta property="og:description" content="Yapay zekâyı açmak, OpenAI, Anthropic, Gemini ya da yerel Ollama bağlamak, çevrim dışı mod, gizlilik ve düzenleyici, görev, tuval ve çalışma alanı eylemleri.">
+    <meta property="og:locale" content="tr_TR">
+    <meta property="og:url" content="https://atlas.tefektistudio.com/kilavuz/yapay-zeka/">
+    <meta property="og:image" content="https://atlas.tefektistudio.com/screenshots/tr/editor.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#050c1b">
+    <link rel="icon" type="image/png" href="/icon.png">
+    <link rel="preload" href="/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="alternate" type="application/rss+xml" title="Tefekti Atlas sürüm notları" href="/surumler/feed.xml">
+    
+    <script src="/site.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#content">İçeriğe geç</a>
+    <header class="site-header">
+      <div class="wrap header-row">
+        <a class="brand" href="/"><img src="/icon.png" alt="" width="28" height="28">Tefekti Atlas</a>
+        <nav class="site-nav" aria-label="Ana menü"><a href="/#ozellikler">Özellikler</a><a href="/kilavuz/" aria-current="page">Kılavuz</a><a href="/eklentiler/">Eklentiler</a><a href="/surumler/">Sürümler</a><a href="/yol-haritasi/">Yol haritası</a></nav>
+        <div class="header-actions">
+          <a class="lang" href="/en/guide/ai/" hreflang="en" lang="en">English</a>
+          <a class="button small" href="/indir/">İndir</a>
+          <details class="menu">
+            <summary aria-label="Menü"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+            <nav aria-label="Menü"><a href="/#ozellikler">Özellikler</a><a href="/kilavuz/" aria-current="page">Kılavuz</a><a href="/eklentiler/">Eklentiler</a><a href="/surumler/">Sürümler</a><a href="/yol-haritasi/">Yol haritası</a><a href="/indir/">İndir</a></nav>
+          </details>
+        </div>
+      </div>
+    </header>
+    <main id="content">
+      <div class="wrap docs">
+        <aside class="docs-side">
+          <details open>
+            <summary>Kılavuz menüsü</summary>
+            <div class="search" data-index="/kilavuz/search.json" data-empty="Sonuç yok. Farklı bir sözcük deneyin.">
+            <input type="search" placeholder="Kılavuzda ara" aria-label="Kılavuzda ara" role="combobox" aria-expanded="false" aria-controls="side-search" aria-autocomplete="list" autocomplete="off" spellcheck="false">
+            <kbd aria-hidden="true">/</kbd>
+            <ul class="search-results" id="side-search" role="listbox" aria-label="Kılavuzda ara" hidden></ul>
+          </div>
+            <h2>Başlarken</h2>
+            <ul><li><a href="/kilavuz/baslarken/">Başlarken</a></li><li><a href="/kilavuz/kurulum/">Kurulum</a></li><li><a href="/kilavuz/calisma-alanlari/">Çalışma alanları</a></li></ul>
+            <h2>Yazma</h2>
+            <ul><li><a href="/kilavuz/belgeler/">Belgeler</a></li><li><a href="/kilavuz/baglantilar/">Bağlantılar</a></li><li><a href="/kilavuz/etiketler-ve-ozellikler/">Etiketler ve özellikler</a></li><li><a href="/kilavuz/sablonlar/">Şablonlar</a></li><li><a href="/kilavuz/surum-gecmisi/">Sürüm geçmişi</a></li><li><a href="/kilavuz/ekler/">Ekler ve Medya Kitaplığı</a></li></ul>
+            <h2>Planlama</h2>
+            <ul><li><a href="/kilavuz/projeler/">Projeler</a></li><li><a href="/kilavuz/gorevler/">Görevler</a></li><li><a href="/kilavuz/takvim-ve-ajanda/">Takvim ve ajanda</a></li><li><a href="/kilavuz/gunluk-notlar/">Günlük notlar ve hızlı not</a></li></ul>
+            <h2>Görselleştirme</h2>
+            <ul><li><a href="/kilavuz/tuval/">Tuval</a></li><li><a href="/kilavuz/blueprint/">Blueprint</a></li><li><a href="/kilavuz/bilgi-grafigi/">Bilgi grafiği</a></li></ul>
+            <h2>Hızlı çalışma</h2>
+            <ul><li><a href="/kilavuz/arama/">Arama ve komut paleti</a></li><li><a href="/kilavuz/kisayollar/">Klavye kısayolları</a></li><li><a href="/kilavuz/otomasyon/">Otomasyon</a></li></ul>
+            <h2>Yapay zekâ</h2>
+            <ul><li><a href="/kilavuz/yapay-zeka/" aria-current="page">Yapay zekâ</a></li></ul>
+            <h2>Verileriniz</h2>
+            <ul><li><a href="/kilavuz/disa-aktarma/">Dışa aktarma</a></li><li><a href="/kilavuz/atlas-paketleri/">.atlas paketleri</a></li><li><a href="/kilavuz/yedekler/">Yedekler</a></li><li><a href="/kilavuz/esitleme/">Bilgisayarlar arası eşitleme</a></li></ul>
+            <h2>Özelleştirme</h2>
+            <ul><li><a href="/kilavuz/ayarlar/">Ayarlar</a></li><li><a href="/kilavuz/eklentileri-kullanmak/">Eklentileri kullanmak</a></li><li><a href="/kilavuz/eklenti-gelistirme/">Eklenti geliştirme</a></li><li><a href="/kilavuz/erisilebilirlik/">Erişilebilirlik</a></li></ul>
+            <h2>Yardım</h2>
+            <ul><li><a href="/kilavuz/sorun-giderme/">Sorun giderme</a></li><li><a href="/kilavuz/sss/">Sık sorulan sorular</a></li></ul>
+          </details>
+        </aside>
+        <article class="docs-main">
+          <p class="crumbs"><a href="/kilavuz/">Kullanım kılavuzu</a> / Yapay zekâ</p>
+          <h1>Yapay zekâ</h1>
+          <p class="lead">Yapay zekâyı açmak, OpenAI, Anthropic, Gemini ya da yerel Ollama bağlamak, çevrim dışı mod, gizlilik ve düzenleyici, görev, tuval ve çalışma alanı eylemleri.</p>
+          <div class="prose">
+<p>Yapay zekâ Atlas'ta isteğe bağlıdır ve kapalı başlar. Siz bir sağlayıcı bağlamadıkça hiçbir içerik bilgisayarınızdan çıkmaz.</p>
+<h2 id="saglayicilar">Sağlayıcılar</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Sağlayıcı</th>
+<th>Nerede çalışır</th>
+<th>Ne gerekir</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>OpenAI</strong></td>
+<td>OpenAI'nin sunucularında</td>
+<td>Kendi API anahtarınız</td>
+</tr>
+<tr>
+<td><strong>Anthropic</strong></td>
+<td>Anthropic'in sunucularında</td>
+<td>Kendi API anahtarınız</td>
+</tr>
+<tr>
+<td><strong>Google Gemini</strong></td>
+<td>Google'ın sunucularında</td>
+<td>Kendi API anahtarınız</td>
+</tr>
+<tr>
+<td><strong>Ollama (yerel)</strong></td>
+<td>Kendi bilgisayarınızda</td>
+<td>Ollama'nın kurulu ve çalışıyor olması</td>
+</tr>
+<tr>
+<td><strong>Mock</strong></td>
+<td>Hiçbir yerde</td>
+<td>Hiçbir şey; gerçek bir model değildir, yalnızca denemek içindir</td>
+</tr>
+</tbody>
+</table></div>
+<p>Varsayılan sağlayıcı seçilmemişse Mock kullanılır. Mock yanıtları anlamlı değildir; özellikleri denemek için vardır.</p>
+<blockquote class="callout callout-warning" data-label="Dikkat">
+<p>Bulut sağlayıcılarına gönderdiğiniz içerik o şirkete gider ve onun koşullarına tabidir. Gizli bilgiler içeren çalışma alanlarında Ollama'yı kullanın ya da o çalışma alanında yapay zekâyı kapatın.</p>
+</blockquote>
+<h2 id="kurulum">Kurulum</h2>
+<ol>
+<li>Ayarlar &gt; <strong>AI ve Gizlilik</strong>'i açın.</li>
+<li><strong>Sağlayıcılar</strong> bölümünde kullanmak istediğiniz sağlayıcıyı bulun.</li>
+<li>Bulut sağlayıcıları için <strong>API anahtarı</strong> satırında <strong>Ayarla</strong>'ya tıklayın ve anahtarınızı yapıştırın. Ollama için <strong>Sunucu URL'si</strong>'ni kontrol edin (varsayılan olarak bilgisayarınızdaki Ollama).</li>
+<li><strong>Model</strong> alanına kullanmak istediğiniz modelin adını yazın. Anlamsal arama için <strong>Gömme modeli</strong> de seçilebilir.</li>
+<li><strong>Test Et</strong> ile bağlantıyı deneyin.</li>
+<li><strong>Varsayılan Sağlayıcı</strong> listesinden bu sağlayıcıyı seçin.</li>
+</ol>
+<p>API anahtarları Windows'un, yalnızca sizin kullanıcı hesabınızla çözülebilen şifreli deposu kullanılarak saklanır ve uygulamanın arayüzüne hiç gönderilmez. <strong>Temizle</strong> anahtarı siler.</p>
+<h2 id="cevrim-disi-mod">Çevrim dışı mod</h2>
+<p><strong>Çevrimdışı Mod</strong> açıkken yalnızca yerel sağlayıcılar (Ollama ve Mock) seçilebilir. İnternete hiçbir yapay zekâ isteği gitmez.</p>
+<h2 id="calisma-alani-ayarlari">Çalışma alanı ayarları</h2>
+<p><strong>Bu Çalışma Alanı</strong> bölümündeki ayarlar yalnızca açık çalışma alanına uygulanır:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Ayar</th>
+<th>Ne yapar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Yapay Zeka Etkin</strong></td>
+<td>Kapatınca bu çalışma alanında bütün yapay zekâ özellikleri kapanır</td>
+</tr>
+<tr>
+<td><strong>Sağlayıcı Geçersiz Kılma</strong></td>
+<td>Bu çalışma alanı için farklı bir sağlayıcı</td>
+</tr>
+<tr>
+<td><strong>Yalnızca Çevrimdışı</strong></td>
+<td>Genel çevrim dışı mod kapalı olsa bile bu çalışma alanını yerel sağlayıcılarla sınırlar</td>
+</tr>
+</tbody>
+</table></div>
+<p>Örneğin iş çalışma alanınızda yalnızca Ollama, kişisel çalışma alanınızda bir bulut sağlayıcısı kullanabilirsiniz.</p>
+<h2 id="ai-calisma-alani">AI Çalışma Alanı</h2>
+<p>&#8288;<span class="keys"><kbd>Ctrl</kbd>&#8288;+&#8288;<kbd>Shift</kbd>&#8288;+&#8288;<kbd>A</kbd></span>&#8288; ile açılır. Çalışma alanınıza soru sorduğunuz bir sohbet ekranıdır.</p>
+<ul>
+<li><strong>Yeni Konuşma</strong> ile başlayın. Konuşmaları sabitleyebilir, favorilere ekleyebilir, dışa aktarabilir ve silebilirsiniz.</li>
+<li>Yanıt sürerken <strong>Durdur</strong>, yanıttan sonra <strong>Yeniden Oluştur</strong> ya da <strong>Devam Et</strong>.</li>
+<li><strong>Çalışma alanı eylemleri</strong> menüsünde hazır işler:</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Eylem</th>
+<th>Ne yapar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Projeyi Özetle</strong></td>
+<td>Seçili projenin özetini çıkarır</td>
+</tr>
+<tr>
+<td><strong>İlgili Notları Bul</strong></td>
+<td>Anlamca yakın belgeleri bulur</td>
+</tr>
+<tr>
+<td><strong>Bağlantıları Açıkla</strong></td>
+<td>Kayıtlar arasındaki ilişkileri anlatır</td>
+</tr>
+<tr>
+<td><strong>Günlük Özet Oluştur</strong></td>
+<td>Günün işlerini özetler</td>
+</tr>
+<tr>
+<td><strong>Yinelenenleri Bul</strong></td>
+<td>Birbirine çok benzeyen belgeleri bulur</td>
+</tr>
+<tr>
+<td><strong>Bağlantı Öner</strong></td>
+<td>Eklenebilecek <code>[[bağlantıları]]</code> önerir</td>
+</tr>
+<tr>
+<td><strong>Etiket Öner</strong></td>
+<td>Etiket önerir</td>
+</tr>
+<tr>
+<td><strong>Şablon Öner</strong></td>
+<td>Uygun şablon önerir</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="duzenleyicide">Düzenleyicide</h2>
+<p>Belgenin üst çubuğundaki <strong>AI eylemleri</strong> menüsü seçili metin (seçim yoksa belgenin tamamı) üzerinde çalışır:</p>
+<p>Yeniden Yaz, Özetle, Çevir, Dil Bilgisini Düzelt, Üslubu Değiştir, Genişlet, Kısalt, Yazmaya Devam Et, Taslak Oluştur, Başlık Oluştur, Etiket Oluştur ve Özellik Oluştur.</p>
+<h2 id="gorevlerde">Görevlerde</h2>
+<p><strong>AI görev eylemleri:</strong> Görevi Adımlara Ayır, Süreyi Tahmin Et, Öncelik Öner, Son Tarih Öner ve Kontrol Listesi Oluştur.</p>
+<h2 id="tuvalde">Tuvalde</h2>
+<p><strong>AI tuval eylemleri:</strong> bir konu verip <strong>Canvas Oluştur</strong>, <strong>Düğümleri Düzenle</strong>, <strong>Bağlantı Öner</strong>, <strong>Otomatik Yerleşim</strong> ve <strong>Grafiği Açıkla</strong>.</p>
+<h2 id="anlamsal-arama-dizini">Anlamsal arama dizini</h2>
+<p>Atlas, anlamsal arama için belgelerinizi parçalara ayırıp sağlayıcının gömme modeliyle bir dizin oluşturur. Dizin bilgisayarınızda, çalışma alanının içinde tutulur. <strong>Çalışma Alanını Yeniden Dizinle</strong> dizini baştan oluşturur. Bulut sağlayıcısı kullanıyorsanız dizinleme sırasında belge parçaları sağlayıcıya gönderilir.</p>
+<h2 id="gizlilik-ozeti">Gizlilik özeti</h2>
+<ul>
+<li>Yapay zekâ kapalı başlar.</li>
+<li>İçerik yalnızca sizin seçtiğiniz sağlayıcıya, yalnızca bir eylem çalıştırdığınızda gider.</li>
+<li>API anahtarları şifreli saklanır.</li>
+<li>Ollama ile hiçbir şey bilgisayarınızdan çıkmaz.</li>
+</ul>
+<p>Ayrıntılı bilgi <a href="/gizlilik/">gizlilik politikasında</a>.</p>
+
+          </div>
+          <nav class="pager" aria-label="Önceki / Sonraki">
+            <a class="previous" href="/kilavuz/otomasyon/" rel="prev"><span>← Önceki</span>Otomasyon</a>
+            <a class="next" href="/kilavuz/disa-aktarma/" rel="next"><span>Sonraki →</span>Dışa aktarma</a>
+          </nav>
+          <p class="helpful">Bu sayfada eksik ya da yanlış bir şey mi var? <a href="mailto:contact@tefektistudio.com">contact@tefektistudio.com</a> adresine yazın.</p>
+        </article>
+        <nav class="toc" aria-label="Bu sayfada">
+          <p>Bu sayfada</p>
+          <ol><li><a href="#saglayicilar">Sağlayıcılar</a></li><li><a href="#kurulum">Kurulum</a></li><li><a href="#cevrim-disi-mod">Çevrim dışı mod</a></li><li><a href="#calisma-alani-ayarlari">Çalışma alanı ayarları</a></li><li><a href="#ai-calisma-alani">AI Çalışma Alanı</a></li><li><a href="#duzenleyicide">Düzenleyicide</a></li><li><a href="#gorevlerde">Görevlerde</a></li><li><a href="#tuvalde">Tuvalde</a></li><li><a href="#anlamsal-arama-dizini">Anlamsal arama dizini</a></li><li><a href="#gizlilik-ozeti">Gizlilik özeti</a></li></ol>
+        </nav>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <a class="brand" href="/"><img src="/icon.png" alt="" width="24" height="24">Tefekti Atlas</a>
+            <p>Sistemleri geliştirmeden önce tasarlamak için yerel bir çalışma alanı.</p>
+          </div>
+          <div>
+            <h2>Ürün</h2>
+            <ul><li><a href="/#ozellikler">Özellikler</a></li><li><a href="/indir/">İndir</a></li><li><a href="/surumler/">Sürüm notları</a></li><li><a href="/yol-haritasi/">Yol haritası</a></li><li><a href="/eklentiler/">Eklentiler</a></li></ul>
+          </div>
+          <div>
+            <h2>Kılavuz</h2>
+            <ul><li><a href="/kilavuz/baslarken/">Başlarken</a></li><li><a href="/kilavuz/kisayollar/">Kısayollar</a></li><li><a href="/kilavuz/eklenti-gelistirme/">Eklenti geliştirme</a></li><li><a href="/kilavuz/sorun-giderme/">Sorun giderme</a></li></ul>
+          </div>
+          <div>
+            <h2>Destek</h2>
+            <ul><li><a href="/iletisim/">İletişim</a></li><li><a href="/beta/">Beta programı</a></li><li><a href="/surumler/feed.xml">Sürüm akışı (RSS)</a></li></ul>
+          </div>
+          <div>
+            <h2>Yasal</h2>
+            <ul><li><a href="/gizlilik/">Gizlilik</a></li><li><a href="/kosullar/">Kullanım koşulları</a></li></ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2026 Tefekti Studio. Tüm hakları saklıdır.</p>
+          <p><a href="mailto:contact@tefektistudio.com">contact@tefektistudio.com</a> · <a href="/en/guide/ai/" hreflang="en" lang="en">English</a></p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

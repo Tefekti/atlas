@@ -4,67 +4,121 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Release notes · Tefekti Atlas</title>
-    <meta name="description" content="What changed in each version of Tefekti Atlas; new features, fixes and known limitations.">
+    <meta name="description" content="What changed in each version of Tefekti Atlas; new features, fixes and known limitations. You can follow new versions by RSS.">
     <link rel="canonical" href="https://atlas.tefektistudio.com/en/releases/">
     <link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/surumler/">
     <link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/releases/">
     <link rel="alternate" hreflang="x-default" href="https://atlas.tefektistudio.com/surumler/">
+    
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Tefekti Atlas">
     <meta property="og:title" content="Release notes · Tefekti Atlas">
-    <meta property="og:description" content="What changed in each version of Tefekti Atlas; new features, fixes and known limitations.">
+    <meta property="og:description" content="What changed in each version of Tefekti Atlas; new features, fixes and known limitations. You can follow new versions by RSS.">
     <meta property="og:locale" content="en_US">
     <meta property="og:url" content="https://atlas.tefektistudio.com/en/releases/">
     <meta property="og:image" content="https://atlas.tefektistudio.com/screenshots/en/editor.png">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="theme-color" content="#2563eb">
+    <meta name="theme-color" content="#050c1b">
     <link rel="icon" type="image/png" href="/icon.png">
+    <link rel="preload" href="/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/style.css">
+    <link rel="alternate" type="application/rss+xml" title="Tefekti Atlas release notes" href="/en/releases/feed.xml">
     
+    <script src="/site.js" defer></script>
   </head>
   <body>
     <a class="skip" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="wrap header-row">
         <a class="brand" href="/en/"><img src="/icon.png" alt="" width="28" height="28">Tefekti Atlas</a>
-        <nav aria-label="Main menu"><a href="/en/#features">Features</a><a href="/en/releases/">Release notes</a><a href="/en/guide/">Guide</a><a href="/en/beta/">Beta</a></nav>
+        <nav class="site-nav" aria-label="Main menu"><a href="/en/#features">Features</a><a href="/en/guide/">Guide</a><a href="/en/plugins/">Plugins</a><a href="/en/releases/" aria-current="page">Releases</a><a href="/en/roadmap/">Roadmap</a></nav>
         <div class="header-actions">
           <a class="lang" href="/surumler/" hreflang="tr" lang="tr">Türkçe</a>
           <a class="button small" href="/en/download/">Download</a>
+          <details class="menu">
+            <summary aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+            <nav aria-label="Menu"><a href="/en/#features">Features</a><a href="/en/guide/">Guide</a><a href="/en/plugins/">Plugins</a><a href="/en/releases/" aria-current="page">Releases</a><a href="/en/roadmap/">Roadmap</a><a href="/en/download/">Download</a></nav>
+          </details>
         </div>
       </div>
     </header>
-    <main id="content" class="article">
-      <div class="wrap narrow">
-        <h1>Release notes</h1>
-        
-        
-        <p>Current version: <strong>0.1.0</strong> — <a href="https://drive.google.com/drive/folders/1cnfnqXwKjefn-jsuCAUu_5RbfaLVeD4M" rel="noopener noreferrer">invite-only download folder</a>. When a new version comes out, the app tells you; the <a href="/en/download/">download page</a> explains how to install it.</p>
-<h2 id="0-1-0-9-december-2026">0.1.0 — 9 December 2026</h2>
-<p>The first version. It includes:</p>
+    <main id="content">
+      <header class="page-head">
+        <div class="wrap">
+          
+          <h1>Release notes</h1>
+          <p class="lead">What changed in each version of Tefekti Atlas; new features, fixes and known limitations. You can follow new versions by RSS.</p>
+          
+        </div>
+      </header>
+      <div class="wrap page-body">
+        <div class="prose">
+<p>This is where we write down what changed in each version. When a new version is out, the app tells you; installing it is described on the <a href="/en/download/">download page</a>.</p>
+
+          <p><a class="feed-link" href="/en/releases/feed.xml"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5a14 14 0 0 1 14 14M5 11a8 8 0 0 1 8 8"/><circle cx="6" cy="18" r="1.2"/></svg>Follow with RSS</a></p>
+          <div class="releases">
+<article class="release" id="v0-1-0">
+              <header>
+                <h2>0.1.0</h2>
+                <p><time datetime="2026-12-09">9 December 2026</time></p>
+                <span class="tag">Latest</span>
+              </header>
+              <div class="prose">
+<p>The first release.</p>
+<h3 id="what-s-in-it">What's in it</h3>
 <ul>
-<li><strong>Documents:</strong> a Markdown-based editor, links between documents with <code>[[</code>, backlinks, a properties panel, version history, templates and a daily note.</li>
-<li><strong>Tasks:</strong> priorities, dates, subtasks and repeats; reminders, an agenda, a calendar and a project roadmap.</li>
-<li><strong>Canvas and knowledge graph:</strong> draw a system with boxes and arrows; see how documents, tasks and tags relate as a network.</li>
-<li><strong>Search and command palette:</strong> search across the workspace, quick open (Ctrl+P), and every action by name (Ctrl+Shift+P).</li>
-<li><strong>Optional AI:</strong> OpenAI, Anthropic, Gemini, or Ollama running on your own computer.</li>
-<li><strong>Moving and keeping data safe:</strong> export to Markdown, HTML, PDF and a static site; .atlas packages; automatic backups; sync between computers through a folder.</li>
-<li><strong>Plugins:</strong> plugins that run isolated, and a plugin store you can install from on this site.</li>
+<li><strong>Documents:</strong> a Markdown-based editor, links between documents with <code>[[</code> and backlinks, tags and properties of twelve types, version history and snapshots, templates.</li>
+<li><strong>Planning:</strong> projects and milestones, tasks (priority, dates, subtasks, repeats), reminders, a calendar, an agenda, daily notes and a quick note from any program.</li>
+<li><strong>Visual:</strong> a canvas with seven modes, Blueprint with twenty component types and design validation, a knowledge graph with path finding and diagnostics.</li>
+<li><strong>Speed:</strong> search, Quick Open (&#8288;<span class="keys"><kbd>Ctrl</kbd>&#8288;+&#8288;<kbd>P</kbd></span>&#8288;), the command palette (&#8288;<span class="keys"><kbd>Ctrl</kbd>&#8288;+&#8288;<kbd>Shift</kbd>&#8288;+&#8288;<kbd>P</kbd></span>&#8288;), customizable shortcuts, automation rules, macros and workflows.</li>
+<li><strong>Optional AI:</strong> OpenAI, Anthropic, Gemini or Ollama running on your own computer; editor, task, canvas and workspace actions.</li>
+<li><strong>Your data:</strong> export as Markdown, HTML, PDF and a static site; .atlas packages; automatic backups; sync between computers through a cloud folder.</li>
+<li><strong>Plugins:</strong> isolated plugins and a plugin store installed from this site.</li>
 <li><strong>Accessibility:</strong> full keyboard use, screen reader support, light and dark themes.</li>
 </ul>
-<p>Known limitations:</p>
+<h3 id="known-limitations">Known limitations</h3>
 <ul>
 <li>Windows 10 and 11 (64-bit) only.</li>
-<li>The installer is not code-signed yet, so Windows may warn during installation (<a href="/en/download/#windows-warning">what to do</a>).</li>
-<li>New versions do not install themselves; the app tells you, and you run the new installer.</li>
+<li>The installer isn't code-signed yet; Windows may show a warning while installing (<a href="/en/download/#windows-warning">what to do</a>).</li>
+<li>New versions aren't installed automatically; the app tells you, and you run the new installer.</li>
+<li>The editor doesn't support tables.</li>
+<li>There are no buttons yet for marking documents as favorites or pinning projects.</li>
 </ul>
 
+              </div>
+            </article>
+          </div>
+        </div>
       </div>
     </main>
     <footer class="site-footer">
-      <div class="wrap footer-row">
-        <nav aria-label="Footer menu"><a href="/en/privacy/">Privacy</a><a href="/en/terms/">Terms of Use</a><a href="/en/releases/">Release notes</a><a href="/en/guide/">Guide</a></nav>
-        <p>© 2026 Tefekti Studio</p>
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <a class="brand" href="/en/"><img src="/icon.png" alt="" width="24" height="24">Tefekti Atlas</a>
+            <p>A local workspace for designing systems before you build them.</p>
+          </div>
+          <div>
+            <h2>Product</h2>
+            <ul><li><a href="/en/#features">Features</a></li><li><a href="/en/download/">Download</a></li><li><a href="/en/releases/">Release notes</a></li><li><a href="/en/roadmap/">Roadmap</a></li><li><a href="/en/plugins/">Plugins</a></li></ul>
+          </div>
+          <div>
+            <h2>Guide</h2>
+            <ul><li><a href="/en/guide/getting-started/">Getting started</a></li><li><a href="/en/guide/shortcuts/">Shortcuts</a></li><li><a href="/en/guide/plugin-development/">Plugin development</a></li><li><a href="/en/guide/troubleshooting/">Troubleshooting</a></li></ul>
+          </div>
+          <div>
+            <h2>Support</h2>
+            <ul><li><a href="/en/contact/">Contact</a></li><li><a href="/en/beta/">Beta programme</a></li><li><a href="/en/releases/feed.xml">Release feed (RSS)</a></li></ul>
+          </div>
+          <div>
+            <h2>Legal</h2>
+            <ul><li><a href="/en/privacy/">Privacy</a></li><li><a href="/en/terms/">Terms of use</a></li></ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2026 Tefekti Studio. All rights reserved.</p>
+          <p><a href="mailto:contact@tefektistudio.com">contact@tefektistudio.com</a> · <a href="/surumler/" hreflang="tr" lang="tr">Türkçe</a></p>
+        </div>
       </div>
     </footer>
   </body>

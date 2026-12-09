@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Plugins · Tefekti Atlas</title>
+    <meta name="description" content="The plugins in the Tefekti Atlas plugin store, the permissions they ask for and what they add; installing plugins and writing your own.">
+    <link rel="canonical" href="https://atlas.tefektistudio.com/en/plugins/">
+    <link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/eklentiler/">
+    <link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/plugins/">
+    <link rel="alternate" hreflang="x-default" href="https://atlas.tefektistudio.com/eklentiler/">
+    
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Tefekti Atlas">
+    <meta property="og:title" content="Plugins · Tefekti Atlas">
+    <meta property="og:description" content="The plugins in the Tefekti Atlas plugin store, the permissions they ask for and what they add; installing plugins and writing your own.">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:url" content="https://atlas.tefektistudio.com/en/plugins/">
+    <meta property="og:image" content="https://atlas.tefektistudio.com/screenshots/en/editor.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#050c1b">
+    <link rel="icon" type="image/png" href="/icon.png">
+    <link rel="preload" href="/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="alternate" type="application/rss+xml" title="Tefekti Atlas release notes" href="/en/releases/feed.xml">
+    
+    <script src="/site.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-row">
+        <a class="brand" href="/en/"><img src="/icon.png" alt="" width="28" height="28">Tefekti Atlas</a>
+        <nav class="site-nav" aria-label="Main menu"><a href="/en/#features">Features</a><a href="/en/guide/">Guide</a><a href="/en/plugins/" aria-current="page">Plugins</a><a href="/en/releases/">Releases</a><a href="/en/roadmap/">Roadmap</a></nav>
+        <div class="header-actions">
+          <a class="lang" href="/eklentiler/" hreflang="tr" lang="tr">Türkçe</a>
+          <a class="button small" href="/en/download/">Download</a>
+          <details class="menu">
+            <summary aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+            <nav aria-label="Menu"><a href="/en/#features">Features</a><a href="/en/guide/">Guide</a><a href="/en/plugins/" aria-current="page">Plugins</a><a href="/en/releases/">Releases</a><a href="/en/roadmap/">Roadmap</a><a href="/en/download/">Download</a></nav>
+          </details>
+        </div>
+      </div>
+    </header>
+    <main id="content">
+      <header class="page-head">
+        <div class="wrap">
+          
+          <h1>Plugins</h1>
+          <p class="lead">The plugins in the Tefekti Atlas plugin store, the permissions they ask for and what they add; installing plugins and writing your own.</p>
+          
+        </div>
+      </header>
+      <div class="wrap page-body">
+        <div class="prose narrow">
+<p>These plugins also appear in the <strong>Plugin Store</strong> inside the app. To install one, run <strong>Open Plugin Store</strong> from the command palette (&#8288;<span class="keys"><kbd>Ctrl</kbd>&#8288;+&#8288;<kbd>Shift</kbd>&#8288;+&#8288;<kbd>P</kbd></span>&#8288;) in Atlas. Every plugin runs isolated and only reaches what you allow.</p>
+<div class="plugin-list">
+          <article class="plugin" id="pomodoro">
+            <div>
+              <h2>Pomodoro Timer <span class="pill">Featured</span></h2>
+              <p class="by">v1.1.0 · Tefekti Studio · Productivity</p>
+              <p>A focus timer: 25 minutes of work, then a 5 minute break, with a notification at each turn.</p>
+            </div>
+            <dl>
+              <dt>Permissions</dt>
+              <dd><ul><li>Show notifications</li></ul></dd>
+              <dt>Adds</dt>
+              <dd><ul><li>2 commands</li><li>Status bar item: Focus timer</li><li>Home page card: Focus today</li><li>Settings: Focus minutes, Break minutes</li></ul></dd>
+              <dt>Requires</dt>
+              <dd>Atlas 0.1.0 or later</dd>
+            </dl>
+          </article>
+          <article class="plugin" id="word-count">
+            <div>
+              <h2>Word Count <span class="pill">Featured</span></h2>
+              <p class="by">v1.1.0 · Tefekti Studio · Writing</p>
+              <p>Counts the words, characters and reading time of the document you are editing.</p>
+            </div>
+            <dl>
+              <dt>Permissions</dt>
+              <dd><ul><li>Read Documents</li><li>Show notifications</li></ul></dd>
+              <dt>Adds</dt>
+              <dd><ul><li>2 commands</li><li>Status bar item: Word count</li><li>Editor context menu option: Count words in selection</li><li>Side panel: Document statistics</li></ul></dd>
+              <dt>Requires</dt>
+              <dd>Atlas 0.1.0 or later</dd>
+            </dl>
+          </article>
+        </div>
+<h2 id="how-to-install">How to install</h2>
+<ol>
+<li>Run <strong>Open Plugin Store</strong> in Atlas.</li>
+<li>Choose the plugin and read its <strong>It may:</strong> list.</li>
+<li>Click <strong>Install</strong>. Permissions that change data or show notifications are asked for separately the first time the plugin starts.</li>
+</ol>
+<p>Details: <a href="/en/guide/using-plugins/">Using plugins</a>.</p>
+<h2 id="write-your-own-plugin">Write your own plugin</h2>
+<p>A plugin is made of a manifest file and a single JavaScript file. The <a href="/en/guide/plugin-development/">Plugin development</a> page explains everything with examples. If you'd like your plugin in the store, write to <a href="mailto:contact@tefektistudio.com">contact@tefektistudio.com</a>.</p>
+
+        </div>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <a class="brand" href="/en/"><img src="/icon.png" alt="" width="24" height="24">Tefekti Atlas</a>
+            <p>A local workspace for designing systems before you build them.</p>
+          </div>
+          <div>
+            <h2>Product</h2>
+            <ul><li><a href="/en/#features">Features</a></li><li><a href="/en/download/">Download</a></li><li><a href="/en/releases/">Release notes</a></li><li><a href="/en/roadmap/">Roadmap</a></li><li><a href="/en/plugins/">Plugins</a></li></ul>
+          </div>
+          <div>
+            <h2>Guide</h2>
+            <ul><li><a href="/en/guide/getting-started/">Getting started</a></li><li><a href="/en/guide/shortcuts/">Shortcuts</a></li><li><a href="/en/guide/plugin-development/">Plugin development</a></li><li><a href="/en/guide/troubleshooting/">Troubleshooting</a></li></ul>
+          </div>
+          <div>
+            <h2>Support</h2>
+            <ul><li><a href="/en/contact/">Contact</a></li><li><a href="/en/beta/">Beta programme</a></li><li><a href="/en/releases/feed.xml">Release feed (RSS)</a></li></ul>
+          </div>
+          <div>
+            <h2>Legal</h2>
+            <ul><li><a href="/en/privacy/">Privacy</a></li><li><a href="/en/terms/">Terms of use</a></li></ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2026 Tefekti Studio. All rights reserved.</p>
+          <p><a href="mailto:contact@tefektistudio.com">contact@tefektistudio.com</a> · <a href="/eklentiler/" hreflang="tr" lang="tr">Türkçe</a></p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

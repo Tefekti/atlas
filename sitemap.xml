@@ -2,86 +2,482 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://atlas.tefektistudio.com/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/"/>
   </url>
   <url>
     <loc>https://atlas.tefektistudio.com/en/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/"/>
   </url>
   <url>
     <loc>https://atlas.tefektistudio.com/indir/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/indir/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/download/"/>
   </url>
   <url>
     <loc>https://atlas.tefektistudio.com/en/download/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/indir/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/download/"/>
   </url>
   <url>
     <loc>https://atlas.tefektistudio.com/surumler/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/surumler/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/releases/"/>
   </url>
   <url>
     <loc>https://atlas.tefektistudio.com/en/releases/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/surumler/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/releases/"/>
   </url>
   <url>
+    <loc>https://atlas.tefektistudio.com/yol-haritasi/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/yol-haritasi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/roadmap/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/en/roadmap/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/yol-haritasi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/roadmap/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/eklentiler/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/eklentiler/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/plugins/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/en/plugins/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/eklentiler/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/plugins/"/>
+  </url>
+  <url>
     <loc>https://atlas.tefektistudio.com/kilavuz/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/"/>
   </url>
   <url>
     <loc>https://atlas.tefektistudio.com/en/guide/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/"/>
   </url>
   <url>
     <loc>https://atlas.tefektistudio.com/beta/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/beta/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/beta/"/>
   </url>
   <url>
     <loc>https://atlas.tefektistudio.com/en/beta/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/beta/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/beta/"/>
   </url>
   <url>
+    <loc>https://atlas.tefektistudio.com/iletisim/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/iletisim/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/contact/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/en/contact/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/iletisim/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/contact/"/>
+  </url>
+  <url>
     <loc>https://atlas.tefektistudio.com/gizlilik/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/gizlilik/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/privacy/"/>
   </url>
   <url>
     <loc>https://atlas.tefektistudio.com/en/privacy/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/gizlilik/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/privacy/"/>
   </url>
   <url>
     <loc>https://atlas.tefektistudio.com/kosullar/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kosullar/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/terms/"/>
   </url>
   <url>
     <loc>https://atlas.tefektistudio.com/en/terms/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kosullar/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/terms/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/kilavuz/baslarken/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/baslarken/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/getting-started/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/en/guide/getting-started/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/baslarken/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/getting-started/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/kilavuz/kurulum/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/kurulum/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/installation/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/en/guide/installation/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/kurulum/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/installation/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/kilavuz/calisma-alanlari/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/calisma-alanlari/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/workspaces/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/en/guide/workspaces/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/calisma-alanlari/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/workspaces/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/kilavuz/belgeler/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/belgeler/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/documents/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/en/guide/documents/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/belgeler/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/documents/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/kilavuz/baglantilar/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/baglantilar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/links/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/en/guide/links/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/baglantilar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/links/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/kilavuz/etiketler-ve-ozellikler/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/etiketler-ve-ozellikler/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/tags-and-properties/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/en/guide/tags-and-properties/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/etiketler-ve-ozellikler/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/tags-and-properties/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/kilavuz/sablonlar/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/sablonlar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/templates/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/en/guide/templates/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/sablonlar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/templates/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/kilavuz/surum-gecmisi/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/surum-gecmisi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/version-history/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/en/guide/version-history/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/surum-gecmisi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/version-history/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/kilavuz/ekler/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/ekler/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/attachments/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/en/guide/attachments/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/ekler/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/attachments/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/kilavuz/projeler/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/projeler/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/projects/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/en/guide/projects/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/projeler/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/projects/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/kilavuz/gorevler/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/gorevler/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/tasks/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/en/guide/tasks/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/gorevler/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/tasks/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/kilavuz/takvim-ve-ajanda/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/takvim-ve-ajanda/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/calendar-and-agenda/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/en/guide/calendar-and-agenda/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/takvim-ve-ajanda/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/calendar-and-agenda/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/kilavuz/gunluk-notlar/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/gunluk-notlar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/daily-notes/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/en/guide/daily-notes/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/gunluk-notlar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/daily-notes/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/kilavuz/tuval/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/tuval/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/canvas/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/en/guide/canvas/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/tuval/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/canvas/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/kilavuz/blueprint/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/blueprint/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/blueprint/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/en/guide/blueprint/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/blueprint/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/blueprint/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/kilavuz/bilgi-grafigi/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/bilgi-grafigi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/knowledge-graph/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/en/guide/knowledge-graph/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/bilgi-grafigi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/knowledge-graph/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/kilavuz/arama/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/arama/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/search/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/en/guide/search/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/arama/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/search/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/kilavuz/kisayollar/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/kisayollar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/shortcuts/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/en/guide/shortcuts/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/kisayollar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/shortcuts/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/kilavuz/otomasyon/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/otomasyon/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/automation/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/en/guide/automation/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/otomasyon/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/automation/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/kilavuz/yapay-zeka/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/yapay-zeka/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/ai/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/en/guide/ai/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/yapay-zeka/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/ai/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/kilavuz/disa-aktarma/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/disa-aktarma/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/export/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/en/guide/export/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/disa-aktarma/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/export/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/kilavuz/atlas-paketleri/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/atlas-paketleri/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/atlas-packages/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/en/guide/atlas-packages/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/atlas-paketleri/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/atlas-packages/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/kilavuz/yedekler/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/yedekler/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/backups/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/en/guide/backups/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/yedekler/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/backups/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/kilavuz/esitleme/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/esitleme/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/sync/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/en/guide/sync/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/esitleme/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/sync/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/kilavuz/ayarlar/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/ayarlar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/settings/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/en/guide/settings/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/ayarlar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/settings/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/kilavuz/eklentileri-kullanmak/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/eklentileri-kullanmak/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/using-plugins/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/en/guide/using-plugins/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/eklentileri-kullanmak/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/using-plugins/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/kilavuz/eklenti-gelistirme/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/eklenti-gelistirme/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/plugin-development/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/en/guide/plugin-development/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/eklenti-gelistirme/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/plugin-development/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/kilavuz/erisilebilirlik/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/erisilebilirlik/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/accessibility/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/en/guide/accessibility/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/erisilebilirlik/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/accessibility/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/kilavuz/sorun-giderme/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/sorun-giderme/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/troubleshooting/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/en/guide/troubleshooting/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/sorun-giderme/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/troubleshooting/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/kilavuz/sss/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/sss/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/faq/"/>
+  </url>
+  <url>
+    <loc>https://atlas.tefektistudio.com/en/guide/faq/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/sss/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/faq/"/>
   </url>
 </urlset>

@@ -3,180 +3,147 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>User Guide · Tefekti Atlas</title>
-    <meta name="description" content="How to use workspaces, projects, documents, tasks, canvases, the knowledge graph, backups and AI in Tefekti Atlas.">
+    <title>User guide · Tefekti Atlas</title>
+    <meta name="description" content="Every Tefekti Atlas feature, step by step: workspaces, documents, tasks, the canvas, the knowledge graph, AI, backups and more.">
     <link rel="canonical" href="https://atlas.tefektistudio.com/en/guide/">
     <link rel="alternate" hreflang="tr" href="https://atlas.tefektistudio.com/kilavuz/">
     <link rel="alternate" hreflang="en" href="https://atlas.tefektistudio.com/en/guide/">
     <link rel="alternate" hreflang="x-default" href="https://atlas.tefektistudio.com/kilavuz/">
+    
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Tefekti Atlas">
-    <meta property="og:title" content="User Guide · Tefekti Atlas">
-    <meta property="og:description" content="How to use workspaces, projects, documents, tasks, canvases, the knowledge graph, backups and AI in Tefekti Atlas.">
+    <meta property="og:title" content="User guide · Tefekti Atlas">
+    <meta property="og:description" content="Every Tefekti Atlas feature, step by step: workspaces, documents, tasks, the canvas, the knowledge graph, AI, backups and more.">
     <meta property="og:locale" content="en_US">
     <meta property="og:url" content="https://atlas.tefektistudio.com/en/guide/">
     <meta property="og:image" content="https://atlas.tefektistudio.com/screenshots/en/editor.png">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="theme-color" content="#2563eb">
+    <meta name="theme-color" content="#050c1b">
     <link rel="icon" type="image/png" href="/icon.png">
+    <link rel="preload" href="/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/style.css">
+    <link rel="alternate" type="application/rss+xml" title="Tefekti Atlas release notes" href="/en/releases/feed.xml">
     
+    <script src="/site.js" defer></script>
   </head>
   <body>
     <a class="skip" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="wrap header-row">
         <a class="brand" href="/en/"><img src="/icon.png" alt="" width="28" height="28">Tefekti Atlas</a>
-        <nav aria-label="Main menu"><a href="/en/#features">Features</a><a href="/en/releases/">Release notes</a><a href="/en/guide/">Guide</a><a href="/en/beta/">Beta</a></nav>
+        <nav class="site-nav" aria-label="Main menu"><a href="/en/#features">Features</a><a href="/en/guide/" aria-current="page">Guide</a><a href="/en/plugins/">Plugins</a><a href="/en/releases/">Releases</a><a href="/en/roadmap/">Roadmap</a></nav>
         <div class="header-actions">
           <a class="lang" href="/kilavuz/" hreflang="tr" lang="tr">Türkçe</a>
           <a class="button small" href="/en/download/">Download</a>
+          <details class="menu">
+            <summary aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+            <nav aria-label="Menu"><a href="/en/#features">Features</a><a href="/en/guide/" aria-current="page">Guide</a><a href="/en/plugins/">Plugins</a><a href="/en/releases/">Releases</a><a href="/en/roadmap/">Roadmap</a><a href="/en/download/">Download</a></nav>
+          </details>
         </div>
       </div>
     </header>
-    <main id="content" class="article">
-      <div class="wrap narrow">
-        <h1>User Guide</h1>
-        
-        <nav class="toc" aria-label="Contents"><p>Contents</p><ol><li><a href="#installation">Installation</a></li><li><a href="#workspaces">Workspaces</a></li><li><a href="#projects-and-documents">Projects and documents</a></li><li><a href="#links-tags-and-properties">Links, tags and properties</a></li><li><a href="#tasks">Tasks</a></li><li><a href="#daily-and-quick-notes">Daily and quick notes</a></li><li><a href="#canvas-and-blueprint">Canvas and blueprint</a></li><li><a href="#knowledge-graph">Knowledge graph</a></li><li><a href="#search-and-commands">Search and commands</a></li><li><a href="#keyboard-and-screen-readers">Keyboard and screen readers</a></li><li><a href="#ai">AI</a></li><li><a href="#export-moving-and-backups">Export, moving and backups</a></li><li><a href="#sync-between-computers">Sync between computers</a></li><li><a href="#plugins">Plugins</a></li><li><a href="#updates">Updates</a></li><li><a href="#when-something-goes-wrong">When something goes wrong</a></li></ol></nav>
-        <p>This guide describes Tefekti Atlas 0.1.0. The app has a short tour of its own; open it again any time from Settings &gt; General &gt; Welcome tour.</p>
-<h2 id="installation">Installation</h2>
-<ol>
-<li>Get the installer from the <a href="/en/download/">download page</a> and run it.</li>
-<li>The installer asks where to put the program; the default is fine.</li>
-<li>The first time the app opens, it shows a short tour. Skipping it is fine.</li>
-</ol>
-<p>If Windows shows a warning, the <a href="/en/download/#windows-warning">download page</a> explains what to do.</p>
-<h2 id="workspaces">Workspaces</h2>
-<p>A workspace is a folder on your disk. Documents, tasks, attachments and the settings that belong to the workspace are all kept in it.</p>
-<ul>
-<li>Use <strong>New Workspace</strong> to give it a name and choose where the folder goes.</li>
-<li>You can have several, for example work and personal. Switch between them with <strong>Switch Workspace</strong> at the top right.</li>
-<li>Settings &gt; Workspace lets you choose which workspace opens when the app starts.</li>
-<li>A workspace opens on its home page: what is coming up, recent and favorite documents, pinned projects, and cards added by plugins. <strong>Customize</strong> hides the cards you do not need.</li>
-</ul>
-<p>Close the app before moving or deleting the folder, and do not change its files by hand while it is open.</p>
-<h2 id="projects-and-documents">Projects and documents</h2>
-<p>A project groups documents, tasks and canvases. Create one with <strong>New Project</strong> in the sidebar, then click it.</p>
-<p>The project's <strong>Documents</strong> tab has <strong>New Document</strong> and <strong>New Folder</strong> buttons. Drag documents and folders to rearrange them.</p>
-<p>The editor is based on Markdown: headings, lists, task lists, quotes, code blocks and images are supported. What you write is saved automatically; there is no need to save.</p>
-<p>With a document open, the buttons above it give you:</p>
-<ul>
-<li><strong>Version History</strong>: earlier states of the document, and a way back to them.</li>
-<li><strong>Backlinks</strong>: a panel on the right with the documents this one links to and those that link to it. On a narrow window it starts hidden; the button shows it, and the app remembers your choice.</li>
-<li><strong>Export</strong>: the document as Markdown, HTML or PDF.</li>
-</ul>
-<p>The <strong>Properties</strong> above the text can be folded away by clicking its heading; it then stays folded for every document.</p>
-<h2 id="links-tags-and-properties">Links, tags and properties</h2>
-<p>Type <code>[[</code> in a document and choose another document from the list. Links match documents by title, so after renaming a document, update the links that point to it. Links whose target cannot be found are marked.</p>
-<p>Tags group documents by subject; in the <strong>Tags</strong> panel you can merge, rename and remove unused ones. Properties (fields such as status, owner or date) add structured information to a document.</p>
-<p>For layouts you use often, create a template under <strong>Templates</strong>, then choose it when you create a new document.</p>
-<h2 id="tasks">Tasks</h2>
-<p>In the <strong>Tasks</strong> panel, each task can have a status, priority, start and due date, an estimate and subtasks. A task can belong to a document or a project, and repeat at intervals.</p>
-<ul>
-<li>A task with a reminder appears as a Windows notification when it is due.</li>
-<li>The <strong>Agenda</strong> shows today and what is coming up, the <strong>Calendar</strong> everything with a date, and the <strong>Dashboard</strong> a summary of the workspace.</li>
-<li>A project's <strong>Roadmap</strong> tab shows milestones and tasks over time.</li>
-</ul>
-<h2 id="daily-and-quick-notes">Daily and quick notes</h2>
-<p><strong>Daily Notes</strong> collect everything that belongs to a day rather than to a project.</p>
-<p>For a quick note, press <strong>Ctrl+Shift+Space</strong> in any program, type, and press <strong>Enter</strong>; it is added to today's note. Change or turn off the shortcut in Settings &gt; General.</p>
-<p>Closing the window keeps the app running in the system tray, so reminders and scheduled backups go on. To quit completely, right-click the tray icon and choose <strong>Quit</strong>. Change this, and whether the app starts with the computer, in Settings &gt; General.</p>
-<h2 id="canvas-and-blueprint">Canvas and blueprint</h2>
-<p>On <strong>Canvases</strong> you draw a system with boxes, notes and arrows. Drag projects, documents and tasks onto a canvas to create boxes linked to them. Blueprint boxes hold the components of a system and the kinds of relationship between them.</p>
-<p>Export a canvas as PNG, SVG or PDF.</p>
-<h2 id="knowledge-graph">Knowledge graph</h2>
-<p>The <strong>Knowledge Graph</strong> (Ctrl+Shift+G) shows the links between documents, tasks, tags and attachments as a network. Use it to find notes nothing links to, and to see the path between two documents. In a very large graph (more than 2,000 connections) only the connections of the selected nodes are drawn, so it stays quick and readable; <strong>Show all connections</strong> draws every one.</p>
-<h2 id="search-and-commands">Search and commands</h2>
-<table>
-<thead>
-<tr>
-<th>Shortcut</th>
-<th>What it does</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Ctrl+Shift+P</td>
-<td>Command palette: find any action by name</td>
-</tr>
-<tr>
-<td>Ctrl+P</td>
-<td>Go to a document</td>
-</tr>
-<tr>
-<td>Ctrl+Shift+F</td>
-<td>Search the whole workspace</td>
-</tr>
-<tr>
-<td>Ctrl+K</td>
-<td>Add a link to the selected text</td>
-</tr>
-<tr>
-<td>Ctrl+,</td>
-<td>Settings</td>
-</tr>
-<tr>
-<td>Ctrl+Shift+A</td>
-<td>AI workspace</td>
-</tr>
-<tr>
-<td>Ctrl+Shift+G</td>
-<td>Knowledge graph</td>
-</tr>
-<tr>
-<td>Ctrl+Shift+Space</td>
-<td>Quick note (from any program)</td>
-</tr>
-</tbody>
-</table>
-<p>See and change every shortcut in Settings &gt; Keyboard Shortcuts. Macros run several commands in a row; automation rules do something when an event happens, for example when the app starts or a reminder is due.</p>
-<h2 id="keyboard-and-screen-readers">Keyboard and screen readers</h2>
-<p>The main screens work without a mouse. <strong>Tab</strong> moves between buttons and fields, and the one with focus is outlined; <strong>Esc</strong> closes a dialog or panel; the arrow keys move through the command palette, search results and the task list, and <strong>Enter</strong> opens the selected item. In the command palette, <strong>Alt+P</strong> pins the selected command to the top and <strong>Alt+S</strong> marks it as a favorite.</p>
-<p>Buttons that show only an icon have a name that screen readers such as Narrator or NVDA read out, and every field is labelled. Text in both themes is checked against the WCAG AA contrast level. Switch between the light and dark theme, or follow Windows, in Settings &gt; Appearance.</p>
-<h2 id="ai">AI</h2>
-<p>AI is optional and starts switched off. To use it, pick a provider in Settings &gt; AI &amp; Privacy:</p>
-<ul>
-<li><strong>OpenAI, Anthropic, Gemini</strong>: you enter your own API key, which is kept in Windows' encrypted storage. What you send to the AI goes to that provider and is subject to its terms.</li>
-<li><strong>Ollama</strong>: a model running on your own computer. Content does not leave it.</li>
-</ul>
-<p>With <strong>Offline Mode</strong> on, only local providers can be chosen. AI can also be switched off entirely for a single workspace.</p>
-<h2 id="export-moving-and-backups">Export, moving and backups</h2>
-<ul>
-<li><strong>Export</strong>: save documents as Markdown, HTML, PDF, or a browsable static site.</li>
-<li><strong>.atlas package</strong>: export a workspace or a project as a single file and import it on another computer. Importing never deletes anything; items with names that already exist are added as copies. Double-clicking an .atlas file starts the import too.</li>
-<li><strong>Backups</strong>: in Settings &gt; Backups, turn on daily or weekly automatic backups and choose how many to keep. The app also takes a backup before a workspace is upgraded to a new version. Restoring a backup adds its content next to your current data, as a copy.</li>
-</ul>
-<p>Backups are kept under <code>%APPDATA%\Tefekti Atlas\backups</code>, so they survive even if the workspace folder is deleted.</p>
-<h2 id="sync-between-computers">Sync between computers</h2>
-<p>To use the same workspace on more than one computer, let a cloud folder you already use (OneDrive, Dropbox, Google Drive and the like) carry it. No account, and no server of ours, is involved.</p>
-<ol>
-<li>On the first computer, choose <strong>Settings &gt; Sync &gt; Choose folder and start</strong> and pick a folder inside your cloud folder. A folder named &quot;Workspace name - Atlas&quot; is created in it.</li>
-<li>Once the cloud service has copied it to the other computer, choose <strong>Join a synced workspace</strong> on the workspace screen there, and pick that folder and where the workspace should live.</li>
-</ol>
-<p>Changes are written to the folder within seconds and show up on the other computers within half a minute. If the same document is edited on two computers at once, the later change stays; the other text is not lost but kept in the document's version history.</p>
-<p>Do not put the workspace folder itself into a cloud folder: the database in it can be damaged if it is copied while in use. Sync is no backup: something deleted on one computer is deleted on the others too.</p>
-<p>Each computer is listed under the name of the computer; you can change it in Settings &gt; Sync. Old change files are cleaned up once every computer has read them, so the folder does not keep growing; a computer that was away for a long time catches up from a summary.</p>
-<h2 id="plugins">Plugins</h2>
-<p>Plugins add commands and small tools: an item in the status bar, a button in the header, a panel on the right (open it with the panel button in the header), a card on the home page, or an entry in the editor's or canvas's right-click menu. Run <strong>Open Plugin Manager</strong> from the command palette to see your plugins, or <strong>Open Plugin Store</strong> to browse the ones published on this website. Each entry shows what the plugin may do before you install it; permissions that can change your data or show notifications are asked for once more when the plugin starts, and you can take any of them back in the Plugin Manager. The store also offers a newer version when there is one.</p>
-<p>Plugins run sealed off from the internet and your files: whatever their code tries, they reach only what you allowed. A plugin you made yourself or got elsewhere can be installed with <strong>Install from Folder…</strong> in the Plugin Manager.</p>
-<h2 id="updates">Updates</h2>
-<p>The app regularly checks whether a new version has been published on this website. When there is one, a notice appears at the bottom of the window; <strong>Open the download page</strong> takes you to the <a href="/en/download/">download page</a>. Download the new installer and run it; your data is kept. The <a href="/en/releases/">release notes</a> say what changed.</p>
-<p>In Settings &gt; About you can check by hand, or turn off <strong>Check for new versions</strong>.</p>
-<h2 id="when-something-goes-wrong">When something goes wrong</h2>
-<ul>
-<li>If the app closes unexpectedly, it says so the next time it opens and offers to save a report. A report only exists if you save it, and is never sent anywhere by itself.</li>
-<li>In Settings &gt; Advanced, <strong>Export Diagnostics</strong> saves the same report, <strong>Check Integrity</strong> checks the database, <strong>Optimize Database</strong> compacts it and tidies the search index (useful after deleting a lot), and <strong>Open Logs Folder</strong> shows the error records.</li>
-<li>A report contains none of your documents' content, and the names of your user and workspace folders are hidden. Open and read it before you send it.</li>
-</ul>
-<p>Send feedback through the the feedback address will appear here soon.</p>
-
-      </div>
+    <main id="content">
+      <section class="guide-hero blueprint on-dark">
+        <div class="wrap">
+          <p class="eyebrow">30 pages</p>
+          <h1>User guide</h1>
+          <p class="lead">Every part of Atlas, by the names you see in the app, step by step. Start typing to find what you need.</p>
+          <div class="search" data-index="/en/guide/search.json" data-empty="No results. Try a different word.">
+            <input type="search" placeholder="Search the guide" aria-label="Search the guide" role="combobox" aria-expanded="false" aria-controls="hero-search" aria-autocomplete="list" autocomplete="off" spellcheck="false">
+            <kbd aria-hidden="true">/</kbd>
+            <ul class="search-results" id="hero-search" role="listbox" aria-label="Search the guide" hidden></ul>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="wrap">
+          <div class="sections">
+          <article>
+            <span class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.5l5 3.5-5 3.5z"/></svg></span>
+            <h2>Getting started</h2>
+            <p>Installation, the basic ideas and your first workspace.</p>
+            <ul><li><a href="/en/guide/getting-started/">Getting started</a></li><li><a href="/en/guide/installation/">Installation</a></li><li><a href="/en/guide/workspaces/">Workspaces</a></li></ul>
+          </article>
+          <article>
+            <span class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg></span>
+            <h2>Writing</h2>
+            <p>Documents, links, tags, templates and attachments.</p>
+            <ul><li><a href="/en/guide/documents/">Documents</a></li><li><a href="/en/guide/links/">Links</a></li><li><a href="/en/guide/tags-and-properties/">Tags and properties</a></li><li><a href="/en/guide/templates/">Templates</a></li><li><a href="/en/guide/version-history/">Version history</a></li><li><a href="/en/guide/attachments/">Attachments and the Media Library</a></li></ul>
+          </article>
+          <article>
+            <span class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4M8 14h3"/></svg></span>
+            <h2>Planning</h2>
+            <p>Projects, tasks, the calendar and daily notes.</p>
+            <ul><li><a href="/en/guide/projects/">Projects</a></li><li><a href="/en/guide/tasks/">Tasks</a></li><li><a href="/en/guide/calendar-and-agenda/">Calendar and agenda</a></li><li><a href="/en/guide/daily-notes/">Daily notes and quick note</a></li></ul>
+          </article>
+          <article>
+            <span class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="7" height="6" rx="1"/><rect x="14" y="14" width="7" height="6" rx="1"/><path d="M10 7h4a3 3 0 0 1 3 3v4"/></svg></span>
+            <h2>Visualizing</h2>
+            <p>The canvas, blueprints and the knowledge graph.</p>
+            <ul><li><a href="/en/guide/canvas/">Canvas</a></li><li><a href="/en/guide/blueprint/">Blueprint</a></li><li><a href="/en/guide/knowledge-graph/">Knowledge graph</a></li></ul>
+          </article>
+          <article>
+            <span class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3L5 13h6l-1 8 8-10h-6z"/></svg></span>
+            <h2>Working faster</h2>
+            <p>Search, the command palette, shortcuts and automation.</p>
+            <ul><li><a href="/en/guide/search/">Search and the command palette</a></li><li><a href="/en/guide/shortcuts/">Keyboard shortcuts</a></li><li><a href="/en/guide/automation/">Automation</a></li></ul>
+          </article>
+          <article>
+            <span class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg></span>
+            <h2>AI</h2>
+            <p>Providers, privacy and AI actions.</p>
+            <ul><li><a href="/en/guide/ai/">AI</a></li></ul>
+          </article>
+          <article>
+            <span class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/></svg></span>
+            <h2>Your data</h2>
+            <p>Export, .atlas packages, backups and sync.</p>
+            <ul><li><a href="/en/guide/export/">Export</a></li><li><a href="/en/guide/atlas-packages/">.atlas packages</a></li><li><a href="/en/guide/backups/">Backups</a></li><li><a href="/en/guide/sync/">Sync between computers</a></li></ul>
+          </article>
+          <article>
+            <span class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg></span>
+            <h2>Customizing</h2>
+            <p>Settings, plugins and accessibility.</p>
+            <ul><li><a href="/en/guide/settings/">Settings</a></li><li><a href="/en/guide/using-plugins/">Using plugins</a></li><li><a href="/en/guide/plugin-development/">Plugin development</a></li><li><a href="/en/guide/accessibility/">Accessibility</a></li></ul>
+          </article>
+          <article>
+            <span class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6v.6M12 17h.01"/></svg></span>
+            <h2>Help</h2>
+            <p>Troubleshooting and frequently asked questions.</p>
+            <ul><li><a href="/en/guide/troubleshooting/">Troubleshooting</a></li><li><a href="/en/guide/faq/">Frequently asked questions</a></li></ul>
+          </article>
+          </div>
+        </div>
+      </section>
     </main>
     <footer class="site-footer">
-      <div class="wrap footer-row">
-        <nav aria-label="Footer menu"><a href="/en/privacy/">Privacy</a><a href="/en/terms/">Terms of Use</a><a href="/en/releases/">Release notes</a><a href="/en/guide/">Guide</a></nav>
-        <p>© 2026 Tefekti Studio</p>
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <a class="brand" href="/en/"><img src="/icon.png" alt="" width="24" height="24">Tefekti Atlas</a>
+            <p>A local workspace for designing systems before you build them.</p>
+          </div>
+          <div>
+            <h2>Product</h2>
+            <ul><li><a href="/en/#features">Features</a></li><li><a href="/en/download/">Download</a></li><li><a href="/en/releases/">Release notes</a></li><li><a href="/en/roadmap/">Roadmap</a></li><li><a href="/en/plugins/">Plugins</a></li></ul>
+          </div>
+          <div>
+            <h2>Guide</h2>
+            <ul><li><a href="/en/guide/getting-started/">Getting started</a></li><li><a href="/en/guide/shortcuts/">Shortcuts</a></li><li><a href="/en/guide/plugin-development/">Plugin development</a></li><li><a href="/en/guide/troubleshooting/">Troubleshooting</a></li></ul>
+          </div>
+          <div>
+            <h2>Support</h2>
+            <ul><li><a href="/en/contact/">Contact</a></li><li><a href="/en/beta/">Beta programme</a></li><li><a href="/en/releases/feed.xml">Release feed (RSS)</a></li></ul>
+          </div>
+          <div>
+            <h2>Legal</h2>
+            <ul><li><a href="/en/privacy/">Privacy</a></li><li><a href="/en/terms/">Terms of use</a></li></ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2026 Tefekti Studio. All rights reserved.</p>
+          <p><a href="mailto:contact@tefektistudio.com">contact@tefektistudio.com</a> · <a href="/kilavuz/" hreflang="tr" lang="tr">Türkçe</a></p>
+        </div>
       </div>
     </footer>
   </body>
